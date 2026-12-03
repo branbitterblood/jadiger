@@ -32,7 +32,8 @@ def main():
     def get(path, **params):
         if st['usage'].get(month, 0) >= MONTHLY or used['n'] >= MAXN: raise Budget()
         for k in range(3):
-            r = S.get(API + path, params=params, timeout=40)
+            try: r = S.get(API + path, params=params, timeout=40)
+            except requests.exceptions.RequestException: time.sleep(10 * (k + 1)); continue
             st['usage'][month] = st['usage'].get(month, 0) + 1; used['n'] += 1
             if r.status_code == 429: raise Budget()
             if r.status_code in (500, 502, 503): time.sleep(5 * (k + 1)); continue
