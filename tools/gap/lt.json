@@ -1,0 +1,2107 @@
+{
+"types": {
+"3112": {
+"title": "1 Centas",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"3519": {
+"title": "2 Centai",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"3983": {
+"title": "5 Centai",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"5263": {
+"title": "10 Centų",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"5645": {
+"title": "20 Centų",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"5644": {
+"title": "50 Centų",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"5643": {
+"title": "1 Litas",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"5642": {
+"title": "2 Litai",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"5641": {
+"title": "5 Litai",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"41610": {
+"title": "10 Litu (Darius and Girėnas)",
+"min_year": 1993,
+"max_year": 1993,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"41609": {
+"title": "10 Litu (Papal visit)",
+"min_year": 1993,
+"max_year": 1993,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"42899": {
+"title": "10 Litų (World Lithuanian Song Festival)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"558669": {
+"title": "50 Litų (Lillehammer Winter Olympics; pattern)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"42900": {
+"title": "10 Litų (5th World Lithuanians Sport Games)",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54618": {
+"title": "50 Litų (Republic)",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56116": {
+"title": "50 Litų (120th birth Anniversary of Mikalojus Konstantinas Čiurlionis)",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56120": {
+"title": "50 Litų (January 13, 1991)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56118": {
+"title": "50 Litų (XXVI Olympic Games in Atlanta)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56119": {
+"title": "50 Litų (Mindaugas, the King of Lithuania)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56117": {
+"title": "50 Litų (Gediminas, the Grand Duke of Lithuania)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"3984": {
+"title": "10 Centų",
+"min_year": 1997,
+"max_year": 2014,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"3985": {
+"title": "20 Centų",
+"min_year": 1997,
+"max_year": 2014,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"3986": {
+"title": "50 Centų",
+"min_year": 1997,
+"max_year": 2014,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"10495": {
+"title": "1 Litas (Bank of Lithuania)",
+"min_year": 1997,
+"max_year": 1997,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"54824": {
+"title": "1 Litas (Bank of Lithuania)",
+"min_year": 1997,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56121": {
+"title": "50 Litų (450th Anniversary of the first Lithuanian book)",
+"min_year": 1997,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56122": {
+"title": "50 Litų (600th Anniversary of the settling down of Karaims and Tartars in Lithuania)",
+"min_year": 1997,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"5463": {
+"title": "1 Litas",
+"min_year": 1998,
+"max_year": 2014,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"3988": {
+"title": "2 Litai",
+"min_year": 1998,
+"max_year": 2014,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"54825": {
+"title": "5 Litai (Children of the World)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"3989": {
+"title": "5 Litai",
+"min_year": 1998,
+"max_year": 2014,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"54617": {
+"title": "10 Litų (Vilnius)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56124": {
+"title": "50 Litų (Algirdas, the Grand Duke of Lithuania)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56123": {
+"title": "50 Litų (Adam Mickiewicz)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"3111": {
+"title": "1 Litas (Baltic Way)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"54826": {
+"title": "10 Litų (Kaunas)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54827": {
+"title": "10 Litų (History of Gold)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56126": {
+"title": "50 Litų (Kęstutis, the Grand Duke of Lithuania)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56125": {
+"title": "50 Litų (Vincas Kudirka)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56127": {
+"title": "50 Litų (Baltic Way)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56339": {
+"title": "50 Litų (350th Anniversary of the publication The Great Art of Artillery by Kazimieras Semenavičius)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56338": {
+"title": "50 Litų (10th Anniversary of the reestablishment of Independence)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56337": {
+"title": "50 Litų (Games of the XXVII Olympiad in Sydney, Australia)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54975": {
+"title": "50 Litų (Vytautas, the Grand Duke of Lithuania)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56336": {
+"title": "50 Litų (New Millennium)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54976": {
+"title": "100 Litų (Vytautas, Grand Duke of Lithuania)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56434": {
+"title": "50 Litų (Motiejus Valančius)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56433": {
+"title": "50 Litų (Jonas Basanavičius)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30556": {
+"title": "5 Litai (Endangered Wildlife - Lithuanian Barn Owl)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54828": {
+"title": "10 Litų (Klaipeda)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56435": {
+"title": "50 Litų (Trakai Island Castle)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56437": {
+"title": "50 Litų (Vilnius Cathedral)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56436": {
+"title": "50 Litų (XXVIII Olympic Games in Athens)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54944": {
+"title": "200 Litų (Crowning of Mindaugas)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"9664": {
+"title": "1 Litas (Vilnius University)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"56438": {
+"title": "50 Litų (Vilnius University)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56439": {
+"title": "50 Litų (Pazaislis camaldolese monastery)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56440": {
+"title": "50 Litų (First Statute of Lithuania)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30555": {
+"title": "50 Litų (Curonian Spit)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"7692": {
+"title": "1 Litas (Re-building of Royal Palace)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"56441": {
+"title": "50 Litų (Kernave)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56442": {
+"title": "50 Litų (National Museum of Lithuania)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56443": {
+"title": "50 Litų (Cardinal Vincentas Sladkevičius)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56444": {
+"title": "50 Litų (Great Seimas of Vilnius)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54945": {
+"title": "500 Litų (Palace of the Rulers of the Grand Duchy of Lithuania)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56445": {
+"title": "50 Litų (Eurasian Lynx)",
+"min_year": 2006,
+"max_year": 2006,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30557": {
+"title": "50 Litų (Medininkai Castle)",
+"min_year": 2006,
+"max_year": 2006,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"39153": {
+"title": "50 Litų (Emilija Pliaterytė)",
+"min_year": 2006,
+"max_year": 2006,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54829": {
+"title": "10 Litų (Gate of Dawn \"Ostra Brama\")",
+"min_year": 2007,
+"max_year": 2007,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56446": {
+"title": "50 Litų (XXIX Olympic games)",
+"min_year": 2007,
+"max_year": 2007,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"36312": {
+"title": "50 Litų (Panemune Castle)",
+"min_year": 2007,
+"max_year": 2007,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54977": {
+"title": "100 Litų (Millennium of the mention of the name of Lithuania)",
+"min_year": 2007,
+"max_year": 2007,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"28882": {
+"title": "50 Litų (Cross-crafting)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56453": {
+"title": "50 Litų (St. Casimir)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30559": {
+"title": "50 Litų (Kaunas Castle)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56454": {
+"title": "50 Litų (Bumblebee)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54978": {
+"title": "100 Litų (Millennium of the mention of the name of Lithuania)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"7693": {
+"title": "1 Litas (Vilnius European Capital)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"43954": {
+"title": "50 Litų (Vilnius - European Capital of Culture)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30558": {
+"title": "50 Litų (Tytuvėnai)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56455": {
+"title": "50 Litų (Sweet William Catchfly)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54979": {
+"title": "100 Litų (Millennium of the mention of the name of Lithuania)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12251": {
+"title": "1 Litas (Battle of Grunwald)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"24537": {
+"title": "10 Litų (Music)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30672": {
+"title": "50 Litų (Biržai Castle)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56536": {
+"title": "50 Litų (European Weatherfish)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56535": {
+"title": "50 Litų (Battle of Grunwald)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54946": {
+"title": "500 Litų (Battle of Grünwald)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"23582": {
+"title": "1 Litas (European Basketball Championship)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"24538": {
+"title": "10 Litų (Theater)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56537": {
+"title": "50 Litų (Gabrielė Petkevičaitė-Bitė)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40731": {
+"title": "50 Litų (European Basketball Championship)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30671": {
+"title": "50 Litų (Vilnius Upper Castle)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56538": {
+"title": "50 Litų (XXX Olympic Games in London)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40667": {
+"title": "2 Litai (Birštonas)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"42901": {
+"title": "2 Litai (Birštonas; colourized)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40669": {
+"title": "2 Litai (Druskininkai)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"42902": {
+"title": "2 Litai (Druskininkai; colourized)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40670": {
+"title": "2 Litai (Neringa)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"42903": {
+"title": "2 Litai (Neringa; colourized)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40671": {
+"title": "2 Litai (Palanga)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"42904": {
+"title": "2 Litai (Palanga; colourized)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"39395": {
+"title": "10 Litų (Fine Arts)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40727": {
+"title": "10 Litų (Lithuanian Science)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40729": {
+"title": "50 Litų (Pond Turtle)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40730": {
+"title": "50 Litų (Birth of Maironis)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40728": {
+"title": "50 Litų (Dionizas Poška’s ''Baubliai'')",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"41700": {
+"title": "1 Litas (Presidency of the European Union Council)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"51563": {
+"title": "2 Litai (Distaff)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"51562": {
+"title": "2 Litai (Kurenkahn)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"51558": {
+"title": "2 Litai (Puntukas)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"51560": {
+"title": "2 Litai (Stelmužė oak)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"41698": {
+"title": "25 Litai (Lithuanian Sąjūdis)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"41702": {
+"title": "50 Litų (Christening of Samogitia)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"41699": {
+"title": "50 Litų (Lithuanian Sąjūdis)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"41701": {
+"title": "50 Litų (Presidency of the European Union Council)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"41697": {
+"title": "50 Litų (Uprising of 1863-1864)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"41703": {
+"title": "100 Litų (1st Map of Grand Duchy of Lithuania)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64721": {
+"title": "10 Litų (Baltic studies)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"58348": {
+"title": "10 Litų (Cinema)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64597": {
+"title": "25 Litai (Baltic Way)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64720": {
+"title": "50 Litų (Battle of Orsha)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64719": {
+"title": "50 Litų (Baltic Way)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"59322": {
+"title": "50 Litų (Vytautas Magnus University)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"55239": {
+"title": "50 Litų (Kristijonas Donelaitis)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"70078": {
+"title": "50 Litų (Forma)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"67625": {
+"title": "1 Euro Cent",
+"min_year": 2015,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"67626": {
+"title": "2 Euro Cents",
+"min_year": 2015,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"67627": {
+"title": "5 Euro Cents",
+"min_year": 2015,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"67628": {
+"title": "10 Euro Cents",
+"min_year": 2015,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"67629": {
+"title": "20 Euro Cents",
+"min_year": 2015,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"67630": {
+"title": "50 Euro Cents",
+"min_year": 2015,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"67631": {
+"title": "1 Euro",
+"min_year": 2015,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"78191": {
+"title": "2 Euros (Lithuanian Language)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"76640": {
+"title": "2 Euros (30 Years of European Union Flag)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"67632": {
+"title": "2 Euros",
+"min_year": 2015,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"70731": {
+"title": "5 Euros (Independence)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"73637": {
+"title": "5 Euro (Literature)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"70079": {
+"title": "20 Euros (Mikalojus Radvila Juodasis)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"71496": {
+"title": "20 Euros (25 years of Independence)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"77706": {
+"title": "20 Euros (Michal Oginski)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"74077": {
+"title": "20 Euros (Struve Geodetic Arc)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"71454": {
+"title": "50 Euros (Lithuania coinage)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"86935": {
+"title": "2 Euros (Baltic Culture)",
+"min_year": 2016,
+"max_year": 2016,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"86007": {
+"title": "5 Euros (Lithuanian Science Physics)",
+"min_year": 2016,
+"max_year": 2016,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"92882": {
+"title": "20 Euros (Membership in United Nations)",
+"min_year": 2016,
+"max_year": 2016,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"92880": {
+"title": "20 Euros (Olympic Games)",
+"min_year": 2016,
+"max_year": 2016,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"116890": {
+"title": "1½ Euro (Lithuanian Hound and Žemaitukas)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"106176": {
+"title": "1½ Euro (Kaziukas Fair)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"116893": {
+"title": "2 Euros (Vilnius)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"106690": {
+"title": "5 Euros (Kaziukas Fair)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"116891": {
+"title": "10 Euros (Lithuanian Hound and Žemaitukas)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"130373": {
+"title": "20 Euros (Francysk Skaryna’s Ruthenian Bible)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"125306": {
+"title": "20 Euros (Radziwiłł Palace)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"106868": {
+"title": "20 Euros (Algirdas Julien Greimas)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"136669": {
+"title": "1½ Euro (FiDi 50)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"138603": {
+"title": "1½ Euro (Joninės (Rasos)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"132495": {
+"title": "2 Euros (Baltic States)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"140885": {
+"title": "2 Euros (Song and Dance Celebration)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"138604": {
+"title": "5 Euros (Joninės (Rasos)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"134790": {
+"title": "5 Euros (Diplomacy)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"151686": {
+"title": "5 Euros (Technological Sciences)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"134791": {
+"title": "10 Euros (Armed Forces and Militarised Organisations)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"137620": {
+"title": "20 Euro (Vydūnas)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"134792": {
+"title": "20 Euros (Legal System)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"134788": {
+"title": "50 Euros (Signatories)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"156319": {
+"title": "1½ Euro (Smelt Fishing by Attracting)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"156324": {
+"title": "1½ Euro (Mardi Gras)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"156358": {
+"title": "2 Euros (Lithuanian Multipart Songs)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"161190": {
+"title": "2 Euros (Samogitia)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"176867": {
+"title": "5 Euros (Scouts)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"156323": {
+"title": "5 Euros (Mardi Gras)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"176865": {
+"title": "10 Euros (Gender Equality)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"156320": {
+"title": "10 Euros (Smelt Fishing by Attracting)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"176866": {
+"title": "20 Euros (Sapieha Palace)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"156326": {
+"title": "50 Euro (Movement for the Struggle for Freedom of Lithuania)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"225418": {
+"title": "1½ Euro (Coin dedicated to Hope)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"228302": {
+"title": "1½ Euro (Tree Beekeeping)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"220976": {
+"title": "2 Euros (Hill of Crosses)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"215429": {
+"title": "2 Euros (Aukštaitija)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"225423": {
+"title": "5 Euros (Coin dedicated to Hope)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"245678": {
+"title": "5 Euros (Agricultural Sciences)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242380": {
+"title": "10 Euros (Vilna Gaon)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"228298": {
+"title": "10 Euros (Tree Beekeeping)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"225473": {
+"title": "19.18 Euros (Act of Independence of Lithuania)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"308361": {
+"title": "1½ Euro (Eglė - Queen of Serpents)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"301056": {
+"title": "1½ Euro (The Sea Festival)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"282044": {
+"title": "2 Euros (Žuvintas Biosphere Reserve)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"264790": {
+"title": "2 Euros (Dzūkija)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"308369": {
+"title": "5 Euros (Eglė - Queen of Serpents)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"301057": {
+"title": "5 Euros (The Sea Festival)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"308427": {
+"title": "5 Euros (Social Sciences)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"289893": {
+"title": "20 Euros (Constitution of 3 May and Mutual Pledge of the Commonwealth of the Two Nations)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"297065": {
+"title": "20 Euros (Olympic Games in Tokyo)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"332691": {
+"title": "1½ Euro (Bank of Lithuania)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"332685": {
+"title": "1½ Euro (Zuikis Puikis)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"321225": {
+"title": "2 Euros (Basketball in Lithuania)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"323472": {
+"title": "2 Euros (Erasmus Programme)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"326489": {
+"title": "2 Euros (Suvalkija)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"332689": {
+"title": "5 Euros (Zuikis Puikis)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"323325": {
+"title": "10 Euros (There Is No Planet B)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"344465": {
+"title": "10 Euros (Ukraine's Fight for Freedom)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"332694": {
+"title": "20 Euros (Bank of Lithuania)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"332697": {
+"title": "50 Euros (Bank of Lithuania)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"326490": {
+"title": "50 Euros (Constitution of the State of Lithuania)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"356346": {
+"title": "2 Euros (Together with Ukraine)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"366645": {
+"title": "5 Euros (Catholic Church in unarmed resistance)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"380157": {
+"title": "5 Euros (Herman Perelstein, founder of the Choir Ąžuoliukas)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"360140": {
+"title": "10 Euros (Vilnius)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"379294": {
+"title": "10 Euros (Educational Commission)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"415058": {
+"title": "1½ Euro (The Twelve Brothers, Twelve Black Ravens)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"431883": {
+"title": "2 Euros (Straw Garden Traditions)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"415062": {
+"title": "5 Euro (The Twelve Brothers, Twelve Black Ravens)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"407659": {
+"title": "20 Euros (Lithuania's membership in NATO and the EU)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"424364": {
+"title": "20 Euros (2024 Paris Olympics; Lithuanian Olympic movement)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"445669": {
+"title": "20 Euros (Artificial Intelligence)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"445670": {
+"title": "100 Euros (Artificial Intelligence)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"534849": {
+"title": "1½ Euro (The Lullaby)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"534860": {
+"title": "1½ Euros (ANBO aircraft)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"461086": {
+"title": "2 Euro (Defence)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"534953": {
+"title": "2 Euros (Lithuania Minor)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"534857": {
+"title": "5 Euros (The Lullaby)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"534864": {
+"title": "10 Euros (ANBO aircraft)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"463115": {
+"title": "20 Euros (Metro Cattolico - 350)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"494153": {
+"title": "50 Euros (Mikalojus Konstantinas Čiurlionis)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"564733": {
+"title": "2 Euros (Energy independence)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"604219": {
+"title": "2 Euros (Kaunas)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"574891": {
+"title": "10 Euros (Lithuanian radio)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"560754": {
+"title": "20 Euro (112)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+}
+},
+"pages": 0,
+"total": null,
+"details": {},
+"years_done": [
+1990,
+1991,
+1992,
+1993,
+1994,
+1995,
+1996,
+1997,
+1998,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015,
+2016,
+2017,
+2018,
+2019,
+2020,
+2021,
+2022,
+2023,
+2024,
+2025,
+2026
+]
+}
