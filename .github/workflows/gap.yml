@@ -6,6 +6,8 @@ on:
       step: { description: 'list или details', default: 'list' }
       cc: { description: 'страны через запятую', default: 'mn,tm,uz,tj' }
       max: { description: 'максимум запросов за запуск', default: '100' }
+      years: { description: 'годы для списка, например 1948-2003 (пусто — все)', default: '' }
+      issues: { description: '1 — запрашивать выпуски (тиражи)', default: '0' }
 permissions:
   contents: write
 concurrency: { group: catalog-update, cancel-in-progress: false }
@@ -23,6 +25,8 @@ jobs:
           GAP_STEP: ${{ inputs.step }}
           GAP_CC: ${{ inputs.cc }}
           GAP_MAX: ${{ inputs.max }}
+          GAP_YEARS: ${{ inputs.years }}
+          GAP_ISSUES: ${{ inputs.issues }}
         run: python tools/numista_gap.py
       - run: |
           git config user.name "jadiger-bot"

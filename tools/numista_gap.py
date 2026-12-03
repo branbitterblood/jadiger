@@ -17,7 +17,7 @@ STATE_P = os.path.join(ROOT, 'tools', 'numista_state.json')
 GAP = os.path.join(ROOT, 'tools', 'gap')
 MONTHLY = int(os.environ.get('NUMISTA_MONTHLY', '1900'))
 MAXN = int(os.environ.get('GAP_MAX', '100'))
-ISSUER = {'kz': 'kazakhstan', 'kg': 'kirghizistan', 'mn': 'mongolie', 'tj': 'tadjikistan', 'tm': 'turkmenistan', 'uz': 'uzbekistan_section'}
+ISSUER = {'kz': 'kazakhstan', 'kg': 'kirghizistan', 'mn': 'mongolie', 'tj': 'tadjikistan', 'tm': 'turkmenistan', 'uz': 'uzbekistan_section', 'hu': 'hongrie'}
 
 
 class Budget(Exception): pass
@@ -48,8 +48,22 @@ def main():
     step = os.environ.get('GAP_STEP', 'list')
     try:
         if step == 'list':
+            yrs = os.environ.get('GAP_YEARS', '').strip()   # «1948-2003»: список по годам (у эмитента тысячи типов всех эпох)
             for cc in os.environ.get('GAP_CC', 'mn,tm,uz,tj').split(','):
                 d = load(cc)
+                if yrs:
+                    a, b = map(int, yrs.split('-')); done = d.setdefault('years_done', [])
+                    for y in range(a, b + 1):
+                        if y in done: continue
+                        page, total = 0, None
+                        while total is None or page * 50 < total:
+                            j = get('/types', issuer=ISSUER[cc], category='coin', date=y, count=50, page=page + 1, lang='en') or {}
+                            total = j.get('count', 0); page += 1
+                            for t in j.get('types', []):
+                                d['types'][str(t['id'])] = {k: t.get(k) for k in ('title', 'min_year', 'max_year', 'object_type')}
+                            if not j.get('types'): break
+                        done.append(y); save(cc, d)
+                    print(cc, 'типов:', len(d['types']), 'годы:', len(done)); continue
                 while d['total'] is None or d['pages'] * 50 < d['total']:
                     j = get('/types', issuer=ISSUER[cc], category='coin', count=50, page=d['pages'] + 1, lang='en') or {}
                     d['total'] = j.get('count', 0); d['pages'] += 1
