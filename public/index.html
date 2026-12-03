@@ -2401,7 +2401,7 @@ window.addEventListener('popstate', () => {
 });
 function renderSpecs(id) {
   const coin = COINS[id], C = COUNTRIES[coin.country];
-  const rows = [['Страна', C.name], ['Эмитент', C.issuer], ['Серия', coin.series], [coin.date.length === 4 ? 'Год выпуска' : 'Дата выпуска', coin.date], ['Номинал', coin.nom ? (coin.nom < 1 ? nomFmt(coin.country, coin.nom) : fmt(coin.nom) + ' ' + curOf(coin.country, coin.nom)) : '—'], ['Металл', coin.metal],
+  const rows = [['Страна', C.name], ['Эмитент', C.issuer], ['Серия', coin.series], [coin.date.length === 4 ? 'Год выпуска' : 'Дата выпуска', coin.date], ['Номинал', coin.nom ? (coin.nom < 1 ? nomFmt(coin.country, coin.nom, coin.year) : fmt(coin.nom) + ' ' + curOf(coin.country, coin.nom, coin.year)) : '—'], ['Металл', coin.metal],
     ['Вес', coin.weight ? coin.weight + ' г' : '—'], ...(SHAPES[id] ? [['Форма', SHAPES[id].k]] : []), ...(SIZES[id] ? [['Размер', SIZES[id]]] : coin.diam > 0 ? [[SHAPES[id] ? 'Размер (по НБ)' : 'Диаметр', coin.diam + ' мм']] : SHAPES[id] ? [] : [['Диаметр', '—']]), ['Качество', coin.quality || '—'], ['Тираж', coin.mintage ? fmt(coin.mintage) + ' шт.' : '—']];
   if (NB_PRICE[id]) rows.push([coin.country === 'kg' ? 'Цена в магазине НБКР' : coin.country === 'mn' ? 'Цена в магазине Банка Монголии' : coin.country === 'by' ? 'Цена в кассах Нацбанка Беларуси' : coin.country === 'am' ? 'Цена в салоне ЦБ Армении' : coin.country === 'az' ? 'Цена продажи ЦБ Азербайджана' : coin.country === 'ge' ? 'Цена в магазине Музея денег НБ Грузии' : 'Цена в магазине Нацбанка', fmt(NB_PRICE[id]) + ' ' + C.sym]);
   rows.splice(2, 0, ['Раздел', coin.section]);
