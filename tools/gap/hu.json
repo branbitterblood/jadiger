@@ -1,0 +1,2630 @@
+{
+"types": {
+"4908": {
+"title": "5 Fillér",
+"min_year": 1948,
+"max_year": 1951,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"8674": {
+"title": "10 Fillér",
+"min_year": 1946,
+"max_year": 1950,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"7215": {
+"title": "20 Fillér",
+"min_year": 1946,
+"max_year": 1950,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"2547": {
+"title": "50 Fillér",
+"min_year": 1948,
+"max_year": 1948,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"315157": {
+"title": "5 Forint - Revolution of 1848 (Trial Strike)",
+"min_year": 1948,
+"max_year": 1948,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"12870": {
+"title": "5 Forint - Revolution of 1848",
+"min_year": 1948,
+"max_year": 1948,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"18475": {
+"title": "10 Forint - Revolution of 1848",
+"min_year": 1948,
+"max_year": 1948,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"33273": {
+"title": "20 Forint (Revolution of 1848)",
+"min_year": 1948,
+"max_year": 1948,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"10838": {
+"title": "1 Forint",
+"min_year": 1946,
+"max_year": 1949,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"1992": {
+"title": "1 Forint",
+"min_year": 1949,
+"max_year": 1952,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"2746": {
+"title": "2 Fillér",
+"min_year": 1950,
+"max_year": 1989,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"35742": {
+"title": "10 Fillér",
+"min_year": 1950,
+"max_year": 1950,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"1997": {
+"title": "10 Fillér",
+"min_year": 1950,
+"max_year": 1966,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"1996": {
+"title": "2 Forint",
+"min_year": 1950,
+"max_year": 1952,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"37608": {
+"title": "2 Forint (Trial Strike)",
+"min_year": 1950,
+"max_year": 1952,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"2745": {
+"title": "5 Fillér",
+"min_year": 1953,
+"max_year": 1989,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"1993": {
+"title": "20 Fillér",
+"min_year": 1953,
+"max_year": 1966,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"7889": {
+"title": "50 Fillér",
+"min_year": 1953,
+"max_year": 1966,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"24052": {
+"title": "10 Forint (Anniversary of Forint)",
+"min_year": 1956,
+"max_year": 1956,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"32421": {
+"title": "20 Forint (10th Anniversary of Forint)",
+"min_year": 1956,
+"max_year": 1956,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"41669": {
+"title": "25 Forint (10th Anniversary of Forint)",
+"min_year": 1956,
+"max_year": 1956,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"4058": {
+"title": "1 Forint",
+"min_year": 1957,
+"max_year": 1966,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"6940": {
+"title": "2 Forint",
+"min_year": 1957,
+"max_year": 1962,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"34293": {
+"title": "25 Forint (Ferenc Liszt)",
+"min_year": 1961,
+"max_year": 1961,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34294": {
+"title": "25 Forint (Béla Bartók)",
+"min_year": 1961,
+"max_year": 1961,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34295": {
+"title": "50 Forint (Ferenc Liszt)",
+"min_year": 1961,
+"max_year": 1961,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34296": {
+"title": "50 Forint (Ferenc Liszt)",
+"min_year": 1961,
+"max_year": 1961,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34297": {
+"title": "50 Forint (Béla Bartók)",
+"min_year": 1961,
+"max_year": 1961,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34298": {
+"title": "50 Forint (Béla Bartók)",
+"min_year": 1961,
+"max_year": 1961,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34303": {
+"title": "100 Forint (Ferenc Liszt)",
+"min_year": 1961,
+"max_year": 1961,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34304": {
+"title": "100 Forint (Béla Bartók)",
+"min_year": 1961,
+"max_year": 1961,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"33891": {
+"title": "500 Forint (Ferenc Liszt)",
+"min_year": 1961,
+"max_year": 1961,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"33890": {
+"title": "500 Forint (Béla Bartók)",
+"min_year": 1961,
+"max_year": 1961,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"6409": {
+"title": "2 Forint",
+"min_year": 1962,
+"max_year": 1966,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"42574": {
+"title": "2 Fillér (Set Issue)",
+"min_year": 1966,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"42575": {
+"title": "5 Fillér (Set Issue)",
+"min_year": 1966,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"11113": {
+"title": "10 Fillér (Set Issue)",
+"min_year": 1966,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"11114": {
+"title": "20 Fillér (Set Issue)",
+"min_year": 1966,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"42576": {
+"title": "50 Fillér (Set Issue)",
+"min_year": 1966,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"11112": {
+"title": "1 Forint (Set Issue)",
+"min_year": 1966,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"14952": {
+"title": "2 Forint (Set Issue)",
+"min_year": 1966,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"14949": {
+"title": "5 Forint (Lajos Kossuth - Set Issue)",
+"min_year": 1966,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"14954": {
+"title": "25 Forint (Zrínyi Miklós)",
+"min_year": 1966,
+"max_year": 1966,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"14953": {
+"title": "50 Forint (Zrínyi Miklós)",
+"min_year": 1966,
+"max_year": 1966,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"33124": {
+"title": "100 Forint (Zrínyi Miklós)",
+"min_year": 1966,
+"max_year": 1966,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34351": {
+"title": "500 Forint (Zrínyi Miklós)",
+"min_year": 1966,
+"max_year": 1966,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34373": {
+"title": "1000 Forint (Zrínyi Miklós)",
+"min_year": 1966,
+"max_year": 1966,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"1075": {
+"title": "10 Fillér",
+"min_year": 1967,
+"max_year": 1989,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"2368": {
+"title": "20 Fillér",
+"min_year": 1967,
+"max_year": 1989,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"1892": {
+"title": "50 Fillér",
+"min_year": 1967,
+"max_year": 1989,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"1124": {
+"title": "1 Forint",
+"min_year": 1967,
+"max_year": 1989,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"10564": {
+"title": "5 Forint (Lajos Kossuth)",
+"min_year": 1967,
+"max_year": 1968,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"18733": {
+"title": "25 Forint (Zoltán Kodály)",
+"min_year": 1967,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"18721": {
+"title": "50 Forint (Zoltán Kodály)",
+"min_year": 1967,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"26475": {
+"title": "100 Forint (Zoltán Kodály)",
+"min_year": 1967,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"66610": {
+"title": "500 Forint (Zoltán Kodály)",
+"min_year": 1967,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"33889": {
+"title": "1000 Forint (Zoltán Kodály)",
+"min_year": 1967,
+"max_year": 1967,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34299": {
+"title": "50 Forint (Ignác Semmelweis)",
+"min_year": 1968,
+"max_year": 1968,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"33583": {
+"title": "50 Forint (Ignác Semmelweis)",
+"min_year": 1968,
+"max_year": 1968,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34305": {
+"title": "100 Forint (Ignác Semmelweis)",
+"min_year": 1968,
+"max_year": 1968,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34306": {
+"title": "100 Forint (Ignác Semmelweis)",
+"min_year": 1968,
+"max_year": 1968,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"311491": {
+"title": "100 Forint (Ignác Semmelweis; Reverse Trial)",
+"min_year": 1968,
+"max_year": 1968,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"33888": {
+"title": "200 Forint (Ignác Semmelweis)",
+"min_year": 1968,
+"max_year": 1968,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"311492": {
+"title": "200 Forint (Ignác Semmelweis; Reverse Trial)",
+"min_year": 1968,
+"max_year": 1968,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"34352": {
+"title": "500 Forint (Ignác Semmelweis)",
+"min_year": 1968,
+"max_year": 1968,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"33887": {
+"title": "1000 Forint (Ignác Semmelweis)",
+"min_year": 1968,
+"max_year": 1968,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34300": {
+"title": "50 Forint (Republic of Councils)",
+"min_year": 1969,
+"max_year": 1969,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34307": {
+"title": "100 Forint (Republic of Councils)",
+"min_year": 1969,
+"max_year": 1969,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"1893": {
+"title": "2 Forint",
+"min_year": 1970,
+"max_year": 1989,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"21185": {
+"title": "50 Forint (Liberation)",
+"min_year": 1970,
+"max_year": 1970,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34308": {
+"title": "100 Forint (Liberation)",
+"min_year": 1970,
+"max_year": 1970,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"1894": {
+"title": "5 Forint (Lajos Kossuth; large issue)",
+"min_year": 1971,
+"max_year": 1982,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"1895": {
+"title": "10 Forint",
+"min_year": 1971,
+"max_year": 1982,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"34301": {
+"title": "50 Forint (King Saint Stephen)",
+"min_year": 1972,
+"max_year": 1972,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"25681": {
+"title": "100 Forint (King Saint Stephen)",
+"min_year": 1972,
+"max_year": 1972,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"26135": {
+"title": "100 Forint (Buda and Pest Unification Centennial)",
+"min_year": 1972,
+"max_year": 1972,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"28768": {
+"title": "50 Forint (Sándor Petőfi)",
+"min_year": 1973,
+"max_year": 1973,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"28274": {
+"title": "100 Forint (Sándor Petőfi)",
+"min_year": 1973,
+"max_year": 1973,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"33828": {
+"title": "100 Korona - Francis Joseph I",
+"min_year": 1907,
+"max_year": 1974,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"27449": {
+"title": "50 Forint (National Bank)",
+"min_year": 1974,
+"max_year": 1974,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"611410": {
+"title": "50 Forint (National Bank, Trial Strike)",
+"min_year": 1974,
+"max_year": 1974,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"16854": {
+"title": "100 Forint (KGST)",
+"min_year": 1974,
+"max_year": 1974,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12878": {
+"title": "100 Forint (National Bank)",
+"min_year": 1974,
+"max_year": 1974,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"611402": {
+"title": "100 Forint (National Bank, Trial Strike)",
+"min_year": 1974,
+"max_year": 1974,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"318334": {
+"title": "200 Forint - Liberation (Trial Strike)",
+"min_year": 1975,
+"max_year": 1975,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"34309": {
+"title": "200 Forint (Liberation)",
+"min_year": 1975,
+"max_year": 1975,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34310": {
+"title": "200 Forint (Hungarian Academy of Science)",
+"min_year": 1975,
+"max_year": 1975,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34312": {
+"title": "200 Forint (II Rákóczi Ferenc)",
+"min_year": 1976,
+"max_year": 1976,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34342": {
+"title": "200 Forint (Mihály Munkácsy)",
+"min_year": 1976,
+"max_year": 1976,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"32043": {
+"title": "200 Forint (Pál Szinyei Merse)",
+"min_year": 1976,
+"max_year": 1976,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34343": {
+"title": "200 Forint (Gyula Derkovits)",
+"min_year": 1976,
+"max_year": 1976,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34344": {
+"title": "200 Forint (Ádám Mányoki)",
+"min_year": 1977,
+"max_year": 1977,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"28337": {
+"title": "200 Forint (Tivadar Csontváry Kosztka)",
+"min_year": 1977,
+"max_year": 1977,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34345": {
+"title": "200 Forint (József Rippl-Rónai)",
+"min_year": 1977,
+"max_year": 1977,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34346": {
+"title": "200 Forint (Hungarian National Museum)",
+"min_year": 1977,
+"max_year": 1977,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34347": {
+"title": "200 Forint (First Hungarian Gold Forint)",
+"min_year": 1978,
+"max_year": 1978,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34348": {
+"title": "200 Forint (International Year of the Child)",
+"min_year": 1979,
+"max_year": 1979,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34349": {
+"title": "200 Forint (Gabriel Bethlen)",
+"min_year": 1979,
+"max_year": 1979,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"6504": {
+"title": "100 Forint (Space Flight)",
+"min_year": 1980,
+"max_year": 1980,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"318336": {
+"title": "200 Forint - XIII Winter Olympics, Lake Placid (Trial Strike)",
+"min_year": 1980,
+"max_year": 1980,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"32468": {
+"title": "200 Forint (XIII Winter Olympics, Lake Placid)",
+"min_year": 1980,
+"max_year": 1980,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34353": {
+"title": "500 Forint (Winter Olympics - Lake Placid)",
+"min_year": 1980,
+"max_year": 1980,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12872": {
+"title": "10 Forint (FAO)",
+"min_year": 1981,
+"max_year": 1981,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12879": {
+"title": "100 Forint (FAO)",
+"min_year": 1981,
+"max_year": 1981,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"37119": {
+"title": "100 Forint (1300th Anniversary of Bulgaria)",
+"min_year": 1981,
+"max_year": 1981,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12901": {
+"title": "500 Forint (Béla Bartók)",
+"min_year": 1981,
+"max_year": 1981,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34354": {
+"title": "500 Forint (World Football Championship)",
+"min_year": 1981,
+"max_year": 1981,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34355": {
+"title": "500 Forint (World Football Championship)",
+"min_year": 1981,
+"max_year": 1981,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"401255": {
+"title": "5 Forint (Trial Strike)",
+"min_year": 1982,
+"max_year": 1982,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"585593": {
+"title": "10 Forint (Trial Strike)",
+"min_year": 1982,
+"max_year": 1982,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"401268": {
+"title": "20 Forint (Trial Strike)",
+"min_year": 1982,
+"max_year": 1982,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"1995": {
+"title": "20 Forint",
+"min_year": 1982,
+"max_year": 1989,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"12880": {
+"title": "100 Forint (World Football Championship)",
+"min_year": 1982,
+"max_year": 1982,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12864": {
+"title": "20 Fillér (FAO)",
+"min_year": 1983,
+"max_year": 1983,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12871": {
+"title": "5 Forint (FAO)",
+"min_year": 1983,
+"max_year": 1983,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"4056": {
+"title": "5 Forint (Lajos Kossuth; small issue)",
+"min_year": 1983,
+"max_year": 1989,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"12873": {
+"title": "10 Forint (FAO)",
+"min_year": 1983,
+"max_year": 1983,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"811": {
+"title": "10 Forint",
+"min_year": 1983,
+"max_year": 1989,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"12881": {
+"title": "100 Forint (FAO)",
+"min_year": 1983,
+"max_year": 1983,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12877": {
+"title": "100 Forint (Simon Bolivar)",
+"min_year": 1983,
+"max_year": 1983,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"11423": {
+"title": "100 Forint (Count István Széchenyi)",
+"min_year": 1983,
+"max_year": 1983,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12883": {
+"title": "100 Forint (Béla Czóbel)",
+"min_year": 1983,
+"max_year": 1983,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"611340": {
+"title": "500 Forint (Decade for Women, Trial Strike)",
+"min_year": 1983,
+"max_year": 1983,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"12875": {
+"title": "20 Forint (Forestry for Development)",
+"min_year": 1984,
+"max_year": 1984,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12882": {
+"title": "100 Forint (Sándor Kőrösi Csoma)",
+"min_year": 1984,
+"max_year": 1984,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12884": {
+"title": "100 Forint (Forestry for Development)",
+"min_year": 1984,
+"max_year": 1984,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"22818": {
+"title": "500 Forint (Decade for Women)",
+"min_year": 1984,
+"max_year": 1984,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34356": {
+"title": "500 Forint (Cross Country Skiers)",
+"min_year": 1984,
+"max_year": 1984,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34357": {
+"title": "500 Forint (Los Angeles Olympics)",
+"min_year": 1984,
+"max_year": 1984,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12876": {
+"title": "20 Forint (FAO)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12885": {
+"title": "100 Forint (European Pond Turtle)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12886": {
+"title": "100 Forint (Otter)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12889": {
+"title": "100 Forint (Wildcat)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12888": {
+"title": "100 Forint (World Football Championship)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12887": {
+"title": "100 Forint (World Football Championship)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12890": {
+"title": "100 Forint (Budapest Cultural Forum)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"29224": {
+"title": "100 Forint (FAO)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"32260": {
+"title": "200 Forint (Otter)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34350": {
+"title": "200 Forint (European Pond Turtle)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"32257": {
+"title": "200 Forint (Wildcat)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34358": {
+"title": "500 Forint (Budapest Cultural Forum)",
+"min_year": 1985,
+"max_year": 1985,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12891": {
+"title": "100 Forint (András Fáy)",
+"min_year": 1986,
+"max_year": 1986,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34359": {
+"title": "500 Forint (Football Championship - Football Players)",
+"min_year": 1986,
+"max_year": 1986,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34360": {
+"title": "500 Forint (World Football Championship - Stadium)",
+"min_year": 1986,
+"max_year": 1986,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34361": {
+"title": "500 Forint (Reoccupation of Buda from the Ottomans)",
+"min_year": 1986,
+"max_year": 1986,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34362": {
+"title": "500 Forint (Speed Skater)",
+"min_year": 1986,
+"max_year": 1986,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34363": {
+"title": "500 Forint (Summer Olympic Games - Wrestlers)",
+"min_year": 1987,
+"max_year": 1987,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34302": {
+"title": "50 Forint (World Wildlife Foundation)",
+"min_year": 1988,
+"max_year": 1988,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12892": {
+"title": "100 Forint (Football World Championship)",
+"min_year": 1988,
+"max_year": 1988,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"28772": {
+"title": "100 Forint (European Football Championship)",
+"min_year": 1988,
+"max_year": 1988,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34364": {
+"title": "500 Forint (World Wildlife Fund)",
+"min_year": 1988,
+"max_year": 1988,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34365": {
+"title": "500 Forint (St. Stephen)",
+"min_year": 1988,
+"max_year": 1988,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34366": {
+"title": "500 Forint (European Football Championship)",
+"min_year": 1988,
+"max_year": 1988,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34368": {
+"title": "500 Forint (World Football Championship)",
+"min_year": 1988,
+"max_year": 1988,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34369": {
+"title": "500 Forint (World Football Championship)",
+"min_year": 1988,
+"max_year": 1988,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34367": {
+"title": "750 Forint (Football World Championship 1998)",
+"min_year": 1988,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"605746": {
+"title": "1 Forint (Trial Strike)",
+"min_year": 1989,
+"max_year": 1989,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"44473": {
+"title": "1 Forint (Transitional coinage)",
+"min_year": 1989,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"605747": {
+"title": "2 Forint (Trial Strike)",
+"min_year": 1989,
+"max_year": 1989,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"44474": {
+"title": "2 Forint (Transitional coinage)",
+"min_year": 1989,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"605750": {
+"title": "5 Forint (Trial Strike)",
+"min_year": 1989,
+"max_year": 1989,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"44475": {
+"title": "5 Forint (Transitional coinage)",
+"min_year": 1989,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"605751": {
+"title": "10 Forint (Trial Strike)",
+"min_year": 1989,
+"max_year": 1989,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"44476": {
+"title": "10 Forint (Transitional coinage)",
+"min_year": 1989,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"605753": {
+"title": "20 Forint (Trial Strike)",
+"min_year": 1989,
+"max_year": 1989,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"44477": {
+"title": "20 Forint (Transitional coinage)",
+"min_year": 1989,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12893": {
+"title": "100 Forint (Football World Championship 1990)",
+"min_year": 1989,
+"max_year": 1989,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34370": {
+"title": "500 Forint (Save the Children Fund)",
+"min_year": 1989,
+"max_year": 1989,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34372": {
+"title": "500 Forint (XXV. Summer Olympic Games)",
+"min_year": 1989,
+"max_year": 1989,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34377": {
+"title": "500 Forint (Albertville Winter Olympics 1992)",
+"min_year": 1989,
+"max_year": 1989,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"603782": {
+"title": "2 Fillér (Trial Strike)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"13500": {
+"title": "2 Fillér",
+"min_year": 1990,
+"max_year": 1992,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"603783": {
+"title": "5 Fillér (Trial Strike)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"13504": {
+"title": "5 Fillér",
+"min_year": 1990,
+"max_year": 1992,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"603786": {
+"title": "10 Fillér (Trial Strike)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"4057": {
+"title": "10 Fillér",
+"min_year": 1990,
+"max_year": 1996,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"603795": {
+"title": "20 Fillér (Trial Strike)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"6324": {
+"title": "20 Fillér",
+"min_year": 1990,
+"max_year": 1996,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"603799": {
+"title": "50 Fillér (Trial Strike)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"2590": {
+"title": "50 Fillér",
+"min_year": 1990,
+"max_year": 1999,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"12894": {
+"title": "100 Forint (András Fáy)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34375": {
+"title": "100 Forint (SOS Children's Village)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"29849": {
+"title": "100 Forint (Hungarian Theatre)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34378": {
+"title": "500 Forint (King Matthias and Queen Beatrix)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34379": {
+"title": "500 Forint (King Matthias - Buda Civitas Regia)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34380": {
+"title": "500 Forint (Ferenc Kölcsey)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34477": {
+"title": "5000 Forint (King Matthias)",
+"min_year": 1990,
+"max_year": 1990,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"25689": {
+"title": "100 Forint (Papal Visit)",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"33847": {
+"title": "500 Forint (Papal Visit)",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34381": {
+"title": "500 Forint (István Széchenyi)",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34479": {
+"title": "10 000 Forint (Papal Visit)",
+"min_year": 1991,
+"max_year": 1991,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"603812": {
+"title": "1 Forint (Trial Strike)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"1999": {
+"title": "1 Forint",
+"min_year": 1992,
+"max_year": 2008,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"603819": {
+"title": "2 Forint (Trial Strike)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"812": {
+"title": "2 Forint",
+"min_year": 1992,
+"max_year": 2008,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"603830": {
+"title": "5 Forint (Trial Strike)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"1998": {
+"title": "5 Forint",
+"min_year": 1992,
+"max_year": 2011,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"603912": {
+"title": "10 Forint (Szeged Mint; Pattern)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"603910": {
+"title": "10 Forint (Trial Strike)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"810": {
+"title": "10 Forint",
+"min_year": 1992,
+"max_year": 2011,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"603959": {
+"title": "20 Forint (Trial Strike)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"809": {
+"title": "20 Forint",
+"min_year": 1992,
+"max_year": 2011,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"604842": {
+"title": "50 Forint (Trial Strike)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"808": {
+"title": "50 Forint",
+"min_year": 1992,
+"max_year": 2011,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"605569": {
+"title": "100 Forint (Trial Strike)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"2607": {
+"title": "100 Forint",
+"min_year": 1992,
+"max_year": 1998,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"34376": {
+"title": "200 Forint (White Storks)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"401257": {
+"title": "200 Forint (Trial Strike)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"10042": {
+"title": "200 Forint (National Bank)",
+"min_year": 1992,
+"max_year": 1993,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"605717": {
+"title": "200 Forint (Trial Strike)",
+"min_year": 1992,
+"max_year": 1993,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"34382": {
+"title": "500 Forint (Károly Róbert of Anjou)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34383": {
+"title": "500 Forint (Canonization of King Ladislaus I)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34384": {
+"title": "500 Forint (Telstar 1 Satelite)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34481": {
+"title": "10 000 Forint (Károly Róbert)",
+"min_year": 1992,
+"max_year": 1992,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34385": {
+"title": "500 Forint (Old Danube Ship \"Árpád\")",
+"min_year": 1993,
+"max_year": 1993,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34386": {
+"title": "500 Forint (European Currency Union - ECU)",
+"min_year": 1993,
+"max_year": 1993,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34387": {
+"title": "500 Forint (EXPO '96)",
+"min_year": 1993,
+"max_year": 1993,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34449": {
+"title": "1000 Forint (World Cup Soccer USA)",
+"min_year": 1993,
+"max_year": 1993,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34480": {
+"title": "10 000 Forint (Ferenc Erkel)",
+"min_year": 1993,
+"max_year": 1993,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"605719": {
+"title": "200 Forint (Trial Strike)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"6505": {
+"title": "200 Forint (Deák Ferenc)",
+"min_year": 1994,
+"max_year": 1998,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"34388": {
+"title": "500 Forint (Old Danube Ship \"Carolina\")",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"17480": {
+"title": "500 Forint (Lajos Kossuth)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34389": {
+"title": "500 Forint (European Currency Union - ECU)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34450": {
+"title": "1000 Forint (Atlanta Olympics - Swimmers)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"611406": {
+"title": "1000 Forint (Atlanta Olympics - Swimmers, Trial Strike)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"34451": {
+"title": "1000 Forint (Fragile!)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34478": {
+"title": "5000 Forint (Great Bustard Bird)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"401269": {
+"title": "10 Forint - FAO (Pattern)",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"401271": {
+"title": "100 Forint - FAO (Trial Strike)",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"34452": {
+"title": "1000 Forint (Old Danube Ship \"Hableány\")",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34453": {
+"title": "1000 Forint (1000 years of Pannonhalma Abbey)",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34454": {
+"title": "1000 Forint (Atlanta Olympics - Fencing)",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34455": {
+"title": "1000 Forint (European Union Integration)",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"605589": {
+"title": "100 Forint (Trial Strike)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"807": {
+"title": "100 Forint",
+"min_year": 1996,
+"max_year": 2011,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"34458": {
+"title": "2000 Forint (50 years of Forint)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34457": {
+"title": "2000 Forint (1100th Anniversary of Hungarian Nationhood)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34482": {
+"title": "20 000 Forint (1100th Anniversary of Hungarian Nationhood)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"21791": {
+"title": "2000 Forint (Old Balaton ships \"Helka and Kelén\")",
+"min_year": 1997,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34459": {
+"title": "2000 Forint (Integration into the European Union)",
+"min_year": 1997,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12895": {
+"title": "100 Forint (Revolution of 1848)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34391": {
+"title": "750 Forint (Unification of Buda and Pest)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34460": {
+"title": "2000 Forint (Hungarian Revolution of 1848-49)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34461": {
+"title": "2000 Forint (UNICEF - For the Children of the World)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34462": {
+"title": "2000 Forint (World Wildlife Fund)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34463": {
+"title": "2000 Forint (Old Balaton Ship: \"Phoenix\")",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34464": {
+"title": "2000 Forint (Loránd Eötvös)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34465": {
+"title": "2000 Forint (Integration into the European Union)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34483": {
+"title": "20 000 Forint (Lajos Batthyány)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34374": {
+"title": "75 Forint (National Bank of Hungary)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34466": {
+"title": "2000 Forint (Millennium)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34467": {
+"title": "2000 Forint (XXVII Olympics Sydney)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34468": {
+"title": "3000 Forint (Integration into the European Union)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34469": {
+"title": "3000 Forint (Hungarian Kingdom)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"44158": {
+"title": "20 000 Forint (Hungarian Millennium)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"7696": {
+"title": "200 Forint (End of Millennium)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34470": {
+"title": "3000 Forint (European Beaver)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34471": {
+"title": "3000 Forint (Gábor Dénes)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34472": {
+"title": "3000 Forint (Ferenc Liszt Music Academy)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"32751": {
+"title": "2x 2000 Forint (Zsuzsanna Lorántffy)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12899": {
+"title": "200 Forint (Lúdas Matyi)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12898": {
+"title": "200 Forint (János vitéz)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12897": {
+"title": "200 Forint (Toldi)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"12896": {
+"title": "200 Forint (A Pál utcai fiúk)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34473": {
+"title": "3000 Forint (Hungarian Coinage Millennium)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34474": {
+"title": "3000 Forint (Centennial of First Hungarian Film)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"32758": {
+"title": "4000 Forint (Gödöllő Artist Colony)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34484": {
+"title": "20 000 Forint (Millennium of Hungarian Coinage)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"44159": {
+"title": "100 000 Forint (Saint Stephen)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"16051": {
+"title": "100 Forint (Lajos Kossuth)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"605597": {
+"title": "100 Forint (Lajos Kossuth; Trial Strike)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"12900": {
+"title": "500 Forint (Farkas Kempelen)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34390": {
+"title": "500 Forint (Ernő Rubik)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34456": {
+"title": "1000 Forint (Message - Mercury)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34475": {
+"title": "3000 Forint (Hortobágy National Park)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34571": {
+"title": "3000 Forint (Széchenyi Library)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34572": {
+"title": "3000 Forint (János Bolyai)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34476": {
+"title": "3000 Forint (Margit Kovács)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"8623": {
+"title": "20 Forint - Deák Ferenc",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"603966": {
+"title": "20 Forint - Deák Ferenc (Trial Strike)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 6,
+"name": "Patterns"
+}
+},
+"34575": {
+"title": "5000 Forint (Budapest Philharmonic Society)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34576": {
+"title": "5000 Forint (János Neumann)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34577": {
+"title": "5000 Forint (Rákóczi's War of Liberation)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34488": {
+"title": "5000 Forint (Hollókő)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+}
+},
+"pages": 0,
+"total": null,
+"details": {},
+"years_done": [
+1948,
+1949,
+1950,
+1951,
+1952,
+1953,
+1954,
+1955,
+1956,
+1957,
+1958,
+1959,
+1960,
+1961,
+1962,
+1963,
+1964,
+1965,
+1966,
+1967,
+1968,
+1969,
+1970,
+1971,
+1972,
+1973,
+1974,
+1975,
+1976,
+1977,
+1978,
+1979,
+1980,
+1981,
+1982,
+1983,
+1984,
+1985,
+1986,
+1987,
+1988,
+1989,
+1990,
+1991,
+1992,
+1993,
+1994,
+1995,
+1996,
+1997,
+1998,
+1999,
+2000,
+2001,
+2002,
+2003
+]
+}
