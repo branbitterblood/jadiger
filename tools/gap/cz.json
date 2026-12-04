@@ -1,0 +1,2146 @@
+{
+"types": {
+"2157": {
+"title": "10 Haléřů",
+"min_year": 1993,
+"max_year": 2003,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"2151": {
+"title": "20 Haléřů",
+"min_year": 1993,
+"max_year": 2003,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"2156": {
+"title": "50 Haléřů",
+"min_year": 1993,
+"max_year": 2008,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"2150": {
+"title": "1 Koruna",
+"min_year": 1993,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"2155": {
+"title": "2 Koruny",
+"min_year": 1993,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"2149": {
+"title": "5 Korun",
+"min_year": 1993,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"2152": {
+"title": "10 Korun",
+"min_year": 1993,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"2148": {
+"title": "20 Korun",
+"min_year": 1993,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"3968": {
+"title": "50 Korun",
+"min_year": 1993,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"30078": {
+"title": "200 Korun (St. Vitus Cathedral)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30123": {
+"title": "200 Korun (Allied Landings in Normandy)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30124": {
+"title": "200 Korun (Tram in Brno)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30143": {
+"title": "200 Korun (Environmental Protection)",
+"min_year": 1994,
+"max_year": 1994,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30144": {
+"title": "200 Korun (Victory over Fascism)",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30195": {
+"title": "200 Korun (Pavel Josef Šafařík)",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30196": {
+"title": "200 Korun (United Nations)",
+"min_year": 1995,
+"max_year": 1995,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84580": {
+"title": "1000 Korun (Silesian Three Ducat)",
+"min_year": 1995,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84581": {
+"title": "2500 Korun (Moravian Thaler)",
+"min_year": 1995,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84582": {
+"title": "5000 Korun (Bohemian Small Groschen)",
+"min_year": 1995,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84583": {
+"title": "10 000 Korun (Pragergroschen)",
+"min_year": 1995,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30200": {
+"title": "200 Korun (Czech Philharmonic)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30227": {
+"title": "200 Korun (Karel Svolinský)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30228": {
+"title": "200 Korun (Jean-Baptiste Gaspard Deburau)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30229": {
+"title": "200 Korun (Czech Christmas Mass)",
+"min_year": 1996,
+"max_year": 1996,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30230": {
+"title": "200 Korun (The \"Präsident\")",
+"min_year": 1997,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30231": {
+"title": "200 Korun (Death of St. Adalbert)",
+"min_year": 1997,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30232": {
+"title": "200 Korun (Czech Amateur Athletic Union)",
+"min_year": 1997,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30234": {
+"title": "200 Korun (Monastery Na Slovanech - Emauzy)",
+"min_year": 1997,
+"max_year": 1997,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30235": {
+"title": "200 Korun (Charles University)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30236": {
+"title": "200 Korun (František Palacký)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30283": {
+"title": "200 Korun (King Přemysl I Otakar)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30284": {
+"title": "200 Korun (František Kmoch)",
+"min_year": 1998,
+"max_year": 1998,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84600": {
+"title": "1000 Korun (Karlštejn Castle)",
+"min_year": 1998,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84599": {
+"title": "2500 Korun (Bohemian Crown Legal Documents)",
+"min_year": 1998,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84598": {
+"title": "5000 Korun (Charles University)",
+"min_year": 1998,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84597": {
+"title": "10 000 Korun (Prague's New Town)",
+"min_year": 1998,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30285": {
+"title": "200 Korun (NATO)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30358": {
+"title": "200 Korun (Academy of Fine Arts)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30359": {
+"title": "200 Korun (Brno University of Technology)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30360": {
+"title": "200 Korun (Ondřej Sekora)",
+"min_year": 1999,
+"max_year": 1999,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"6667": {
+"title": "10 Korun (Year 2000)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"3969": {
+"title": "20 Korun (Year 2000)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"30370": {
+"title": "200 Korun (Currency Reform of Wenceslaus II)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30371": {
+"title": "200 Korun (Vítězslav Nezval)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30372": {
+"title": "200 Korun (Zdeněk Fibich)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30373": {
+"title": "200 Korun (International Monetary Fund)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30546": {
+"title": "200 Korun (New Millennium)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"67056": {
+"title": "2000 Korun (New Millennium)",
+"min_year": 2000,
+"max_year": 2000,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30668": {
+"title": "200 Korun (Jaroslav Seifert)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"20754": {
+"title": "200 Korun (Czech Football Association)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30669": {
+"title": "200 Korun (Kilián Ignác Dientzenhofer)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30670": {
+"title": "200 Korun (Euro Currency System)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30548": {
+"title": "200 Korun (František Škroup)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81303": {
+"title": "2000 Korun (Romanesque - Rotunda in Znojmo)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81305": {
+"title": "2000 Korun (Early Gothic - Monastery in Vyšší Brod)",
+"min_year": 2001,
+"max_year": 2001,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30680": {
+"title": "200 Korun (Saint Zdislava of Lemberk)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30681": {
+"title": "200 Korun (Emil Holub)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30726": {
+"title": "200 Korun (George of Poděbrady)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30727": {
+"title": "200 Korun (Mikoláš Aleš)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81307": {
+"title": "2000 Korun (Renaissance - Castle in Litomyšl)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81306": {
+"title": "2000 Korun (High Gothic - Fountain in Kutná Hora)",
+"min_year": 2002,
+"max_year": 2002,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30728": {
+"title": "200 Korun (Jaroslav Vrchlický)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30732": {
+"title": "200 Korun (Josef Thomayer)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30734": {
+"title": "200 Korun (First Electrified Railway)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30737": {
+"title": "200 Korun (Bohemian Skiers' Union)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83720": {
+"title": "2000 Korun (Late Renaissance - House Gables in Slavonice)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83991": {
+"title": "2000 Korun (Baroque - Castle Buchlovice)",
+"min_year": 2003,
+"max_year": 2003,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30740": {
+"title": "200 Korun (Jakub Krčín of Jelčany and Sedlčany)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"20755": {
+"title": "200 Korun (Accession to the European Union)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30777": {
+"title": "200 Korun (Prokop Diviš)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30835": {
+"title": "200 Korun (Leoš Janáček)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30837": {
+"title": "200 Korun (Kralice Bible)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83996": {
+"title": "2000 Korun (Neo-Gothic - Hluboká Castle)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83995": {
+"title": "2000 Korun (Empire - Kačina Castle)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"67057": {
+"title": "2500 Korun (Accession to the European Union)",
+"min_year": 2004,
+"max_year": 2004,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30839": {
+"title": "200 Korun (Jan Werich and Jiří Voskovec)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30903": {
+"title": "200 Korun (Car Production in Mladá Boleslav)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30913": {
+"title": "200 Korun (Mikuláš Dačický of Heslov)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30911": {
+"title": "200 Korun (Battle of Austerlitz)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84140": {
+"title": "2000 Korun (Cubism - Spa Building in Lázně Bohdaneč)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84145": {
+"title": "2000 Korun (Contemporary - Dancing House in Prague)",
+"min_year": 2005,
+"max_year": 2005,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30915": {
+"title": "200 Korun (František Josef Gerstner and Prague Polytechnic University)",
+"min_year": 2006,
+"max_year": 2006,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30917": {
+"title": "200 Korun (School of Glassmaking in Kamenický Šenov)",
+"min_year": 2006,
+"max_year": 2006,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30918": {
+"title": "200 Korun (Matěj Rejsek)",
+"min_year": 2006,
+"max_year": 2006,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30920": {
+"title": "200 Korun (End of Přemyslid Dynasty)",
+"min_year": 2006,
+"max_year": 2006,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30922": {
+"title": "200 Korun (Jaroslav Ježek)",
+"min_year": 2006,
+"max_year": 2006,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84774": {
+"title": "2500 Korun (Hand-Paper Mill in Velké Losiny)",
+"min_year": 2006,
+"max_year": 2006,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84775": {
+"title": "2500 Korun (Observatory in Prague Klementinum)",
+"min_year": 2006,
+"max_year": 2006,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30938": {
+"title": "200 Korun (Unitas Fratrum)",
+"min_year": 2007,
+"max_year": 2007,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30939": {
+"title": "200 Korun (Charles Bridge)",
+"min_year": 2007,
+"max_year": 2007,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30940": {
+"title": "200 Korun (Jarmila Novotná)",
+"min_year": 2007,
+"max_year": 2007,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30941": {
+"title": "200 Korun (Earth Satellite)",
+"min_year": 2007,
+"max_year": 2007,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84776": {
+"title": "2500 Korun (Ševčiny Mine in Příbram-Březové Hory)",
+"min_year": 2007,
+"max_year": 2007,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84777": {
+"title": "2500 Korun (Water Mill in Slup)",
+"min_year": 2007,
+"max_year": 2007,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40046": {
+"title": "200 Korun (Vineyards of Charles IV)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"38910": {
+"title": "200 Korun (Josef Hlávka)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"23627": {
+"title": "200 Korun (Entry into the Schengen Area)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40047": {
+"title": "200 Korun (Viktor Ponrepo)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40048": {
+"title": "200 Korun (National Technical Museum)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40049": {
+"title": "200 Korun (Czech Ice Hockey Association)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84778": {
+"title": "2500 Korun (Suspension Bridge in Stádlec)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84779": {
+"title": "2500 Korun (Brewery in Pilsen)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"20844": {
+"title": "200 Korun (Czech Presidency of the European Union)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40177": {
+"title": "200 Korun (FIS Nordic Ski World Championship)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40178": {
+"title": "200 Korun (Reaching of the North Pole)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40179": {
+"title": "200 Korun (Rabbi Jehuda Löw)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40180": {
+"title": "200 Korun (Kepler's Laws of Planetary Motion)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84780": {
+"title": "2500 Korun (Elbe Sluice under Střekov Castle)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84781": {
+"title": "2500 Korun (Wind Mill in Ruprechtov)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"23628": {
+"title": "200 Korun (Astronomical Clock in Prague)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40181": {
+"title": "200 Korun (Gustav Mahler)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40183": {
+"title": "200 Korun (Alfons Mucha)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40182": {
+"title": "200 Korun (Wedding of John of Luxembourg)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40184": {
+"title": "200 Korun (Karel Zeman)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84782": {
+"title": "2500 Korun (Hammer Mill in Dobřív)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84783": {
+"title": "2500 Korun (Mine Michal in Ostrava)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40185": {
+"title": "200 Korun (Prague Conservatory)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40186": {
+"title": "200 Korun (Jan Kašpar)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40187": {
+"title": "200 Korun (Jiří Melantrich)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40188": {
+"title": "200 Korun (Petr Vok of Rosenberg)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"36847": {
+"title": "500 Korun (Karel Jaromír Erben)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84753": {
+"title": "5000 Korun (Gothic Bridge in Písek)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84752": {
+"title": "5000 Korun (Renaissance Bridge in Stříbro)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40189": {
+"title": "200 Korun (Rudolph II)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40190": {
+"title": "200 Korun (Sokol)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40191": {
+"title": "200 Korun (Junák)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40192": {
+"title": "200 Korun (Kamil Lhoták)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40193": {
+"title": "200 Korun (Municipal House in Prague)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40045": {
+"title": "500 Korun (Jiří Trnka)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84751": {
+"title": "5000 Korun (Baroque Bridge in Náměšť nad Oslavou)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84755": {
+"title": "5000 Korun (Negrelli Viaduct in Prague)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84705": {
+"title": "10 000 Korun (Golden Bull of Sicily)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"44026": {
+"title": "200 Korun (20th Anniversary of the Czech National Bank and Czech Currency)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"45185": {
+"title": "200 Korun (Aloys Klar)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"48041": {
+"title": "200 Korun (Zlatá Koruna Monastery)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"49517": {
+"title": "200 Korun (Josef Bican)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"51303": {
+"title": "200 Korun (Otto Wichterle)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"49514": {
+"title": "500 Korun (Beno Blachut)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84763": {
+"title": "5000 Korun (Wooden Bridge in Lenora)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84764": {
+"title": "5000 Korun (Railway Bridge in Žampach)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84704": {
+"title": "10 000 Korun (Missionaries Constantine and Methodius)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"62823": {
+"title": "200 Korun (Bohumil Hrabal)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64731": {
+"title": "200 Korun (Kryštof Harant)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64732": {
+"title": "200 Korun (Czechoslovak Legions)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64734": {
+"title": "200 Korun (Tomáš Baťa)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"68385": {
+"title": "200 Korun (17th November 1989)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"68382": {
+"title": "500 Korun (Jiří Kolář)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84766": {
+"title": "5000 Korun (Jizerský Bridge on the Tanvald-Harrachov Railway Line)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84767": {
+"title": "5000 Korun (Reinforced Concrete Bridge in Karviná - Darkov)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"72077": {
+"title": "200 Korun (České Budĕjovice)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"74241": {
+"title": "200 Korun (Bedřich Hrozný)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"76203": {
+"title": "200 Korun (Jan Perner)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"78500": {
+"title": "200 Korun (Steam Car of Josef Božek)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81293": {
+"title": "500 Korun (Václav Thám)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84769": {
+"title": "5000 Korun (Žďákov Arch Bridge)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84770": {
+"title": "5000 Korun (Mariánský Bridge in Ústí nad Labem)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84703": {
+"title": "10 000 Korun (Jan Hus)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"89165": {
+"title": "200 Korun (General Land Centennial Exhibition)",
+"min_year": 2016,
+"max_year": 2016,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"93583": {
+"title": "200 Korun (Battle of Hradec Králové)",
+"min_year": 2016,
+"max_year": 2016,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"100426": {
+"title": "200 Korun (Jan Jessenius)",
+"min_year": 2016,
+"max_year": 2016,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"84702": {
+"title": "500 Korun (Czechoslovak National Council)",
+"min_year": 2016,
+"max_year": 2016,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"159329": {
+"title": "5000 Korun (Kost Castle)",
+"min_year": 2016,
+"max_year": 2016,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"159330": {
+"title": "5000 Korun (Bezděz Castle)",
+"min_year": 2016,
+"max_year": 2016,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"132685": {
+"title": "200 Korun (Czech Astronomical Society)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"129066": {
+"title": "200 Korun (Hollar - Association of Czech Graphic Artists)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"129134": {
+"title": "200 Korun (Josef Kainar)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"111972": {
+"title": "200 Korun (Maria Theresa)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"115158": {
+"title": "200 Korun (Operation Anthropoid)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"131271": {
+"title": "200 Korun (Consecration of Saint Wenceslas Chapel)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"129072": {
+"title": "500 Korun (Battle of Zborov)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"159331": {
+"title": "5000 Korun (Bouzov Castle)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"159332": {
+"title": "5000 Korun (Pernštejn Castle)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"152057": {
+"title": "20 Korun (Edvard Beneš)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"152058": {
+"title": "20 Korun (Milan Rastislav Štefánik)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"152056": {
+"title": "20 Korun (Tomáš Garrigue Masaryk)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"139446": {
+"title": "200 Korun (Klaudyán Map)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"152963": {
+"title": "200 Korun (National Museum)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"156379": {
+"title": "200 Korun (Jan Brokoff)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"154988": {
+"title": "500 Korun (Washington Declaration)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"159334": {
+"title": "5000 Korun (Rabí Castle)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"159333": {
+"title": "5000 Korun (Zvíkov Castle)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"188196": {
+"title": "10 000 Korun (Foundation of Czechoslovakia)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"159926": {
+"title": "20 Korun (Alois Rašín)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"159927": {
+"title": "20 Korun (Karel Engliš)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"159925": {
+"title": "20 Korun (Vilém Pospíšil)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"174324": {
+"title": "200 Korun (Construction of Bohemia B-5)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"175125": {
+"title": "200 Korun (Czecho-Slovak Red Cross)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"175127": {
+"title": "200 Korun (Aleš Hrdlička)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"175129": {
+"title": "200 Korun (First Defenestration of Prague)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"175130": {
+"title": "500 Korun (First Issue of Czechoslovak Money)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"175131": {
+"title": "2000 Korun (100th Anniversary of the Introduction of the Czechoslovak Koruna)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"181089": {
+"title": "5000 Korun (Švihov Castle)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"175179": {
+"title": "5000 Korun (Veveří Castle)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"175178": {
+"title": "10 000 Korun (Introduction of the Czechoslovak Currency)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"175181": {
+"title": "100 000 000 Korun (100 Years of Czechoslovak Currency)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"232472": {
+"title": "200 Korun (High School of Applied Arts for Glassmaking in Železný Brod)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"259584": {
+"title": "200 Korun (Adolf Loos)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"232471": {
+"title": "200 Korun (Božena Němcová)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"232468": {
+"title": "200 Korun (Minting of the Jáchymov Thaler)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"232473": {
+"title": "200 Korun (Four Articles of Prague)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"232434": {
+"title": "500 Korun (Czechoslovak Constitution and Constitutional Court)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"231935": {
+"title": "5000 Korun (Bečov nad Teplou Castle)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"239868": {
+"title": "5000 Korun (Buchlov Castle)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"305304": {
+"title": "200 Korun (Jan Janský)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"305306": {
+"title": "200 Korun (František Kupka)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"311052": {
+"title": "200 Korun (Karel Havlíček Borovský)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"301651": {
+"title": "500 Korun (Steam Locomotive Škoda 498 Albatros)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"301673": {
+"title": "5000 Korun (Cheb)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"307350": {
+"title": "5000 Korun (Jihlava)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"305302": {
+"title": "10 000 Korun (Princess Ludmila)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"319226": {
+"title": "200 Korun (Jože Plečnik)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"340520": {
+"title": "200 Korun (Dana Zátopková and Emil Zátopek)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"336342": {
+"title": "200 Korun (Gregor Mendel)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"330821": {
+"title": "500 Korun (Jawa 250 Motorcycle)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"342485": {
+"title": "5000 Korun (Litoměřice)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"329657": {
+"title": "5000 Korun (Mikulov)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"318544": {
+"title": "10 000 Korun (Greater Prague)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"357970": {
+"title": "200 Korun (Josef Karel Matocha)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"392734": {
+"title": "200 Korun (Jan Blažej Santini-Aichel)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"356425": {
+"title": "200 Korun (Jan Blahoslav)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"378483": {
+"title": "200 Korun (Max Švabinský)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"366620": {
+"title": "200 Korun (Czechoslovak Radio)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"371865": {
+"title": "500 Korun (Tatra 603 Car)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"383031": {
+"title": "5000 Korun (Hradec Králové)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"376868": {
+"title": "5000 Korun (Kroměříž)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"407469": {
+"title": "100 Korun (Prosecutor General’s Office)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"429757": {
+"title": "100 Korun (Security Information Service)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"402586": {
+"title": "200 Korun (Bedřich Smetana)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"393814": {
+"title": "200 Korun (Josef Suk)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"426981": {
+"title": "200 Korun (Karel Škréta)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"439398": {
+"title": "200 Korun (Comenius’ Map of Moravia)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"423139": {
+"title": "500 Korun (Tatra T3 Tram)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"419973": {
+"title": "5000 Korun (Olomouc)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"438532": {
+"title": "5000 Korun (Moravská Třebová)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+}
+},
+"pages": 0,
+"total": null,
+"details": {},
+"years_done": [
+1994,
+1995,
+1996,
+1997,
+1998,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015,
+2016,
+2017,
+2018,
+2019,
+2020,
+2021,
+2022,
+2023,
+2024
+]
+}
