@@ -2109,7 +2109,1527 @@
 },
 "pages": 0,
 "total": null,
-"details": {},
+"details": {
+"378483": {
+"title": "200 Korun (Max Švabinský)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.25,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "150th Anniversary of the Birth of Max Švabinský",
+"url": "https://en.numista.com/378483",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/65072137a409e2.60427936-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "200 Kč\r\nČESKÁ\r\nREPUBLIKA\r\nČM"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/65072138386f72.06686253-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "1873-2023\r\nMAX\r\nŠVABINSKÝ"
+},
+"issues": []
+},
+"340520": {
+"title": "200 Korun (Dana Zátopková and Emil Zátopek)",
+"type": "Non-circulating coins",
+"min_year": 2022,
+"max_year": 2022,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.2,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "100th Anniversary of the Birth of Dana Zátopková and Emil Zátopek",
+"url": "https://en.numista.com/340520",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/63277bc969d5e6.13036194-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ČESKÁ REPUBLIKA \r\nČM\r\n200\r\nKč"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/63277bc9b277a2.42045104-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "DANA A EMIL\r\nZÁTOPKOVI\r\n1922-2022"
+},
+"issues": []
+},
+"305304": {
+"title": "200 Korun (Jan Janský)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "100th Anniversary of the Death of Jan Janský",
+"url": "https://en.numista.com/305304",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/614f8f112f9da4.46044350-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ČM\r\nČESKÁ REPUBLIKA\r\n200 Kč\r\nA B\r\n0 AB"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/614f8f11643b05.02750701-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "1921-2021\r\nJAN\r\nJANSKÝ"
+},
+"issues": []
+},
+"93583": {
+"title": "200 Korun (Battle of Hradec Králové)",
+"type": "Non-circulating coins",
+"min_year": 2016,
+"max_year": 2016,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.2,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "150th Anniversary of the Battle of Hradec Králové",
+"url": "https://en.numista.com/93583",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/68fa05f77967f0.94357508-original.jpg",
+"picture_copyright": "riversxian",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY",
+"picture_license_url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+"description": "Name of war opponents, value, issue country",
+"lettering": "200 Kč\r\nČM \r\nRAKOUSKO\r\nPRUSKO\r\nČESKÁ REPUBLIKA"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/68fa05fa14a114.89537115-original.jpg",
+"picture_copyright": "riversxian",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY",
+"picture_license_url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+"description": "Part of eagles from both feudal coat of arms of Austrian Empire and the Prussian monarchy.",
+"lettering": "1866\r\n2016\r\nSR\r\nBITVA U HRADCE KRÁLOVÉ"
+},
+"issues": []
+},
+"84702": {
+"title": "500 Korun (Czechoslovak National Council)",
+"type": "Non-circulating coins",
+"min_year": 2016,
+"max_year": 2016,
+"value": {
+"text": "500 Korun",
+"numeric_value": 500,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 25,
+"size": 40,
+"size2": null,
+"thickness": 2.75,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "100th Anniversary of the Foundation of Czechoslovak National Council",
+"url": "https://en.numista.com/84702",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/465-original.jpg",
+"picture_copyright": "boule02de",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Czechoslovak banner in front of growing linden branch with leaves. Country name, value.",
+"lettering": "ČESKÁ REPUBLIKA\r\n• 500 KČ ČM \r\nSVOBODNÝ JE TEN NÁROD, KTERÝ NENÍ\r\nPODŘÍZENÝ MOCI JINÉHO NÁRODA"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/466-original.jpg",
+"picture_copyright": "boule02de",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Czech and Slovak banners covered by Austro-Hungarian eagle. Czechoslovak banner in foreground stylized as tip of the sword.",
+"lettering": "ČESKOSLOVENSKÁ NÁRODNÍ RADA\r\nČS\r\n1916\r\n• 2016 JS"
+},
+"issues": []
+},
+"81293": {
+"title": "500 Korun (Václav Thám)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "500 Korun",
+"numeric_value": 500,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 25,
+"size": 40,
+"size2": null,
+"thickness": 2.8,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "250th Anniversary of the Birth of Václav Thám",
+"url": "https://en.numista.com/81293",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/463-original.jpg",
+"picture_copyright": "boule02de",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "500\r\nKč\r\nČESKÁ REPUBLIKA"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/464-original.jpg",
+"picture_copyright": "boule02de",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Portrait of Thám looking into mirrow.\r\nConnected MV - engraver's mark under the portrait.",
+"lettering": "1765-2015\r\nVÁCLAV THÁM\r\nMV"
+},
+"issues": []
+},
+"78500": {
+"title": "200 Korun (Steam Car of Josef Božek)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.35,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "200th Anniversary of the Introduction of the Steam Car by Josef Božek",
+"url": "https://en.numista.com/78500",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/409-original.jpg",
+"picture_copyright": "Ulmo",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Steam car",
+"lettering": "200 Kč\r\nČESKÁ REPUBLIKA"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/410-original.jpg",
+"picture_copyright": "Ulmo",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Portrait of Josef Božek",
+"lettering": "PŘEDSTAVENÍ PAROVOZU\r\nJOSEF BOŽEK 1815-2015"
+},
+"issues": []
+},
+"40045": {
+"title": "500 Korun (Jiří Trnka)",
+"type": "Non-circulating coins",
+"min_year": 2012,
+"max_year": 2012,
+"value": {
+"text": "500 Korun",
+"numeric_value": 500,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 25,
+"size": 40,
+"size2": null,
+"thickness": 2.6,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Europa Star",
+"commemorated_topic": "European Visual Artists - 100th anniversary of the birth of Jiří Trnka",
+"url": "https://en.numista.com/40045",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/350-original.jpg",
+"picture_copyright": "Radagast",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A sprite from Jiří Trnka's animated film \"A Midsummer Night's Dream\" in phased movement",
+"lettering": "ČESKÁ · REPUBLIKA\r\n500 Kč\r\nČM"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/351-original.jpg",
+"picture_copyright": "Radagast",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Portrait of Jiří Trnka",
+"lettering": "1912 - 2012 JIŘÍ TRNKA"
+},
+"issues": []
+},
+"40178": {
+"title": "200 Korun (Reaching of the North Pole)",
+"type": "Non-circulating coins",
+"min_year": 2009,
+"max_year": 2009,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.25,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "100th Anniversary of the Reaching of the North Pole",
+"url": "https://en.numista.com/40178",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/322-original.jpg",
+"picture_copyright": "Radagast",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Portrait of Robert Peary",
+"lettering": "ČESKÁ REPUBLIKA 200 Kč"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/323-original.jpg",
+"picture_copyright": "Radagast",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Men with dog sleigh and Aurora Borealis (Northern Lights) above them",
+"lettering": "DOSAŽENÍ SEVERNÍHO PÓLU 1909 - 2009"
+},
+"issues": []
+},
+"40046": {
+"title": "200 Korun (Vineyards of Charles IV)",
+"type": "Non-circulating coins",
+"min_year": 2008,
+"max_year": 2008,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "650th Anniversary of the Decree of Charles IV on Vineyard Planting",
+"url": "https://en.numista.com/40046",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/310-original.jpg",
+"picture_copyright": "Radagast",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Historical illustration of winepress from Karlštejn Castle",
+"lettering": "200 Kč\r\nČESKÁ REPUBLIKA"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/311-original.jpg",
+"picture_copyright": "Radagast",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Illustration of vine cultivation from Velislav's bible, monogram of Charles IV above",
+"lettering": "NAŘÍZENÍ KARLA IV. O ZAKLÁDÁNÍ VINIC 1358 - 2008"
+},
+"issues": []
+},
+"30941": {
+"title": "200 Korun (Earth Satellite)",
+"type": "Non-circulating coins",
+"min_year": 2007,
+"max_year": 2007,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.2,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "50th Anniversary of the Launch of the First Earth Satellite",
+"url": "https://en.numista.com/30941",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/290-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ČESKÁ REPUBLIKA 200 KČ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/291-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "VYPUŠTĚNÍ PRVNÍ UMĚLÉ DRUŽICE ZEMĚ 1957-2007"
+},
+"issues": []
+},
+"30939": {
+"title": "200 Korun (Charles Bridge)",
+"type": "Non-circulating coins",
+"min_year": 2007,
+"max_year": 2007,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.2,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Europa Star",
+"commemorated_topic": "European realisation - 650th anniversary of the laying of the foundation stone of the Charles Bridge in Prague",
+"url": "https://en.numista.com/30939",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/664930e6a49506.22568029-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Partial view of the Charles Bridge over the Vltava River in Prague with the Old Town Bridge Tower by Petr Parléř to the right. Inscription in three lines with intertwining letters above and below.",
+"lettering": "ČESKÁ \r\nREPUBLIKA \r\n200 KČ\r\nCM"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/664930e74cc2d8.32848635-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Inscription in seven lines between four stone masonry blocks.",
+"lettering": "POLOŽENÍ \r\nZÁKLADNÍHO \r\nKAMENE \r\nKARLOVA \r\nMOSTU 1357-\r\n2007"
+},
+"issues": []
+},
+"30777": {
+"title": "200 Korun (Prokop Diviš)",
+"type": "Non-circulating coins",
+"min_year": 2004,
+"max_year": 2004,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "250th Anniversary of the Construction of the Lightning Conductor by Prokop Diviš",
+"url": "https://en.numista.com/30777",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/260-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ČESKÁ REPUBLIKA 200 KČ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/261-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Portrait of Prokop Diviš",
+"lettering": "BLESKOSVOD PROKOPA DIVIŠE 1754-2004"
+},
+"issues": []
+},
+"20755": {
+"title": "200 Korun (Accession to the European Union)",
+"type": "Non-circulating coins",
+"min_year": 2004,
+"max_year": 2004,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The Accession of the Czech Republic to the European Union",
+"url": "https://en.numista.com/20755",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/6312e83ced6d68.78632983-original.jpg",
+"picture_copyright": "Coinsberg",
+"picture_copyright_url": "https://www.coinsberg.com/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ČESKÁ REPUBLIKA \r\n200 KČ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/6312e83d51d0f9.97052313-original.jpg",
+"picture_copyright": "Coinsberg",
+"picture_copyright_url": "https://www.coinsberg.com/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "1.5.2004\r\nVSTUP·ČESKÉ·REPUBLIKY·DO·EVROPSKÉ·UNIE·"
+},
+"issues": []
+},
+"30734": {
+"title": "200 Korun (First Electrified Railway)",
+"type": "Non-circulating coins",
+"min_year": 2003,
+"max_year": 2003,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.35,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "100th Anniversary of the First Electrified Railway from Tábor to Bechyně",
+"url": "https://en.numista.com/30734",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/220-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Portrait of František Křižík",
+"lettering": "FRANTIŠEK KŘIŽÍK 1847 - 1941 ČESKÁ REPUBLIKA 200 KČ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/221-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Group of people welcoming a train",
+"lettering": "PRVNÍ ELEKTRIFIKOVANÁ TRAŤ 1903 - 2003 TÁBOR - BECHYNĚ"
+},
+"issues": []
+},
+"30732": {
+"title": "200 Korun (Josef Thomayer)",
+"type": "Non-circulating coins",
+"min_year": 2003,
+"max_year": 2003,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.4,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "150th Anniversary of the Birth of Josef Thomayer",
+"url": "https://en.numista.com/30732",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/222-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ČESKÁ REPUBLIKA 200 KČ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/223-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "JOSEF·THOMAYER 1853·2003"
+},
+"issues": []
+},
+"30727": {
+"title": "200 Korun (Mikoláš Aleš)",
+"type": "Non-circulating coins",
+"min_year": 2002,
+"max_year": 2002,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "150th Anniversary of the Birth of Czech Painter Mikoláš Aleš",
+"url": "https://en.numista.com/30727",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/226-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ČESKÁ REPUBLIKA 200 KČ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/227-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "Mik. Aleš 1852 2002"
+},
+"issues": []
+},
+"20754": {
+"title": "200 Korun (Czech Football Association)",
+"type": "Non-circulating coins",
+"min_year": 2001,
+"max_year": 2001,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "coin",
+"series": null,
+"commemorated_topic": "100th Anniversary of the Foundation of the Czech Football Association",
+"url": "https://en.numista.com/20754",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/6463c76f41b417.10459602-original.jpg",
+"picture_copyright": "The Coinhouse Auctions",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Czech coat of arms",
+"lettering": "ČESKA REPUBLIKA\r\n200 KČ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/6463c76f897549.45157065-original.jpg",
+"picture_copyright": "The Coinhouse Auctions",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "1901-2001\r\nČESKY FOTBALOVÝ SVAZ"
+},
+"issues": []
+},
+"30370": {
+"title": "200 Korun (Currency Reform of Wenceslaus II)",
+"type": "Non-circulating coins",
+"min_year": 2000,
+"max_year": 2000,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.4,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "700th Anniversary of the Currency Reform by Wenceslaus II and the Commencement of Minting of the Pragergroschen",
+"url": "https://en.numista.com/30370",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/170-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "200 KČ ČESKÁ REPUBLIKA"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/171-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "PRAŽSKÝ GROŠ 1300 . 2000 MĚNOVÁ REFORMA VÁCLAVA II·"
+},
+"issues": []
+},
+"30285": {
+"title": "200 Korun (NATO)",
+"type": "Non-circulating coins",
+"min_year": 1999,
+"max_year": 1999,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.4,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "50th Anniversary of the Foundation of NATO",
+"url": "https://en.numista.com/30285",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/161-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ČESKÁ REPUBLIKA 200 KČ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/160-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "1949 1999 ORGANIZACE SEVEROATLANTICKÉ SMLOUVY"
+},
+"issues": []
+},
+"30195": {
+"title": "200 Korun (Pavel Josef Šafařík)",
+"type": "Non-circulating coins",
+"min_year": 1995,
+"max_year": 1995,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.25,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "200th Anniversary of the Birth of Pavel Josef Šafařík",
+"url": "https://en.numista.com/30195",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/68f75e11558733.83727973-original.jpg",
+"picture_copyright": "riversxian",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY",
+"picture_license_url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+"description": "Czech coat of arms, name of the state and date.",
+"lettering": "ČESKÁ REPUBLIKA 200 KČ 1995"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/68f75e140e5c28.98631714-original.jpg",
+"picture_copyright": "riversxian",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY",
+"picture_license_url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+"description": "Šafařík bust, his life dates below.",
+"lettering": "PAVEL JOSEF ŠAFAŘÍK 1795-1995"
+},
+"issues": []
+},
+"30124": {
+"title": "200 Korun (Tram in Brno)",
+"type": "Non-circulating coins",
+"min_year": 1994,
+"max_year": 1994,
+"value": {
+"text": "200 Korun",
+"numeric_value": 200,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Silver (.900)"
+},
+"weight": 13,
+"size": 31,
+"size2": null,
+"thickness": 2.05,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "125th Anniversary of the Horse-drawn Tram in Brno",
+"url": "https://en.numista.com/30124",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/122-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Stylized Czech coat of arms, name of the state and date.",
+"lettering": "200KČ 1994 ČESKÁ REPUBLIKA"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/123-original.jpg",
+"picture_copyright": "Belremi",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Stylized horses and tram",
+"lettering": "1869-1994 KONĚSPŘEŽNÁ TRAMVAJ BRNO"
+},
+"issues": []
+},
+"84703": {
+"title": "10 000 Korun (Jan Hus)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "10 000 Korun",
+"numeric_value": 10000,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Gold (.9999)"
+},
+"weight": 31.107,
+"size": 34,
+"size2": null,
+"thickness": 2.45,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": null,
+"commemorated_topic": "600th Anniversary of the Burning at the Stake of Jan Hus",
+"url": "https://en.numista.com/84703",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/5e13adbaaf4f03.42392312-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ČESKÁ REPUBLIKA\r\n10000 KČ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/5e13adbb11c664.79014232-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "MISTR JAN HUS 1415 2015"
+},
+"issues": []
+},
+"84600": {
+"title": "1000 Korun (Karlštejn Castle)",
+"type": "Non-circulating coins",
+"min_year": 1998,
+"max_year": 1999,
+"value": {
+"text": "1000 Korun",
+"numeric_value": 1000,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Gold (.9999)"
+},
+"weight": 3.111,
+"size": 16,
+"size2": null,
+"thickness": 1.35,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": "Charles IV Series",
+"commemorated_topic": "The Founding of Karlštejn Castle in 1348",
+"url": "https://en.numista.com/84600",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/521-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": null
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/522-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": null
+},
+"issues": []
+},
+"84599": {
+"title": "2500 Korun (Bohemian Crown Legal Documents)",
+"type": "Non-circulating coins",
+"min_year": 1998,
+"max_year": 1999,
+"value": {
+"text": "2500 Korun",
+"numeric_value": 2500,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Gold (.9999)"
+},
+"weight": 7.777,
+"size": 22,
+"size2": null,
+"thickness": 1.65,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": "Charles IV Series",
+"commemorated_topic": "The Issuing of the Bohemian Crown Legal Documents in 1348",
+"url": "https://en.numista.com/84599",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/475-original.jpg",
+"picture_copyright": "Aurea Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Obverse slightly varies between 1998 and 1999 issues, due to added/missing \"1348\" year.",
+"lettering": "ČESKÁ REPUBLIKA\r\n1348 1998\r\n2500 Kč"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/476-original.jpg",
+"picture_copyright": "Aurea Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "KAREL IV.\r\n1/4 OZ\r\nAU 999.9\r\nJTS"
+},
+"issues": []
+},
+"84598": {
+"title": "5000 Korun (Charles University)",
+"type": "Non-circulating coins",
+"min_year": 1998,
+"max_year": 1999,
+"value": {
+"text": "5000 Korun",
+"numeric_value": 5000,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Gold (.9999)"
+},
+"weight": 15.553,
+"size": 28,
+"size2": null,
+"thickness": 1.9,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": "Charles IV Series",
+"commemorated_topic": "The Founding of Charles University in 1348",
+"url": "https://en.numista.com/84598",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/523-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": null
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/524-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": null
+},
+"issues": []
+},
+"84597": {
+"title": "10 000 Korun (Prague's New Town)",
+"type": "Non-circulating coins",
+"min_year": 1998,
+"max_year": 1999,
+"value": {
+"text": "10 000 Korun",
+"numeric_value": 10000,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Gold (.9999)"
+},
+"weight": 31.107,
+"size": 34,
+"size2": null,
+"thickness": 2.85,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": "Charles IV Series",
+"commemorated_topic": "The Founding of Prague's New Town in 1348",
+"url": "https://en.numista.com/84597",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/5e13acfed93249.83237998-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ČESKÁ REPUBLIKA\r\n10000 KČ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/5e13acff2acff5.13284787-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": null
+},
+"issues": []
+},
+"84580": {
+"title": "1000 Korun (Silesian Three Ducat)",
+"type": "Non-circulating coins",
+"min_year": 1995,
+"max_year": 1997,
+"value": {
+"text": "1000 Korun",
+"numeric_value": 1000,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Gold (.9999)"
+},
+"weight": 3.111,
+"size": 16,
+"size2": null,
+"thickness": 1.1,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": "Bohemian Crown Series",
+"commemorated_topic": "Three Ducat of the Silesian Estates from 1621",
+"url": "https://en.numista.com/84580",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/501-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ČESKÁ REPUBLIKA \r\n19 97\r\n1000\r\nKČ\r\nČM"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/502-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "KORUNA ČESKÁ \r\nMONETA\r\nAVREA\r\nSILESIÆ\r\n12 1/2 TALE\r\n1/10 OZ AU 999.9\r\nV O"
+},
+"issues": []
+},
+"84581": {
+"title": "2500 Korun (Moravian Thaler)",
+"type": "Non-circulating coins",
+"min_year": 1995,
+"max_year": 1997,
+"value": {
+"text": "2500 Korun",
+"numeric_value": 2500,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Gold (.9999)"
+},
+"weight": 7.777,
+"size": 22,
+"size2": null,
+"thickness": 1.45,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Bohemian Crown Series",
+"commemorated_topic": "Thaler of the Moravian Estates from 1620",
+"url": "https://en.numista.com/84581",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/63bc4329949ca2.87359953-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Stylized Eagle Crest within partial circle, value and date",
+"lettering": "ČESKÁ REPUBLIKA\r\n2500\r\nKČ\r\n1996"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/63bc432a148be5.43141176-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Tall pyramid shaped column encircled by leafy plant and gold weight and fineness",
+"lettering": "KORUNA   ČESKÁ\r\n1/4 OZ       Au 999.9\r\nG  VN  IO  G\r\nVO"
+},
+"issues": []
+},
+"84582": {
+"title": "5000 Korun (Bohemian Small Groschen)",
+"type": "Non-circulating coins",
+"min_year": 1995,
+"max_year": 1997,
+"value": {
+"text": "5000 Korun",
+"numeric_value": 5000,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Gold (.9999)"
+},
+"weight": 15.553,
+"size": 28,
+"size2": null,
+"thickness": 1.75,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": "Bohemian Crown Series",
+"commemorated_topic": "Small Groschen from 1587",
+"url": "https://en.numista.com/84582",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/499-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "1997\r\n·ČESKÁ REPUBLIKA·\r\n·5000·"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/500-original.jpg",
+"picture_copyright": "AUREA Numismatika",
+"picture_copyright_url": "http://www.aurea.cz/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": null
+},
+"issues": []
+},
+"67056": {
+"title": "2000 Korun (New Millennium)",
+"type": "Non-circulating coins",
+"min_year": 2000,
+"max_year": 2000,
+"value": {
+"text": "2000 Korun",
+"numeric_value": 2000,
+"currency": {
+"id": 19,
+"name": "Koruna",
+"full_name": "Koruna (1993-date)"
+}
+},
+"composition": {
+"text": "Bimetallic: gold (.9999) centre in silver (.999) ring"
+},
+"weight": 34.214,
+"size": 40,
+"size2": null,
+"thickness": 3.4,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "Year 2000",
+"url": "https://en.numista.com/67056",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/395-original.jpg",
+"picture_copyright": "Radagast",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Coat of arms as hologram on gold inlay with name of country and value",
+"lettering": "ČESKÁ REPUBLIKA · 2000 KČ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/republique_tcheque/396-original.jpg",
+"picture_copyright": "Radagast",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "2000 at matte circle as dial",
+"lettering": "III VI IX MM\r\n2000\r\nROK DVA TISÍCE - KONEC MILÉNIA"
+},
+"issues": []
+}
+},
 "years_done": [
 1994,
 1995,
