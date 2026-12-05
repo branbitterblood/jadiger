@@ -3171,7 +3171,4761 @@
 },
 "pages": 0,
 "total": null,
-"details": {},
+"details": {
+"341664": {
+"title": "25 Roubles (Customs)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "30 Years of the formation of the Customs authorities of the PMR",
+"url": "https://en.numista.com/341664",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63334fe08c1e20.09809391-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63334fe0b50f06.81189923-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "The image of the emblem of the Customs authorities of the PMR",
+"lettering": "ТАМОЖЕННЫМ ОРГАНАМ ПМР\r\n30 ЛЕТ"
+},
+"issues": []
+},
+"340447": {
+"title": "25 Roubles (People's Militia)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "30 years of the people's militia of the PMR",
+"url": "https://en.numista.com/340447",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63270c923f4fe6.02879894-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63270c92729158.88474600-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of a group of militias against the background of a truck sheathed with iron sheets and a railway bridge in the city of Bendery",
+"lettering": "НАРОДНОМУ ОПОЛЧЕНИЮ ПМР\r\n30 ЛЕТ"
+},
+"issues": []
+},
+"340425": {
+"title": "25 Roubles (Accounts Chamber)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "20 Years of the Accounts Chamber of the PMR",
+"url": "https://en.numista.com/340425",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/632700464aa3a3.14218043-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63270046891fe0.48215322-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A image of a falcon flying with outstretched wings, above it - a caduceus - an element of the emblem of the PMR financial system, accompanied on the right and left by six arcuate stripes",
+"lettering": "СЧЁТНАЯ ПАЛАТА ПМР\r\n20 ЛЕТ"
+},
+"issues": []
+},
+"331761": {
+"title": "25 Roubles (Foreign Ministry)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "30 Years of the Foreign Ministry of the PMR",
+"url": "https://en.numista.com/331761",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e04418f4c48.04004082-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e0442679fc1.32037944-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "A image of the building of the Ministry of Foreign Affairs of the PMR, above it - an emblem in the form of a palm branch against the background of the globe, on the left and the inscriptions",
+"lettering": "МИНИСТЕРСТВО ИНОСТРАННЫХ ДЕЛ ПМР\r\n30 ЛЕТ\r\n1992"
+},
+"issues": []
+},
+"331756": {
+"title": "25 Roubles (Constitutional Court)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "20 Years of the Constitutional Court of the PMR",
+"url": "https://en.numista.com/331756",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62b9fe2c9e2ac0.73093299-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62b9fe2d126066.76671280-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of an emblem in the form of a pedestal with scales, both bowls of which are connected by a hemisphere; in the center of the composition there is a stylized coat of arms of the Pridnestrovian Moldavian Republic, below it, between the scales, there are three horizontal lines; at the top in a circle - the inscription",
+"lettering": "КОНСТИТУЦИОННЫЙ СУД ПМР\r\n20 ЛЕТ"
+},
+"issues": []
+},
+"329789": {
+"title": "25 Roubles (State Security Agencies)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "30 Years of state security agencies of the PMR",
+"url": "https://en.numista.com/329789",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e0501ba30c7.26437762-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e05025d4088.83670877-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "The image of the emblem of the Ministry of State Security of the PMR; at the top in a circle the inscription.",
+"lettering": "30 ЛЕТ ОРГАНАМ ГОСУДАРСТВЕННОЙ БЕЗОПАСНОСТИ\r\n1992-2022"
+},
+"issues": []
+},
+"323191": {
+"title": "25 Roubles (Tiraspol City Council)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "105th Anniversary of the Tiraspol City Council of People's Deputies",
+"url": "https://en.numista.com/323191",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62de40d8cf6f62.18823026-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62de40d912ce89.43267858-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the building of the Tiraspol City Council of People's Deputies with an inscription in a circle.",
+"lettering": "· СОВЕТ НАРОДНЫХ ДЕПУТАТОВ Г. ТИРАСПОЛЬ ·\r\n1917  2022\r\n105 ЛЕТ"
+},
+"issues": []
+},
+"321148": {
+"title": "25 Roubles (Supreme Court)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "30th Anniversary of the Supreme Court",
+"url": "https://en.numista.com/321148",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62de40ff3daec7.78949296-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62de40ff8d2832.96216834-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of Themis (goddess of justice) with inscriptions.",
+"lettering": "30 ЛЕТ\r\nВЕРХОВНОМУ СУДУ ПМР"
+},
+"issues": []
+},
+"309953": {
+"title": "25 Roubles (Arbitration Court)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel (white nickel plated steel)"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "30th anniversary of the Arbitration Court",
+"url": "https://en.numista.com/309953",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6196ed5e984178.91651596-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n· 2021 ·"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6196ed5f032ea7.37465985-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Themis holding justice scales on left, lettering on right and around, anniversary dates below.",
+"lettering": "30 ЛЕТ\r\nАРБИТРАЖНЫЙ СУД ПМР\r\n1991-2021"
+},
+"issues": []
+},
+"309954": {
+"title": "25 Roubles (Armed Forces)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "30th Anniversary of the Armed Forces",
+"url": "https://en.numista.com/309954",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/61959b4c6d2452.56608317-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n· 2021 ·"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/61959b4ca79de5.81707409-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Five-branches star inscribed, surrounded by lettering, anniversary dates above top branches.",
+"lettering": "АРМИЯ ПРИДНЕСТРОВЬЯ\r\n1991 2021\r\nВООРУЖЁННЫЕ СИЛЫ ПМР\r\n30 ЛЕТ"
+},
+"issues": []
+},
+"311853": {
+"title": "25 Roubles (Financial System)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": "Statehood of Transnistria",
+"commemorated_topic": "30th anniversary of the financial system",
+"url": "https://en.numista.com/311853",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62de412b650bd2.13069120-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62de412b958640.22437455-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Ruble symbol, map of Transnistria on right, card above.",
+"lettering": "ФИНАНСОВАЯ СИСТЕМА ПМР\r\n30 ЛЕТ"
+},
+"issues": []
+},
+"271150": {
+"title": "25 Roubles (Constitution)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "25th anniversary of the Constitution",
+"url": "https://en.numista.com/271150",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6017d6064b94d4.84135087-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6017d6069a4c83.26583088-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Constitution, value above, anniversary dates below.",
+"lettering": "25 \r\nЛЕТ\r\nКОНСТИТУЦИЯ \r\nПМР\r\n1995-2020"
+},
+"issues": []
+},
+"235471": {
+"title": "25 Roubles (Independence)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "30th Anniversary of the Independence of the Pridnestrovian Modavian Republic",
+"url": "https://en.numista.com/235471",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0abe34f9a86.20594152-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0abe3bd9b42.26038941-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": null,
+"lettering": "ТРИДЦАТЬ ЛЕТ ОБРАЗОВАНИЯ ПМР\r\n30"
+},
+"issues": []
+},
+"131118": {
+"title": "25 Roubles (Transnistrian Republican Bank)",
+"type": "Non-circulating coins",
+"min_year": 2017,
+"max_year": 2017,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.5,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Statehood of Transnistria",
+"commemorated_topic": "25th anniversary of Transnistrian Republican Bank",
+"url": "https://en.numista.com/131118",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/605250c42be098.91845194-original.jpg",
+"picture_copyright": "Global Coins",
+"picture_copyright_url": "http://www.gcoins.net/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ \r\n• 2017 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/605250c4654ef2.38352030-original.jpg",
+"picture_copyright": "Global Coins",
+"picture_copyright_url": "http://www.gcoins.net/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Symbol of the Transnistrian Republican Bank, value below.",
+"lettering": "25 ЛЕТ \r\nПРБ"
+},
+"issues": []
+},
+"397064": {
+"title": "25 Roubles (Year of Family)",
+"type": "Non-circulating coins",
+"min_year": 2024,
+"max_year": 2024,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Memorable dates and events of Pridnestrovie",
+"commemorated_topic": "2023 – Year of Family Values in Pridnestrovie",
+"url": "https://en.numista.com/397064",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65b40396ce83a8.50333990-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2024 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65b4039737e574.00775956-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center image of silhouettes of two adults and two children, personifying a family, against the background of a stylized heart",
+"lettering": "ГОД СЕМЕЙНЫХ ЦЕННОСТЕЙ\r\n2024"
+},
+"issues": []
+},
+"355005": {
+"title": "25 Roubles (Year of Agro-Industrial Complex)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Transnistria - Values, events and faces",
+"commemorated_topic": "2023 - Year of agro-industrial complex, rural areas and rural tourism in Pridnestrovie",
+"url": "https://en.numista.com/355005",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63dd58791fdb56.99442862-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63dd58799097f9.92316573-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "The image of the official logo of the Year of the Agro-Industrial Complex, Agro Territories and Agro Tourism in the PMR, which is a stylized image of an ear rising above the arable land",
+"lettering": "2023\r\nГОД АГРОПРОМЫШЛЕННОГО КОМПЛЕКСА"
+},
+"issues": []
+},
+"331757": {
+"title": "25 Roubles (Year of Healthcare)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Republic. Values, events and persons",
+"commemorated_topic": "2022 - Year of healthcare in Pridnestrovie",
+"url": "https://en.numista.com/331757",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62ba02ca8d5297.70738714-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62ba02cae07892.65935258-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A stylized image of the heart against the background of the symbol of medicine - the cross, and the inscription",
+"lettering": "ГОД ЗДРАВООХРАНЕНИЯ\r\n2022\r\nВ ПРИДНЕСТРОВЬЕ"
+},
+"issues": []
+},
+"271955": {
+"title": "25 Roubles (Year of Youth in Transnistria)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Transnistria - Values, events and faces",
+"commemorated_topic": "Year of Youth in Transnistria",
+"url": "https://en.numista.com/271955",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/601a81dab2f863.12612227-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2021\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2021 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/601a81db0740f1.15605606-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ГОД МОЛОДЕЖИ\r\n2021\r\nВ ПРИДНЕСТРОВЬЕ"
+},
+"issues": []
+},
+"407072": {
+"title": "25 Rubles (Theater)",
+"type": "Non-circulating coins",
+"min_year": 2024,
+"max_year": 2024,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Memorable dates and events of Pridnestrovie",
+"commemorated_topic": "90 Years of the Pridnestrovian State Theater of Drama and Comedy named N.S. Aronetskaya",
+"url": "https://en.numista.com/407072",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/66006ca700bf89.35155540-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2024 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/66006ca76e5dc5.23026434-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center is an image of the building of the Drama and Comedy Theater named after. N.S. Aronetskaya (Tiraspol), above it there is an inscription in two lines; below – an image of comedic and tragic theatrical masks; at the top in a circle there is an inscription in two lines",
+"lettering": "ТЕАТР ДРАМЫ И КОМЕДИИ \r\nИМ. Н.С. АРОНЕЦКОЙ\r\n90 ЛЕТ"
+},
+"issues": []
+},
+"391724": {
+"title": "25 Roubles (Postage Stamps of Transnistria)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Memorable dates and events of Pridnestrovie",
+"commemorated_topic": "30 Years of the first postage stamp of Pridnestrovie",
+"url": "https://en.numista.com/391724",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65809c07e06e38.12452098-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65809c083968b8.02877613-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center – an image of the first postage stamp of the Pridnestrovian Moldavian Republic",
+"lettering": "30 ЛЕТ\r\nПочта\r\nПриднестровская Молдавская Республика\r\n12 РУБ 12"
+},
+"issues": []
+},
+"386976": {
+"title": "25 Roubles (Eximbank)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Memorable dates and events of Pridnestrovie",
+"commemorated_topic": "30 Years of Eximbank",
+"url": "https://en.numista.com/386976",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6559e07a164414.92092235-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6559e07a6fcca2.55006680-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center – a stylized image of the number “30”; and the bottom is the logo of Eximbank OJSC.",
+"lettering": "ЭКСИМБАНК\r\n         30\r\n        ЛЕТ"
+},
+"issues": []
+},
+"364649": {
+"title": "25 Roubles (Military Institute)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Memorable dates and events of Pridnestrovie",
+"commemorated_topic": "30 Years of the Military Institute of the Ministry of Defense of the PMR named Lieutenant-General A.I. Lebed",
+"url": "https://en.numista.com/364649",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6456a87cf1ee72.30356023-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6456a87d2b1298.97750147-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "The image of the emblem in the form of a rhombus, enveloped on the sides by branches, in the center of the rhombus inside a five-pointed star is a monument to A.V. Suvorov",
+"lettering": "МИНИСТЕРСТВО ОБОРОНЫ ПМР\r\n1993   2023\r\n30 ЛЕТ\r\nВОЕННЫЙ ИНСТИТУТ им. А.И. ЛЕБЕДЯ"
+},
+"issues": []
+},
+"356271": {
+"title": "25 Roubles (Tiraspol Gymnasium)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Memorable dates and events of Pridnestrovie",
+"commemorated_topic": "130 Years of the Tiraspol Humanitarian and Mathematical Gymnasium",
+"url": "https://en.numista.com/356271",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63ee704be50a64.70773026-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63ee704c3ab068.61916879-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "The coat of arms of the Tiraspol Humanitarian and Mathematical Gymnasium",
+"lettering": "ТИРАСПОЛЬСКАЯ ГИМНАЗИЯ\r\n1893\r\nТГ\r\n130 ЛЕТ"
+},
+"issues": []
+},
+"353991": {
+"title": "25 Roubles (Sberbank)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Commemorative dates and events of Transnistria",
+"commemorated_topic": "30 Years of Pridnestrovian Sberbank",
+"url": "https://en.numista.com/353991",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63d2ca99d480b8.97125421-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63d2ca9a402936.05634601-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A stylized image of the number \"30\" with the logo of CJSC Pridnestrovian Savings Bank",
+"lettering": "30 ЛЕТ\r\nПРИДНЕСТРОВСКОМУ СБЕРЕГАТЕЛЬНОМУ БАНКУ\r\n1993-2023"
+},
+"issues": []
+},
+"349634": {
+"title": "25 Roubles (Republican Bank)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel (nickel and silver plated steel)"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Commemorative dates and events of Transnistria",
+"commemorated_topic": "30 Years of the Pridnestrovian Republican Bank",
+"url": "https://en.numista.com/349634",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/639cdc83b01283.55129261-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2021 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/639cdc840d68d6.27111481-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Divided into four sectors: at the top: on the left - an inscription in four lines, on the right - an inscription in three lines, bottom: on the left - an image of the logo of the Pridnestrovian Republican Bank, on the right - a stylized image of precious metal ingots",
+"lettering": "30 ЛЕТ БАНКУ ПРИДНЕСТРОВЬЯ\r\n22 декабря 1992 года"
+},
+"issues": []
+},
+"349630": {
+"title": "25 Roubles (Republican Bank)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Other plated steel (nickel and gold plated steel)"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Commemorative dates and events of Transnistria",
+"commemorated_topic": "30 Years of the Pridnestrovian Republican Bank",
+"url": "https://en.numista.com/349630",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/639cdaaabedb05.21433006-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2021 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/639cdaab211075.74198089-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Divided into four sectors: at the top: on the left - an inscription in four lines, on the right - an inscription in three lines, bottom: on the left - an image of the logo of the Pridnestrovian Republican Bank, on the right - a stylized image of precious metal ingots.",
+"lettering": "30 ЛЕТ БАНКУ ПРИДНЕСТРОВЬЯ\r\n22 декабря 1992 года"
+},
+"issues": []
+},
+"283491": {
+"title": "25 Roubles (Agroprombank)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Commemorative dates and events of Transnistria",
+"commemorated_topic": "30th Anniversary of Agroprombank",
+"url": "https://en.numista.com/283491",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/60675b27ae3842.72665229-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2021\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2021 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/60675b27d86614.45548360-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "30\r\nАГРОПРОМБАНК\r\n30 ЛЕТ"
+},
+"issues": []
+},
+"245619": {
+"title": "25 Roubles (Taras Shevchenko State University)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Commemorative dates and events of Transnistria",
+"commemorated_topic": "90th Anniversary of the Taras Shevchenko State University",
+"url": "https://en.numista.com/245619",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5fb3c26489bf58.85011234-original.jpg",
+"picture_copyright": "Coins-SPB",
+"picture_copyright_url": "http://www.coins-spb.ru/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5fb3c264bfad35.05779530-original.jpg",
+"picture_copyright": "Coins-SPB",
+"picture_copyright_url": "http://www.coins-spb.ru/",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ПРИДНЕСТРОВСКИЙ ГОСУДАРСТВЕННЫЙ УНИВЕРСИТЕТ \r\n90 ЛЕТ\r\n1930-2020\r\nим. Т.Г. ШЕВЧЕНКО"
+},
+"issues": []
+},
+"169714": {
+"title": "25 Roubles (Union of Women of Bendery)",
+"type": "Non-circulating coins",
+"min_year": 2019,
+"max_year": 2019,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.76,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Commemorative dates and events of Transnistria",
+"commemorated_topic": "25th anniversary of the formation of the Union of Women of Bendery",
+"url": "https://en.numista.com/169714",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1237-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2019\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ \r\n• 2019 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1238-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "СОЮЗ ЖЕНЩИН Г. БЕНДЕРЫ\r\n25 лет"
+},
+"issues": []
+},
+"389945": {
+"title": "25 Roubles (PMR Botanical Garden)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Prisdnestrovie is the native land",
+"commemorated_topic": "65 Years of the PMR Botanical Garden",
+"url": "https://en.numista.com/389945",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e0523ec8eb8.06580703-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e0524c91453.43733479-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "In the center there is a stylized image of a rose bush and a nightingale spreading its wings.",
+"lettering": "65 ЛЕТ\r\nБОТАНИЧЕСКОМУ САДУ"
+},
+"issues": []
+},
+"404893": {
+"title": "25 Rubles (Elektromash)",
+"type": "Non-circulating coins",
+"min_year": 2024,
+"max_year": 2024,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Industry of Pridnestrovie",
+"commemorated_topic": "JSC \"Elektromash\"",
+"url": "https://en.numista.com/404893",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65f3556b23f146.30689367-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2024 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65f3556b823973.68901949-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center - an image of an electric motor; at the top – the inscription, below – an image of the company’s logo and the inscription, in two lines, separated by a line; below is the inscription",
+"lettering": "65 ЛЕТ\r\nНП ЗАО ЭЛЕКТРОМАШ\r\n1959-2024"
+},
+"issues": []
+},
+"391722": {
+"title": "25 Roubles (Tirotex)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated stainless steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Industry of Transnistria",
+"commemorated_topic": "JSC \"Tirotex\"",
+"url": "https://en.numista.com/391722",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/658098aaded8a1.26217066-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/658098abba96f7.33773043-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center - an image of the administrative building of \"Tirotex\" JSC with the company logo on the facade; on the right is a roll of fabric with an image of a cotton branch",
+"lettering": "ТИРОТЕКС\r\n1973"
+},
+"issues": []
+},
+"348738": {
+"title": "25 Roubles (KVINT)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Industry of Pridnestrovie",
+"commemorated_topic": "Tiraspol wine and divine factory \"KVINT\"",
+"url": "https://en.numista.com/348738",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e041601b392.11427279-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n•  2021  •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e0416e6c0a9.75989070-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "Image of wine barrels against the background of vineyards",
+"lettering": "KVINT"
+},
+"issues": []
+},
+"309958": {
+"title": "25 Roubles (Rybnitsky Cement)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Industry of Transnistria",
+"commemorated_topic": null,
+"url": "https://en.numista.com/309958",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6276c174b48cc4.59991395-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n· 2021 ·"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6276c174db5903.20056679-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Production facilities of the cement plant above the anniversary dates, lettering around.",
+"lettering": "РЫБНИЦКИЙ ЦЕМЕНТНЫЙ КОМБИНАТ\r\n1961-2021"
+},
+"issues": []
+},
+"179194": {
+"title": "25 Roubles (Moldavian Power Station)",
+"type": "Non-circulating coins",
+"min_year": 2019,
+"max_year": 2019,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.76,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Industry of Transnistria",
+"commemorated_topic": "Moldavian power station 55th Anniversary",
+"url": "https://en.numista.com/179194",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1279-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2019\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2019 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1280-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Kuchurgan power station.",
+"lettering": "1964-2019\r\n55 лет\r\nМОЛДАВСКОЙ ГРЭС"
+},
+"issues": []
+},
+"354425": {
+"title": "25 Roubles (Millet)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "International events and values",
+"commemorated_topic": "International Year of the Millet",
+"url": "https://en.numista.com/354425",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63d6b348b11963.42926478-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/63d6b3493fcde8.81801490-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of an ear of millet and of millet seeds",
+"lettering": "2023\r\nМЕЖДУНАРОДНЫЙ ГОД ПРОСА"
+},
+"issues": []
+},
+"324907": {
+"title": "25 Roubles (International Year of Artisanal Fisheries and Aquaculture)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "International events and values",
+"commemorated_topic": "2022 - International Year of Artisanal Fisheries and Aquaculture",
+"url": "https://en.numista.com/324907",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/624f2da510b570.43098836-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/624f2da565bc65.62491645-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Shows a simplified image of a fisherman on a boat with a long fishing line, on the hook of which a fish is about to catch. the inscription \"2022\", along the circumference of the inscription - at the top: INTERNATIONAL YEAR, at the bottom: FISHERIES AND AQUACULTURE.",
+"lettering": "МЕЖДУНАРОДНЫЙ ГОД\r\n2022\r\nРЫБОЛОВСТВА И АКВАКУЛЬТУРЫ"
+},
+"issues": []
+},
+"281484": {
+"title": "25 Roubles (International Year of Peace and Trust)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "International events and values",
+"commemorated_topic": "International Year of Peace and Trust.",
+"url": "https://en.numista.com/281484",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/605769089764d0.02551137-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2021\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2021 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/60576908c032a5.33041265-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "МЕЖДУНАРОДНЫЙ ГОД МИРА И ДОВЕРИЯ"
+},
+"issues": []
+},
+"309960": {
+"title": "25 Roubles (Saving life)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Saving life",
+"commemorated_topic": null,
+"url": "https://en.numista.com/309960",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6195c6e6b4dfa0.30439669-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n· 2021 ·"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6195c6e76d3251.48362988-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Stylized image of palms holding a heart and a medical cross, lettering below.",
+"lettering": "СОХРАНЯЯ ЖИЗНИ"
+},
+"issues": []
+},
+"285348": {
+"title": "25 Roubles (First Human Space Flight)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Space Exploration",
+"commemorated_topic": "60th Anniversary of first human space flight",
+"url": "https://en.numista.com/285348",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6076b3ecda24d3.30948694-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2021\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2021 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6076b3ed20b6e0.92072822-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "The image of the planet Earth and a spaceship against the background of the starry sky.",
+"lettering": "60 ЛЕТ ПЕРВОГО ПОЛЕТА ЧЕЛОВЕКА В КОСМОС\r\n1961-2021"
+},
+"issues": []
+},
+"322483": {
+"title": "25 Roubles (2022 Beijing Olympic Games)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Olympic Games",
+"commemorated_topic": "2022 Beijing Winter Olympic games",
+"url": "https://en.numista.com/322483",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6276c150ce4916.64171243-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6276c1510207f3.70132983-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Speed skater, above three stylized snowflakes, below Chinese buildings.",
+"lettering": "2022\r\nЗИМНЯЯ ОЛИМПИАДА В ПЕКИНЕ"
+},
+"issues": []
+},
+"309963": {
+"title": "25 Roubles (Tokyo Olympic Games)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Olympic Games",
+"commemorated_topic": "2020 Tokyo Olympic Games",
+"url": "https://en.numista.com/309963",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6276c19cafcf82.33696826-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n· 2021 ·"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6276c19cda8495.97990987-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Map of Japan above lettering; at top left, a graphic representation of three sports - basketball, running, fencing.",
+"lettering": "XXXII  ТОКУО  2020\r\nЛЕТНИЕ ОЛИМПИЙСКИЕ ИГРЫ"
+},
+"issues": []
+},
+"144102": {
+"title": "25 Roubles (XXIII Olympic Winter Games - Hockey)",
+"type": "Non-circulating coins",
+"min_year": 2017,
+"max_year": 2017,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Gold plated steel (gold plated nickel plated steel)"
+},
+"weight": 9.45,
+"size": 28.6,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Olympic Games",
+"commemorated_topic": "2018 Winter Olympic Winter Games in PyeongChang",
+"url": "https://en.numista.com/144102",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64a5ccb565f4e7.81576865-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2017\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ \r\n• 2017 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64a5ccb5ec5302.25142272-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Hockey player.",
+"lettering": "XXIII ЗИМНИЕ ОЛИМПИЙСКИЕ ИГРЫ\r\n2018\r\nPYEONGCHANG"
+},
+"issues": []
+},
+"144103": {
+"title": "25 Roubles (XXIII Olympic Winter Games - Figure skating)",
+"type": "Non-circulating coins",
+"min_year": 2017,
+"max_year": 2017,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Gold plated steel (gold plated nickel plated steel)"
+},
+"weight": 9.45,
+"size": 28.6,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Olympic Games",
+"commemorated_topic": "2018 Winter Olympic Winter Games in PyeongChang",
+"url": "https://en.numista.com/144103",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64a5cd461009c7.21314505-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2017\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ \r\n• 2017 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64a5cd468e8440.21007344-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Skater on the ice.",
+"lettering": "XXIII ЗИМНИЕ ОЛИМПИЙСКИЕ ИГРЫ\r\n2018\r\nPYEONGCHANG"
+},
+"issues": []
+},
+"140223": {
+"title": "25 Roubles (2018 FIFA World Cup Russia)",
+"type": "Non-circulating coins",
+"min_year": 2017,
+"max_year": 2017,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.76,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "2018 FIFA World Cup Russia",
+"url": "https://en.numista.com/140223",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65004f41409442.33515984-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2017\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ \r\n• 2017 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65004f41b8f825.74684560-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Two players.",
+"lettering": "ЧЕМПИОНАТ МИРА ПО ФУТБОЛУ 2018\r\nРОССИЯ"
+},
+"issues": []
+},
+"154641": {
+"title": "25 Roubles (XXIII Olympic Winter Games - Snowboarding)",
+"type": "Non-circulating coins",
+"min_year": 2017,
+"max_year": 2017,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.7,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Olympic Games",
+"commemorated_topic": "2018 Winter Olympic Winter Games in PyeongChang",
+"url": "https://en.numista.com/154641",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64a5ce6ce84b61.62263790-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2017\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ \r\n• 2017 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64a5ce6d603ed7.60818308-original.jpg",
+"picture_copyright": "Katz Coins Notes & Supplies Corp.",
+"picture_copyright_url": "https://www.katzauction.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Snowboarder.",
+"lettering": "XXIII ЗИМНИЕ ОЛИМПИЙСКИЕ ИГРЫ\r\n2018\r\nPYEONGCHANG"
+},
+"issues": []
+},
+"326449": {
+"title": "25 Roubles (FC Sheriff)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Sports of Pridnestrovie",
+"commemorated_topic": "FC Sheriff. UEFA Europa League 2021-2022",
+"url": "https://en.numista.com/326449",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/626c230f47d564.49802356-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/626c230f72d936.04543668-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A stylized image of a flying ball, below it - the inscription \"2022\", along the circumference - the inscriptions",
+"lettering": "ЛИГА ЕВРОПЫ УЕФА\r\n2022\r\nФК ШЕРИФ. ТИРАСПОЛЬ"
+},
+"issues": []
+},
+"313059": {
+"title": "25 Roubles (FC Sheriff, UCL)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Sports of Pridnestrovie",
+"commemorated_topic": "Football Club Sheriff Tiraspol",
+"url": "https://en.numista.com/313059",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/620c6cbd64f2b1.31666228-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above value and date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/620c6cbe08d848.92676341-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Logo of the football club \"Sheriff\", lettering above, dates below.",
+"lettering": "ЛИГА ЧЕМПИОНОВ УЕФА\r\nSheriff\r\n2021-2022"
+},
+"issues": []
+},
+"410416": {
+"title": "25 Rubles (Liberation of Tiraspol)",
+"type": "Non-circulating coins",
+"min_year": 2024,
+"max_year": 2024,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Great Patriotic War in the history of Transnistria",
+"commemorated_topic": "80 Years of liberation of Tiraspol from the Nazi invaders",
+"url": "https://en.numista.com/410416",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e06cf309b73.35521637-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2024 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e06cfe0bb53.20151218-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "On the right is an image of a Soviet soldier in a helmet with a weapon in his hands; on the left - the inscriptions, below in two lines; at the top is an image of a theater building with clouds of smoke; in a circle - the inscription",
+"lettering": "1944\r\n80 ЛЕТ\r\nОСВОБОЖДЕНИЯ ТИРАСПОЛЯ ОТ НЕМЕЦКО-ФАШИСТСКИХ ЗАХВАТЧИКОВ"
+},
+"issues": []
+},
+"362569": {
+"title": "25 Roubles (Varnitsky bridgehead)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Great Patriotic War in the history of Pridnestrovie",
+"commemorated_topic": "Odesskayia operation - Varnitsky bridgehead",
+"url": "https://en.numista.com/362569",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/643d78f1d43e08.99747808-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/643d78f24800a5.12740403-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "The image of two soldiers at the time of the battle against the backdrop of the Bendery fortress",
+"lettering": "ОДЕССКАЯ ОПЕРАЦИЯ\r\nВАРНИЦКИЙ ПЛАЦДАРМ\r\n1944"
+},
+"issues": []
+},
+"360952": {
+"title": "25 Roubles (Odesskayia Operation)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Great Patriotic War in the history of Pridnestrovie",
+"commemorated_topic": "Odesskayia operation",
+"url": "https://en.numista.com/360952",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64297ae3294787.82027822-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64297ae4230f99.86716218-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A cartographic image of the territory of the Odessa offensive operation with the vectors of movement of the main groups of troops",
+"lettering": "ОДЕССКАЯ НАСТУПАТЕЛЬНАЯ ОПЕРАЦИЯ\r\n1944"
+},
+"issues": []
+},
+"326448": {
+"title": "25 Roubles (Umansko-Botoshansk operation)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Great Patriotic War in the history of Pridnestrovie",
+"commemorated_topic": "Umansko-Botoshansk operation",
+"url": "https://en.numista.com/326448",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62de40613ca284.99365800-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/62de40619c9744.54144523-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of a tank crossing the river, along the circumference of the inscription",
+"lettering": "УМАНСКО-БОТОШАНСКАЯ\r\nОПЕРАЦИЯ   1944"
+},
+"issues": []
+},
+"309966": {
+"title": "25 Roubles (Holocaust)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "2nd World War",
+"commemorated_topic": "In memory of the victims of the Holocaust",
+"url": "https://en.numista.com/309966",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6196f6e7c58655.27123551-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n· 2021 ·"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6196f6e807fe21.33427752-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Star of David with a burning candle in the center, flower wrapped in barbed wire below, date at the bottom, legend around at the top.",
+"lettering": "ПАМЯТИ ЖЕРТВ ХОЛОКОСТА\r\n1941"
+},
+"issues": []
+},
+"309968": {
+"title": "25 Roubles (Tiraspol-Melitopol)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "2nd World War",
+"commemorated_topic": "Tiraspol-Melitopol Operation",
+"url": "https://en.numista.com/309968",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6196f6fdf07724.35889011-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n· 2021 ·"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6196f6fe38a506.65995270-original.jpg",
+"picture_copyright": "Ceban Alexandru",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A Polikarpow I-16 plane flying above fields and a river, legend surrounding.",
+"lettering": "ТИРАСПОЛЬСКО-МЕЛИТОПОЛЬСКАЯ ОПЕРАЦИЯ\r\n★ 1941 ★"
+},
+"issues": []
+},
+"176296": {
+"title": "25 Roubles (Jassy–Kishinev Offensive - Sherpensky bridgehead)",
+"type": "Non-circulating coins",
+"min_year": 2019,
+"max_year": 2019,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.76,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "Series: The Great Patriotic War in the history of Transnistria",
+"url": "https://en.numista.com/176296",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1263-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2019\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ \r\n• 2019 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1264-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ЯССКО-КИШИНЕВСКАЯ ОПЕРАЦИЯ\r\n75 лет\r\nШЕРПЕНСКИЙ\r\nПЛАЦДАРМ"
+},
+"issues": []
+},
+"176295": {
+"title": "25 Roubles (Jassy–Kishinev Offensive - Kitskany bridgehead)",
+"type": "Non-circulating coins",
+"min_year": 2019,
+"max_year": 2019,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.76,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "Series: The Great Patriotic War in the history of Transnistria",
+"url": "https://en.numista.com/176295",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1261-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2019\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ \r\n• 2019 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1262-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ЯССКО-КИШИНЕВСКАЯ ОПЕРАЦИЯ\r\n75 лет\r\nКИЦКАНСКИЙ \r\nПЛАЦДАРМ"
+},
+"issues": []
+},
+"176293": {
+"title": "25 Roubles (Jassy–Kishinev Offensive)",
+"type": "Non-circulating coins",
+"min_year": 2019,
+"max_year": 2019,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.76,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "Series: The Great Patriotic War in the history of Transnistria",
+"url": "https://en.numista.com/176293",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1259-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2019\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ \r\n• 2019 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1260-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ЯССКО-КИШИНЕВСКАЯ ОПЕРАЦИЯ\r\nЯССЫ\r\nКИШИНЕВ\r\nТИРАСПОЛЬ\r\n* 1944-2019 *"
+},
+"issues": []
+},
+"167696": {
+"title": "25 Roubles (Liberation of Tiraspol)",
+"type": "Non-circulating coins",
+"min_year": 2019,
+"max_year": 2019,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.76,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Great Patriotic War in the history of Transnistria",
+"commemorated_topic": "75th anniversary of the liberation of Tiraspol",
+"url": "https://en.numista.com/167696",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1217-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2019\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ \r\n• 2019 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1218-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ОСВОБОЖДЕНИЯ ТИРАСПОЛЯ\r\n75 \r\nЛЕТ"
+},
+"issues": []
+},
+"257705": {
+"title": "25 Roubles (Hero City Leningrad)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/257705",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0ae4732d4f4.22954321-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0ae47f031f4.28967610-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": null,
+"lettering": "ГОРОД-ГЕРОЙ ЛЕНИНГРАД\r\n1941\r\n1945"
+},
+"issues": []
+},
+"254018": {
+"title": "25 Roubles (Hero City Sevastopol)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/254018",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0b295ef4ac5.62944119-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0b2974e45f1.97739218-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": null,
+"lettering": "ГОРОД- ГЕРОЙ СЕВАСТОПОЛЬ\r\n1941\r\n1945"
+},
+"issues": []
+},
+"248241": {
+"title": "25 Roubles (Hero City Kiev)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/248241",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0adfa255179.95222422-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0adfabb2f61.69562962-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": null,
+"lettering": "ГОРОД-\r\nГЕРОЙ\r\nКИЕВ"
+},
+"issues": []
+},
+"242210": {
+"title": "25 Roubles (Brest Hero Fortress)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/242210",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0ad29a7a6b3.94552780-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0ad2a58dda5.83593385-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": null,
+"lettering": "БРЕСТСКАЯ КРЕПОСТЬ-ГЕРОЙ\r\n1941\r\n1945"
+},
+"issues": []
+},
+"240676": {
+"title": "25 Roubles (Hero City Novorossiysk)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/240676",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0b118072a33.86625779-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0b118eaadb8.53919032-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "Error in the inscription: \"NOVOROSIYSK\" instead of \"NOVOROSSIYSK\".",
+"lettering": "ГОРОД-ГЕРОЙ НОВОРОСИЙСК\r\n1941\r\n1945"
+},
+"issues": []
+},
+"238796": {
+"title": "25 Roubles (Hero City Minsk)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/238796",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0afbee38598.98325295-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0afbf72fd94.30783516-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": null,
+"lettering": "ГОРОД-ГЕРОЙ МИНСК\r\n1941\r\n1945"
+},
+"issues": []
+},
+"238408": {
+"title": "25 Roubles (Hero City Tula)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/238408",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5f6ef84e8e55f8.94283966-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5f6ef88618e2b5.98417610-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ГОРОД-ГЕРОЙ ТУЛА\r\n1941\r\n1945"
+},
+"issues": []
+},
+"236418": {
+"title": "25 Roubles (Hero City Kerch)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/236418",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5f5a365842cc94.00817085-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5f5a3658987d37.13153777-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ГОРОД-ГЕРОЙ КЕРЧЬ\r\n1941\r\n1945"
+},
+"issues": []
+},
+"232286": {
+"title": "25 Roubles (Hero City Smolensk)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/232286",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5f344bce2b9305.17139272-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5f344bce7167d2.56136622-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ГОРОД-ГЕРОЙ СМОЛЕНСК\r\n1941\r\n1945"
+},
+"issues": []
+},
+"226421": {
+"title": "25 Roubles (Hero City Murmansk)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/226421",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5f0847423dff27.43745655-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5f08474266b268.99590577-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ГОРОД-ГЕРОЙ МУРМАНСК\r\n1941\r\n1945"
+},
+"issues": []
+},
+"224847": {
+"title": "25 Roubles (Hero City Odessa)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/224847",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5eff6d170532f7.22975941-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5eff6d176a29d4.42739670-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ГОРОД-ГЕРОЙ ОДЕССА\r\n1941\r\n1945"
+},
+"issues": []
+},
+"224846": {
+"title": "25 Roubles (Hero City Moscow)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/224846",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5eff6c3ab49c05.82778181-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5eff6c3b014209.16357328-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ГОРОД-ГЕРОЙ МОСКВА\r\n1941\r\n1945"
+},
+"issues": []
+},
+"194408": {
+"title": "25 Roubles (Hero City Volgograd)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Hero cities during the Great Patriotic War of 1941-1945",
+"commemorated_topic": null,
+"url": "https://en.numista.com/194408",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5e2ee3f4ebf526.18620266-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/5e2ee3f52e60f5.23263543-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Statue, dates on the left, medal on the right, legend above.",
+"lettering": "ГОРОД-ГЕРОЙ ВОЛГОГРАД\r\n1941\r\n1945"
+},
+"issues": []
+},
+"415543": {
+"title": "25 Rubles (M.V. Frunze)",
+"type": "Non-circulating coins",
+"min_year": 2024,
+"max_year": 2024,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Russian Civil War of 1917-1922",
+"commemorated_topic": "M.V. Frunze",
+"url": "https://en.numista.com/415543",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/66464b716559a2.53797299-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2024 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/66464b71b8dd36.78576694-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center is a portrait of M.V. Frunze; on the left is an image of two Red Army soldiers with weapons during a battle, above is an image of the Order of the Red Banner",
+"lettering": "М.В. ФРУНЗЕ\r\n1885-1925"
+},
+"issues": []
+},
+"369957": {
+"title": "25 Roubles (G.I. Kotovsky)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Russian Civil War of 1917-1922",
+"commemorated_topic": "G.I. Kotovsky",
+"url": "https://en.numista.com/369957",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6499ef818f4412.83082435-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6499ef81dcb139.11101461-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center - a portrait of G.I. Kotovsky; on the left - an image of the Order of the Red Banner and two riders on horseback; and the years of life.",
+"lettering": "Г.И. КОТОВСКИЙ\r\n1881-1925"
+},
+"issues": []
+},
+"371855": {
+"title": "25 Roubles (Battle of Kursk)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Great Patriotic War 1941-1945",
+"commemorated_topic": "80 years of the Battle of Kursk",
+"url": "https://en.numista.com/371855",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64b2f28a4b0ec4.88649603-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64b2f28aa49ad5.00275313-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center - an image of a tank on a pedestal against the backdrop of the Triumphal Arch of the Kursk Bulge memorial complex",
+"lettering": "КУРСКОЙ БИТВЕ\r\n80 ЛЕТ"
+},
+"issues": []
+},
+"364655": {
+"title": "25 Roubles (Battle of Stalingrad)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Great Patriotic War 1941-1945",
+"commemorated_topic": "80 Years of the Battle of Stalingrad",
+"url": "https://en.numista.com/364655",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e0584068754.63999444-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/691e0584ab2d88.03637327-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "Image of sculptures related to the monument-ensemble \"To the Heroes of the Battle of Stalingrad\" on Mamayev Kurgan, Volgograd",
+"lettering": "СТАЛИНГРАДСКАЯ БИТВА 1942-1943\r\nНИ ШАГУ НАЗАД"
+},
+"issues": []
+},
+"313885": {
+"title": "25 Roubles (Cossack army)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Cossack Land",
+"commemorated_topic": "30 years anniversary of the revival of the Black Sea Cossack Army",
+"url": "https://en.numista.com/313885",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/67d01a8eb28526.35021058-original.jpg",
+"picture_copyright": "bronckhorstcoins",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
+"description": "National emblem above the value and the date, lettering around.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n2021"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/67d01a8f1306b7.01731484-original.jpg",
+"picture_copyright": "bronckhorstcoins",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
+"description": "Coat of Arms of the Black Sea Cossack army, lettering around.",
+"lettering": "ВОЗРОЖДЕНИЕ ЧЕРНОМОРСКОГО КАЗАЧЬЕГО ВОЙСКА\r\n30 ЛЕТ"
+},
+"issues": []
+},
+"362572": {
+"title": "25 Roubles (P.A. Stolypin)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "P.A. Stolypin - Russian statesman and reformer",
+"url": "https://en.numista.com/362572",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/643d7be36c7fc6.38841362-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "State Emblem of the Transnistrian Moldovan Republic, denomination and date below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЯ\r\n• 2023 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/643d7be40ed055.12380466-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A portrait of P.A. Stolypin and image of the State Emblem of the Russian Empire, documents with the inscription and a pen",
+"lettering": "П.А. СТОЛЫПИН\r\nАГРАРНАЯ РЕФОРМА 1906 ГОД\r\n1862-1911"
+},
+"issues": []
+},
+"288161": {
+"title": "25 Roubles (Chernobyl tragedy)",
+"type": "Non-circulating coins",
+"min_year": 2021,
+"max_year": 2021,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.65,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "35 years since the Chernobyl disaster",
+"url": "https://en.numista.com/288161",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/608858259bfee0.49232888-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2021\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2021 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/60885825d115d9.24019570-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "ЧЕРНОБЫЛЬСКАЯ ТРАГЕДИЯ\r\n26.04.1986"
+},
+"issues": []
+},
+"235472": {
+"title": "25 Roubles (Great Victory)",
+"type": "Non-circulating coins",
+"min_year": 2020,
+"max_year": 2020,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "75 years of the Great Victory",
+"url": "https://en.numista.com/235472",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0ac2a383e05.60591123-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2020\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2020 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65a0ac2aa728c8.15500299-original.jpg",
+"picture_copyright": "videoclean",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": null,
+"lettering": "ВЕЛИКОЙ ПОБЕДЫ\r\n75 ЛЕТ\r\n1941-1945"
+},
+"issues": []
+},
+"188757": {
+"title": "25 Roubles (Baron Munchausen)",
+"type": "Non-circulating coins",
+"min_year": 2019,
+"max_year": 2019,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.75,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "300th Anniversary of Baron Munchausen",
+"url": "https://en.numista.com/188757",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1295-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2019\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ\r\n• 2019 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1296-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Baron Munchausen riding a cannonball.",
+"lettering": "ТОТ САМЫЙ МЮНХГАУЗЕН\r\n1720-2020"
+},
+"issues": []
+},
+"170148": {
+"title": "25 Roubles (Withdrawal of Soviet troops from Afghanistan)",
+"type": "Non-circulating coins",
+"min_year": 2019,
+"max_year": 2019,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 9.45,
+"size": 28.76,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "30th Anniversary of the withdrawal of Soviet troops from Afghanistan",
+"url": "https://en.numista.com/170148",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1239-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Image of the State Emblem Transdniester Moldavian Republic. On a circle of an inscription: above - «ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК» (TRANSDNIESTER REPUBLICAN BANK), below «25 РУБЛЕЙ» (25 ROUBLES). At the bottom under the Arms a year issue coins \"2019\".",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n25 РУБЛЕЙ \r\n• 2019 •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/1240-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": null,
+"lettering": "30 лет\r\nВЫВОДА СОВЕТСКИХ ВОЙСК ИЗ АФГАНИСТАНА"
+},
+"issues": []
+},
+"389947": {
+"title": "10 Roubles (PMR Botanical Garden)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 16.37,
+"size": 33,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled, Coloured"
+},
+"orientation": "medal",
+"series": "Prisdnestrovie is the native land",
+"commemorated_topic": "65 Years of the PMR Botanical Garden",
+"url": "https://en.numista.com/389947",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6570d18541eb26.30310855-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2023\r\n15,55 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6570d18599b295.83145445-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the right is an image of an arch with climbing plants and rose flowers; on the left is a color image of a blossoming sakura branch",
+"lettering": "65 лет Ботаническому саду ПМР"
+},
+"issues": []
+},
+"402916": {
+"title": "10 Roubles (Iris pontica)",
+"type": "Non-circulating coins",
+"min_year": 2024,
+"max_year": 2024,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 14.14,
+"size": 32,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled, Coloured"
+},
+"orientation": "medal",
+"series": "Red Book of Transnistria",
+"commemorated_topic": "Iris pontica",
+"url": "https://en.numista.com/402916",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65e48024124ef6.34286258-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2024\r\n12,83 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65e480259c6d40.94778426-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center - a color image of an iris pontica against the background of an open book.",
+"lettering": "ИРИС ПОНТИЧЕСКИЙ\r\nIRIS PONTICA\r\nКРАСНАЯ КНИГА ПРИДНЕСТРОВЬЯ"
+},
+"issues": []
+},
+"368465": {
+"title": "10 Roubles (Red-Nosed Dive)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 14.14,
+"size": 32,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled, Coloured"
+},
+"orientation": "medal",
+"series": "Red Book of Transnistria",
+"commemorated_topic": "Red-Nosed Dive",
+"url": "https://en.numista.com/368465",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64837b1c4fa483.65313259-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2023\r\n12.83 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64837b1c8cd4a4.83772410-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A color image of a red-nosed pochard at the time of takeoff; on the left - a color image of an open book",
+"lettering": "КРАСНОНОСЫЙ НЫРОК\r\nКРАСНАЯ КНИГА ПРИДНЕСТРОВЬЯ\r\nNETTA RUFINA"
+},
+"issues": []
+},
+"358610": {
+"title": "10 Roubles (S.A. Shestakov)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 15.55,
+"size": 33,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Outstanding People of Pridnestrovie",
+"commemorated_topic": "S.A. Shestakov - test pilot (1898-1943)",
+"url": "https://en.numista.com/358610",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/640ce126864473.16511558-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2023\r\n15,55 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/640ce1270c8674.88451321-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A portrait of the honored military pilot of the USSR S.A. Shestakov in a flight helmet and winter uniform and a image of an aircraft",
+"lettering": "С.А. ШЕСТАКОВ\r\n1898-1943"
+},
+"issues": []
+},
+"381041": {
+"title": "10 Roubles (Franz de Volland)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 15.55,
+"size": 33,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Russia in the history of Transnistria",
+"commemorated_topic": "Franz de Volland",
+"url": "https://en.numista.com/381041",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6522862a05bb17.04001793-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2023\r\n15,55 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6522862a672a44.66672143-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center is a portrait of Franz de Volland in a ceremonial uniform with orders; on the left is a stylized image of the Tiraspol fortress and the State Emblem of the Russian Empire.",
+"lettering": "ФРАНЦ ДЕ ВОЛЛАН 1752-1818\r\nРОССИЯ В ИСТОРИИ ПРИДНЕСТРОВЬЯ"
+},
+"issues": []
+},
+"381052": {
+"title": "10 Roubles (Tiraspol-Dubossary Diocese)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 15.55,
+"size": 33,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Orthodox temples of Transnistria",
+"commemorated_topic": "25 years of the Tiraspol-Dubossary diocese",
+"url": "https://en.numista.com/381052",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/67d8f289ad6c92.62062772-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2023\r\n15,55 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/67d8f28a05e763.14034414-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center - an image of the building of the diocesan administration of the Tiraspol-Dubossary diocese, the Cathedral of the Nativity of Christ.",
+"lettering": "ТИРАСПОЛЬСКО - ДУБОССАРСКАЯ ЕПАРХИЯ\r\n25 ЛЕТ"
+},
+"issues": []
+},
+"415545": {
+"title": "10 Rubles (F.I. Zharchinsky)",
+"type": "Non-circulating coins",
+"min_year": 2024,
+"max_year": 2024,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 16.81,
+"size": 33,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Heroes of the Soviet Union in the Great Patriotic war",
+"commemorated_topic": "F.I. Zharchinsky - Hero of the Soviet Union (1913-1945)",
+"url": "https://en.numista.com/415545",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/66464f0eaa4291.15110278-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below",
+"lettering": "РИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2024\r\n15,55 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/66464f0f4a0329.48250146-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center is a portrait of Hero of the Soviet Union F.I. Zharchinsky in a gymnast; left: above - an image of the Gold Star medal, below - liberated concentration camp prisoners against the backdrop of a tank; at the top – the inscription, below – years of life",
+"lettering": "Ф.И. ЖАРЧИНСКИЙ\r\n1913-1945"
+},
+"issues": []
+},
+"364656": {
+"title": "10 Roubles (S.K. Kolesnichenko)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 15.55,
+"size": 33,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Heroes of the Soviet Union in the Great Patriotic war",
+"commemorated_topic": "S.K. Kolesnichenko - Hero of the Soviet Union (1913-1943)",
+"url": "https://en.numista.com/364656",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6456ae77a975c8.25241275-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2023\r\n15,55 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6456ae77f09ce7.39594177-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A portrait of the Hero of the Soviet Union S.K. Kolesnichenko in a gymnast; on the left - the image of the Gold Star medal and two aircraft",
+"lettering": "С.К. КОЛЕСНИЧЕНКО\r\n1913-1943"
+},
+"issues": []
+},
+"411623": {
+"title": "10 Rubles (M.N. Sharokhin)",
+"type": "Non-circulating coins",
+"min_year": 2024,
+"max_year": 2024,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 15.55,
+"size": 33,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "The Great Patriotic War in the history of Pridnestrovie",
+"commemorated_topic": "Colonel General M.N. Sharokhin",
+"url": "https://en.numista.com/411623",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6626b33b3fa687.20869054-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2024\r\n15,55 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6626b33c731844.91341634-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center is a portrait of Colonel General of the Soviet Union M.N. Sharokhin in a ceremonial jacket; on the right is an image of officers under the standard of the combined regiment of the 3rd Ukrainian Front; at the top in the circle is the inscription and below is a color image of the St. George ribbon and years of life",
+"lettering": "М.Н. ШАРОХИН\r\n1898-1974"
+},
+"issues": []
+},
+"360954": {
+"title": "10 Roubles (R.Y. Malinovsky)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 15.55,
+"size": 33,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled, Coloured"
+},
+"orientation": "medal",
+"series": "The Great Patriotic War in the history of Pridnestrovie",
+"commemorated_topic": "Marshal of the Soviet Union R.Y. Malonovsky",
+"url": "https://en.numista.com/360954",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64297e98243113.64226867-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2023\r\n15,55 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64297e99900765.14954240-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A portrait of Marshal of the Soviet Union R.Ya. Malinovsky in full dress uniform; on the right is an image of two servicemen discussing a map of hostilities; and St. George's ribbon in color and years of life",
+"lettering": "Р.Я. МАЛИНОВСКИЙ\r\n1898-1967"
+},
+"issues": []
+},
+"400435": {
+"title": "5 Roubles (Shotenzaka's Bison)",
+"type": "Non-circulating coins",
+"min_year": 2024,
+"max_year": 2024,
+"value": {
+"text": "5 Roubles",
+"numeric_value": 5,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 31.1,
+"size": 39,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "Shotenzaka's Bison",
+"url": "https://en.numista.com/400435",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65d0dcd055f828.14446696-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\nПМР РМН ПМР\r\nММД Ag 925\r\n2024\r\n31,1\r\n• 5 РУБЛЕЙ •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/65d0dcd0b90e68.21101166-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center there is a stylized image of a bison against the background of hills",
+"lettering": "«КОЛКОТОВА БАЛКА» БИЗОН ШОТЕНЗАКА"
+},
+"issues": []
+},
+"410419": {
+"title": "20 Rubles (Voskhod-1)",
+"type": "Non-circulating coins",
+"min_year": 2024,
+"max_year": 2024,
+"value": {
+"text": "20 Roubles",
+"numeric_value": 20,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.621,
+"size": 39,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "Space Exploration",
+"commemorated_topic": "60th Anniversary of the flight of the first multi-seat manned spacecraft Voskhod-1",
+"url": "https://en.numista.com/410419",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6620ecb808bf63.89044226-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above value and date, lettering around and the content of chemically pure metal in grams, on the left - the manufacturer's logo, the state assay mark, on the right - the designation of the metal, the alloy sample.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2024\r\n31.1 Ag 925\r\n20 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/6620ecb86ce0f3.78028944-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the center is a color image of the Voskhod-1 spacecraft in outer space; at the top right is the inscription, bottom left – portraits of cosmonauts V.M. Komarova, K.P. Feoktistova, B.B. Egorova; in a circle - the inscription.",
+"lettering": "ВОСХОД-1\r\nПЕРВЫЙ МНОГОМЕСТНЫЙ ПИЛОТИРУЕМЫЙ КОСМИЧЕСКИЙ КОРАБЛЬ"
+},
+"issues": []
+},
+"374867": {
+"title": "20 Roubles (S.E. Savitskaya)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "20 Roubles",
+"numeric_value": 20,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.621,
+"size": 39,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled, Coloured"
+},
+"orientation": "medal",
+"series": "Space Exploration",
+"commemorated_topic": "75th Anniversary of the Birth of S.E. Savitskaya - Female Cosmonaut",
+"url": "https://en.numista.com/374867",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64d7bdbd06bed1.22787820-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem above value and date, lettering around and the content of chemically pure metal in grams, on the left - the manufacturer's logo, the state assay mark, on the right - the designation of the metal, the alloy sample.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2023\r\n31.1 Ag 925\r\n20 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64d7bdbd6f43c5.31437069-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the left - a close-up portrait of S.E. Savitskaya in a spacesuit without a helmet against the backdrop of the planet Earth; on the right - a color image of the orbital station and an astronaut who went into outer space",
+"lettering": "С.Е. САВИЦКАЯ\r\n75 ЛЕТ"
+},
+"issues": []
+},
+"366810": {
+"title": "10 Roubles (Cycling)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 15.55,
+"size": 33,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled, Coloured"
+},
+"orientation": "medal",
+"series": "Sports of Pridnestrovie",
+"commemorated_topic": "Cycling",
+"url": "https://en.numista.com/366810",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/646cfcf2e56752.50598262-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below.",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2023\r\n15,55 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/646cfcf3159657.34226351-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A stylized image of three athletes at the time of a cycling race along the track, made in color.",
+"lettering": "ВЕЛОСПОРТ"
+},
+"issues": []
+},
+"364635": {
+"title": "10 Roubles (Monk Paisius Velichkovsky)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 15.55,
+"size": 33,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled, Coloured"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "300 Years since the birth of the Monk Paisius Velichkovsky (1722-1794)",
+"url": "https://en.numista.com/364635",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64569c870196c2.20116206-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2023\r\n15,55 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/64569c872cd355.83646095-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Portrait of the Monk Paisius Velichkovsky; to the left and to the right of it are images of crosses",
+"lettering": "300 ЛЕТ СО ДНЯ РОЖДЕНИЯ ПРЕПОДОБНОГО ПАИСИЯ ВЕЛИЧКОВСКОГО"
+},
+"issues": []
+},
+"362568": {
+"title": "10 Roubles (S.V. Rachmaninov)",
+"type": "Non-circulating coins",
+"min_year": 2023,
+"max_year": 2023,
+"value": {
+"text": "10 Roubles",
+"numeric_value": 10,
+"currency": {
+"id": 242,
+"name": "Third rouble",
+"full_name": "Third rouble (2000-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 15.55,
+"size": 33,
+"size2": null,
+"thickness": null,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "150 years since the birth of the Russian composer and pianist S.V. Rachmaninov (1873-1943)",
+"url": "https://en.numista.com/362568",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/643d75ed666681.04649955-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "National emblem, with state assay and manufacturer's mark, date, mass and composition, and value below",
+"lettering": "ПРИДНЕСТРОВСКИЙ РЕСПУБЛИКАНСКИЙ БАНК\r\n2023\r\n15,55 Ag 925\r\n10 РУБЛЕЙ"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/transnistrie/643d75edeaf991.29612882-original.jpg",
+"picture_copyright": "Trans-Dniester Republican Bank",
+"picture_copyright_url": "http://www.cbpmr.net",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Portrait of S.V. Rachmaninov and a stylized image of a piano against the background of a treble clef and a image of a musical staff",
+"lettering": "С.В. РАХМАНИНОВ 150 ЛЕТ\r\n1873-1943"
+},
+"issues": []
+}
+},
 "years_done": [
 2017,
 2018,
