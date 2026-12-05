@@ -237,7 +237,155 @@
 },
 "pages": 0,
 "total": null,
-"details": {},
+"details": {
+"565516": {
+"title": "2 Euros - Francis (Michelangelo Buonarroti)",
+"type": "Non-circulating coins",
+"min_year": 2025,
+"max_year": 2025,
+"value": {
+"text": "2 Euros",
+"numeric_value": 2,
+"currency": {
+"id": 9016,
+"name": "Euro",
+"full_name": "Euro (2002-date)"
+}
+},
+"composition": {
+"text": "Bimetallic: nickel brass clad nickel centre in copper-nickel ring (Core: 75% Cu, 20% Zn, 5% Ni Ring: 75% Cu, 25% Ni)"
+},
+"weight": 8.5,
+"size": 25.75,
+"size2": null,
+"thickness": 2.2,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "550° Anniversary of Michelangelo Birth",
+"url": "https://en.numista.com/565516",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/vatican/6a3593e73ac266.47202277-original.jpg",
+"picture_copyright": "albinh",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "The dome of St. Peter's Basilica in the Vatican, designed by Michelangelo. Below it is a reference to the structure of the Sistine Chapel ceiling, frescoed by him. On the left is the artist's handwritten signature, \"Michelagniolo,\" reproduced from original documents.",
+"lettering": "CITTA' DEL VATICANO\r\n1475 2025\r\nS.C. INC.  R\r\nMichelagniolo"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/vatican/6a3593e80e85a0.37188250-original.jpg",
+"picture_copyright": "albinh",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "A geographical map of Western Europe spans the outer ring and inner core on the right side of the coin. The inscription 2 EURO is superimposed over the map of Europe, with the numeral “2” located in an open field representing the eastern Atlantic Ocean. 12 stars are located on the right side of the outer ring, with six stars atop the map of Europe and six stars below it; six vertical stripes cut across the inner core of the coin, visually connecting the upper and lower star segments.",
+"lettering": "2 EURO \r\nLL"
+},
+"issues": []
+},
+"476025": {
+"title": "2 Euros - Sede Vacante",
+"type": "Non-circulating coins",
+"min_year": 2025,
+"max_year": 2025,
+"value": {
+"text": "2 Euros",
+"numeric_value": 2,
+"currency": {
+"id": 9016,
+"name": "Euro",
+"full_name": "Euro (2002-date)"
+}
+},
+"composition": {
+"text": "Bimetallic: nickel brass clad nickel centre in copper-nickel ring"
+},
+"weight": 8.5,
+"size": 25.75,
+"size2": null,
+"thickness": 2.2,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "Vatican Seat 2025",
+"url": "https://en.numista.com/476025",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/vatican/6aaa92c0681498.84465178-original.jpg",
+"picture_copyright": "'06 Coin Collector",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "In central disc, coat of arms of Kevin Farrell, acting head of state during sede vacante, date in Roman numerals at bottom. Surrounding ring with twelve stars.",
+"lettering": "• CITTÁ DEL VATICANO SEDE VACANTE • \r\nMMXXV\r\nSTATE IN FIDE\r\nSP INC.  R  OROSSI"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/vatican/698451704730d4.77756038-original.jpg",
+"picture_copyright": "albinh",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "Map of Western Europe with six stars and vertical bars above and beneath, value superimposed over the map.",
+"lettering": "2 EURO\r\nLL"
+},
+"issues": []
+},
+"565521": {
+"title": "2 Euros - Francis (Holy Year)",
+"type": "Non-circulating coins",
+"min_year": 2025,
+"max_year": 2025,
+"value": {
+"text": "2 Euros",
+"numeric_value": 2,
+"currency": {
+"id": 9016,
+"name": "Euro",
+"full_name": "Euro (2002-date)"
+}
+},
+"composition": {
+"text": "Bimetallic: nickel brass clad nickel centre in copper-nickel ring (Core: 75% Cu, 20% Zn, 5% Ni Ring: 75% Cu, 25% Ni)"
+},
+"weight": 8.5,
+"size": 25.75,
+"size2": null,
+"thickness": 2.2,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "Jubilee 2025",
+"url": "https://en.numista.com/565521",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/vatican/6a35970b80f809.63951608-original.jpg",
+"picture_copyright": "albinh",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "Pope Francis opening with his hands the Holy Door of St. Peter's Basilica.",
+"lettering": "CITTA' DEL VATICANO\r\nIVBILAEVM 2025 R\r\nD. LONGO M.C. INC."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/vatican/6a35970c4863d6.40866287-original.jpg",
+"picture_copyright": "albinh",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "A geographical map of Western Europe spans the outer ring and inner core on the right side of the coin. The inscription 2 EURO is superimposed over the map of Europe, with the numeral “2” located in an open field representing the eastern Atlantic Ocean. 12 stars are located on the right side of the outer ring, with six stars atop the map of Europe and six stars below it; six vertical stripes cut across the inner core of the coin, visually connecting the upper and lower star segments.",
+"lettering": "2 EURO \r\nLL"
+},
+"issues": []
+}
+},
 "years_done": [
 2025
 ]
