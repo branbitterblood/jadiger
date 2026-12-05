@@ -1,0 +1,3185 @@
+{
+"types": {
+"123918": {
+"title": "1 Rouble (First Artificial Earth Satellite)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"123595": {
+"title": "1 Rouble (Konstantin Tsiolkovsky)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"130692": {
+"title": "1 Rouble (Sergei Korolev)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"141291": {
+"title": "1 Rouble (2018 FIFA World Cup Russia)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"114446": {
+"title": "1 Rouble (Bendery Tragedy)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"110452": {
+"title": "1 Rouble (Cathedral of All Saints of Dubossary)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"124611": {
+"title": "1 Rouble (Coat of arms of Bendery)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"107755": {
+"title": "1 Rouble (Coat of arms of Dnestrovsk)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"126126": {
+"title": "1 Rouble (Coat of Arms of Dubossary)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"117947": {
+"title": "1 Rouble (Coat of arms of Grigoriopol)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"121336": {
+"title": "1 Rouble (Coat of Arms of Kamenka)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"128372": {
+"title": "1 Rouble (Coat of Arms of Rybnitsa)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"128373": {
+"title": "1 Rouble (Coat of Arms of Slobodzeya)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"123006": {
+"title": "1 Rouble (Coat of Arms of Tiraspol)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"124265": {
+"title": "1 Rouble (Customs)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"111172": {
+"title": "1 Rouble (Memorial of Glory in Grigoriopol)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"113057": {
+"title": "1 Rouble (Memorial of Glory in Kamenka)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"129756": {
+"title": "1 Rouble (October Socialist Revolution)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"134394": {
+"title": "1 Rouble (XXIII Olympic Winter Games - Snowboarding)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"130338": {
+"title": "1 Rouble (Year of the Yellow Dog)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"119996": {
+"title": "1 Rouble (Friedrich Zander)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"150288": {
+"title": "3 Roubles (Chobruchi)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"131009": {
+"title": "3 Roubles (Committee for State Security)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"126612": {
+"title": "3 Roubles (October Socialist Revolution)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"118731": {
+"title": "5 Roubles (Woolly rhinoceros)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"114445": {
+"title": "10 Roubles (Bendery Tragedy)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"112173": {
+"title": "10 Roubles (Lily of the valley)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"127885": {
+"title": "10 Roubles (October Socialist Revolution)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"129846": {
+"title": "15 Roubles (2018 FIFA World Cup Russia)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"110453": {
+"title": "20 Roubles (Advice and Love)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"123919": {
+"title": "20 Roubles (First artificial earth satellite)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"119997": {
+"title": "20 Roubles - Friedrich Zander",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"123590": {
+"title": "20 Roubles - Konstantin Tsiolkovsky",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"130693": {
+"title": "20 Roubles (Sergei Korolev)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"140223": {
+"title": "25 Roubles (2018 FIFA World Cup Russia)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"131452": {
+"title": "25 Roubles (Savings Bank)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"131118": {
+"title": "25 Roubles (Transnistrian Republican Bank)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"144103": {
+"title": "25 Roubles (XXIII Olympic Winter Games - Figure skating)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"144102": {
+"title": "25 Roubles (XXIII Olympic Winter Games - Hockey)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"154641": {
+"title": "25 Roubles (XXIII Olympic Winter Games - Snowboarding)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"109434": {
+"title": "100 Roubles (Cathedral of All Saints of Dubossary)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"128712": {
+"title": "100 Roubles (Mikhail Kutuzov)",
+"min_year": 2017,
+"max_year": 2017,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"152556": {
+"title": "1 Rouble (African death's head hawkmoth)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"156412": {
+"title": "1 Rouble (Eurasian eagle-owl)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"153787": {
+"title": "1 Rouble (Eurasian otter)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"152923": {
+"title": "1 Rouble (European green woodpecker)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"156411": {
+"title": "1 Rouble (European pond turtle)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"143853": {
+"title": "1 Rouble (Mute swan)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"148122": {
+"title": "1 Rouble (Russian sturgeon)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"149642": {
+"title": "1 Rouble (Church of St. Andrew the First-Called, Tiraspol)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"152940": {
+"title": "1 Rouble (Church of the Intercession of the Most Holy Mother of God in Tiraspol)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"147156": {
+"title": "1 Rouble (Canoeing)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"152857": {
+"title": "1 Rouble (Eximbank)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"142215": {
+"title": "1 Rouble (Valentina Tereshkova)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"154814": {
+"title": "1 Rouble (Year of the Boar)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"148123": {
+"title": "5 Roubles (Equus sussenbornensis)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"154117": {
+"title": "10 Roubles (Col. Mathias Miller)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"152555": {
+"title": "10 Roubles (General Matvei Platov)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"154404": {
+"title": "10 Roubles (General Mikhail Dragomirov)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"153362": {
+"title": "10 Roubles (General Nikolay Raevsky)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"149788": {
+"title": "10 Roubles (Major General T. Zbievsky)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"149703": {
+"title": "10 Roubles (Major General Yakov Kulnev)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"155328": {
+"title": "10 Roubles (Prince Barclay de Tolly)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"147157": {
+"title": "10 Roubles (Canoeing)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"144100": {
+"title": "10 Roubles (Water caltrop)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"143960": {
+"title": "10 Roubles (Yagorlyk)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"143211": {
+"title": "10 Roubles (Lev Tarassevitch)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"145625": {
+"title": "20 Roubles (Sacrament of Baptism)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"152557": {
+"title": "20 Roubles (Igor Smirnov)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"142216": {
+"title": "20 Roubles (Valentina Tereshkova)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"150975": {
+"title": "100 Roubles (Church of the Intercession of the Most Holy Mother of God in Tiraspol)",
+"min_year": 2018,
+"max_year": 2018,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"176816": {
+"title": "5 Kopecks (magnetic, third coat of arms)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"176817": {
+"title": "10 Kopecks (magnetic, third coat of arms)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"176818": {
+"title": "25 Kopecks (Brass plated steel, third coat of arms)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"176819": {
+"title": "50 Kopecks (magnetic, third coat of arms)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"169198": {
+"title": "1 Rouble (Bieberstein Tulip)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"180063": {
+"title": "1 Rouble (Black stork)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"168317": {
+"title": "1 Rouble (Lily of the valley)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"178567": {
+"title": "1 Rouble (Martagon lily)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"183240": {
+"title": "1 Rouble (Water caltrop)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"184968": {
+"title": "1 Rouble (Cathedral of the Birth of Christ, Tiraspol)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"182071": {
+"title": "1 Rouble (St. Michael the Archangel Cathedral, Rybnitsa)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"167695": {
+"title": "1 Rouble (Memorial of Glory in Dubossary)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"170757": {
+"title": "1 Rouble (Memorial of Glory of Slobodzeya)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"190338": {
+"title": "1 Rouble (Alexei Leonov)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"166708": {
+"title": "1 Rouble (Luna 1)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"176935": {
+"title": "1 Rouble (Industry)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"174018": {
+"title": "1 Rouble (Swimming)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"188095": {
+"title": "1 Rouble (Year of the Metal Rat)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"179790": {
+"title": "3 Roubles (Slobodzeya)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"189643": {
+"title": "10 Roubles (General Ivan Inzov)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"175103": {
+"title": "10 Roubles (Peter Palen)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"168612": {
+"title": "10 Roubles (Prince Mikhail Vorontsov)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"169199": {
+"title": "10 Roubles (A.S. Pushkin)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"180064": {
+"title": "10 Roubles (Black stork)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"176217": {
+"title": "10 Roubles (Greater pasque flower)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"167219": {
+"title": "10 Roubles (P.A. Sherbinko)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"176936": {
+"title": "10 Roubles (Property of the Republic - Industry)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"174019": {
+"title": "10 Roubles (Swimming)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"167916": {
+"title": "20 Roubles (For happiness and good luck)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"168753": {
+"title": "20 Roubles (A.A. Leonov)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"166710": {
+"title": "20 Roubles (Luna 1)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"188757": {
+"title": "25 Roubles (Baron Munchausen)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"167696": {
+"title": "25 Roubles (Liberation of Tiraspol)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"179194": {
+"title": "25 Roubles (Moldavian Power Station)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"169714": {
+"title": "25 Roubles (Union of Women of Bendery)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"170148": {
+"title": "25 Roubles (Withdrawal of Soviet troops from Afghanistan)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"176293": {
+"title": "25 Roubles (Jassy–Kishinev Offensive)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"176295": {
+"title": "25 Roubles (Jassy–Kishinev Offensive - Kitskany bridgehead)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"176296": {
+"title": "25 Roubles (Jassy–Kishinev Offensive - Sherpensky bridgehead)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"166711": {
+"title": "100 Roubles (Holy Ascension Novo-Nyametsky Monastery)",
+"min_year": 2019,
+"max_year": 2019,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"422666": {
+"title": "5 Kopecks (magnetic, fourth coat of arms)",
+"min_year": 2020,
+"max_year": 2025,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"422669": {
+"title": "10 Kopecks (magnetic, fourth coat of arms)",
+"min_year": 2020,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"422670": {
+"title": "25 Kopecks (Brass plated steel, fourth coat of arms)",
+"min_year": 2020,
+"max_year": 2025,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"422672": {
+"title": "50 Kopecks (magnetic, fourth coat of arms)",
+"min_year": 2020,
+"max_year": 2025,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"235468": {
+"title": "1 Rouble (Independence)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"303430": {
+"title": "1 Rouble (XXXII Summer Olympic Games in Tokyo 2020)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"212789": {
+"title": "1 Rouble (Great Victory)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"196817": {
+"title": "1 Rouble (European wildcat)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"193071": {
+"title": "1 Rouble (Snowdrop)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"240675": {
+"title": "1 Rouble (Cathedral of the Ascension of the Lord in Kitskany)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"236417": {
+"title": "1 Rouble (Church of Alexander Nevsky in Bendery)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"208654": {
+"title": "1 Rouble (Memorial of Glory in Dnestrovsk)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"208652": {
+"title": "1 Rouble (Mound of Glory in Dubossary)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"232283": {
+"title": "1 Rouble (Belka and Strelka)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"228976": {
+"title": "1 Rouble (Agriculture)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"195172": {
+"title": "1 Rouble (Handball)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"252348": {
+"title": "1 Rouble (Year of the Ox)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"258257": {
+"title": "3 Roubles (Energy Industry)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"194409": {
+"title": "5 Roubles (Deninger's bear)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"235473": {
+"title": "10 Roubles (Independence)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"212791": {
+"title": "10 Roubles (Great Victory)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"218580": {
+"title": "10 Roubles (Alexander Nevsky)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"237374": {
+"title": "10 Roubles (Bendery fortress)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"196816": {
+"title": "10 Roubles (European wildcat)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"195173": {
+"title": "10 Roubles (Handball)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"245771": {
+"title": "10 Roubles (Supreme Council)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"228977": {
+"title": "10 Roubles (Property of the Republic - Agriculture)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"218123": {
+"title": "10 Roubles (I.N. Koval)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"240677": {
+"title": "10 Roubles (S.I. Bolgarin)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242438": {
+"title": "10 Roubles (Brest Hero Fortress)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242441": {
+"title": "10 Roubles (Hero City Kerch)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242442": {
+"title": "10 Roubles (Hero City Kiev)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242443": {
+"title": "10 Roubles (Hero City Leningrad)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242444": {
+"title": "10 Roubles (Hero City Minsk)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242445": {
+"title": "10 Roubles (Hero City Moscow)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242446": {
+"title": "10 Roubles (Hero City Murmansk)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242447": {
+"title": "10 Roubles (Hero City Novorossiysk)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242448": {
+"title": "10 Roubles (Hero City Odessa)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242449": {
+"title": "10 Roubles (Hero City Sevastopol)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242450": {
+"title": "10 Roubles (Hero City Smolensk)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242451": {
+"title": "10 Roubles (Hero City Tula)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242439": {
+"title": "10 Roubles (Hero City Volgograd)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"224849": {
+"title": "20 Roubles (Day of Family, Love and Fidelity)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"232285": {
+"title": "20 Roubles (Belka and Strelka)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"235471": {
+"title": "25 Roubles (Independence)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"235472": {
+"title": "25 Roubles (Great Victory)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"271150": {
+"title": "25 Roubles (Constitution)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"242210": {
+"title": "25 Roubles (Brest Hero Fortress)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"236418": {
+"title": "25 Roubles (Hero City Kerch)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"248241": {
+"title": "25 Roubles (Hero City Kiev)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"257705": {
+"title": "25 Roubles (Hero City Leningrad)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"238796": {
+"title": "25 Roubles (Hero City Minsk)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"224846": {
+"title": "25 Roubles (Hero City Moscow)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"226421": {
+"title": "25 Roubles (Hero City Murmansk)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"240676": {
+"title": "25 Roubles (Hero City Novorossiysk)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"224847": {
+"title": "25 Roubles (Hero City Odessa)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"254018": {
+"title": "25 Roubles (Hero City Sevastopol)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"232286": {
+"title": "25 Roubles (Hero City Smolensk)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"238408": {
+"title": "25 Roubles (Hero City Tula)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"194408": {
+"title": "25 Roubles (Hero City Volgograd)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"245619": {
+"title": "25 Roubles (Taras Shevchenko State University)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"236419": {
+"title": "100 Roubles (Church of Alexander Nevsky in Bendery)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"235475": {
+"title": "100 Roubles (Independence)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"212792": {
+"title": "100 Roubles (Great Victory)",
+"min_year": 2020,
+"max_year": 2020,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"324913": {
+"title": "1 Rouble (Spring Adonis)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309965": {
+"title": "1 Rouble (Water Lily)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"308180": {
+"title": "1 Rouble (Church of the Assumption of the Blessed Virgin Mary)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"336716": {
+"title": "1 Rouble (Boxing)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"340424": {
+"title": "1 Rouble (Greco-Roman Wrestling)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"317812": {
+"title": "1 Rouble (G.M. Grechko)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"349627": {
+"title": "1 Rouble (Group Space Flight)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309957": {
+"title": "1 Rouble (Culture and art)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"340435": {
+"title": "1 Rouble (Border Authorities)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"328683": {
+"title": "1 Rouble (Special Operations Center \"Delta\")",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"328681": {
+"title": "1 Rouble (State Security)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"311851": {
+"title": "1 Rouble (National currency)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"321166": {
+"title": "1 Rouble (Judo)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"321167": {
+"title": "1 Rouble (Karate)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"320818": {
+"title": "1 Rouble (Kickboxing)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"317815": {
+"title": "1 Rouble (Martial arts)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"317808": {
+"title": "1 Rouble (Year of the Tiger)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"348743": {
+"title": "1 Rouble (Year of the Rabbit)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"287089": {
+"title": "3 Roubles (Bendery fortress)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"296564": {
+"title": "3 Roubles (Tiraspol fortress)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"348750": {
+"title": "3 Roubles (Grigoriopol)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309969": {
+"title": "3 Roubles (Memory Day)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309961": {
+"title": "3 Roubles (Saving life)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"351405": {
+"title": "3 Roubles (USSR Centennial)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"313887": {
+"title": "3 Roubles (Yassy Peace)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"349628": {
+"title": "3 Roubles (Bucharest Peace Treaty)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"348752": {
+"title": "3 Roubles (Rashkovo)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"347379": {
+"title": "3 Roubles (Stroientsy)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"347380": {
+"title": "3 Roubles (Tiraspol)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"321175": {
+"title": "10 Roubles (Cossack army)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309971": {
+"title": "10 Roubles (Culture and Art)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"313634": {
+"title": "10 Roubles (E.K. Fedorov)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"321184": {
+"title": "10 Roubles (FC Sheriff)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"321179": {
+"title": "10 Roubles (Martial arts)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309973": {
+"title": "10 Roubles (Jugger white)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309974": {
+"title": "10 Roubles (Tokyo Olympic Games)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"276512": {
+"title": "20 Roubles (Mărțișor)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"313635": {
+"title": "20 Roubles (G.M. Grechko)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309963": {
+"title": "25 Roubles (Tokyo Olympic Games)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"322483": {
+"title": "25 Roubles (2022 Beijing Olympic Games)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"283491": {
+"title": "25 Roubles (Agroprombank)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"288161": {
+"title": "25 Roubles (Chernobyl tragedy)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"313885": {
+"title": "25 Roubles (Cossack army)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"326449": {
+"title": "25 Roubles (FC Sheriff)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"285348": {
+"title": "25 Roubles (First Human Space Flight)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309966": {
+"title": "25 Roubles (Holocaust)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"324907": {
+"title": "25 Roubles (International Year of Artisanal Fisheries and Aquaculture)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"281484": {
+"title": "25 Roubles (International Year of Peace and Trust)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"348738": {
+"title": "25 Roubles (KVINT)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"336729": {
+"title": "25 Roubles (Peacekeeping Operations)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"349634": {
+"title": "25 Roubles (Republican Bank)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309958": {
+"title": "25 Roubles (Rybnitsky Cement)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309960": {
+"title": "25 Roubles (Saving life)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309968": {
+"title": "25 Roubles (Tiraspol-Melitopol)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"326448": {
+"title": "25 Roubles (Umansko-Botoshansk operation)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"331757": {
+"title": "25 Roubles (Year of Healthcare)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"271955": {
+"title": "25 Roubles (Year of Youth in Transnistria)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"340425": {
+"title": "25 Roubles (Accounts Chamber)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309953": {
+"title": "25 Roubles (Arbitration Court)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"309954": {
+"title": "25 Roubles (Armed Forces)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"331756": {
+"title": "25 Roubles (Constitutional Court)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"341664": {
+"title": "25 Roubles (Customs)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"311853": {
+"title": "25 Roubles (Financial System)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"331761": {
+"title": "25 Roubles (Foreign Ministry)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"340447": {
+"title": "25 Roubles (People's Militia)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"329789": {
+"title": "25 Roubles (State Security Agencies)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"321148": {
+"title": "25 Roubles (Supreme Court)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"323191": {
+"title": "25 Roubles (Tiraspol City Council)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"313059": {
+"title": "25 Roubles (FC Sheriff, UCL)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"349630": {
+"title": "25 Roubles (Republican Bank)",
+"min_year": 2021,
+"max_year": 2021,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"340429": {
+"title": "10 Roubles (KVINT)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"348733": {
+"title": "10 Roubles (Sports Acrobatics)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"321177": {
+"title": "10 Roubles (Beijing Winter Olympic Games)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"336721": {
+"title": "10 Roubles (FC Sheriff)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"324916": {
+"title": "10 Roubles (Adonis Spring)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"337798": {
+"title": "10 Roubles (Forest dormouse; colourized)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"343996": {
+"title": "10 Roubles (Major General Kakhovsky V.V.)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"336731": {
+"title": "10 Roubles (Peacekeeping Operations)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"340639": {
+"title": "10 Roubles (State Security)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"351393": {
+"title": "10 Roubles (G.G. Chernienko)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"351395": {
+"title": "10 Roubles (I.S. Konev)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"321176": {
+"title": "10 Roubles (M.A. Pavlotsky)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"322484": {
+"title": "20 Roubles (Pancake week)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"328687": {
+"title": "20 Roubles (School years are wonderful)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"336737": {
+"title": "20 Roubles (Group Space Flight)",
+"min_year": 2022,
+"max_year": 2022,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"368468": {
+"title": "1 Rouble (Red-Nosed Pochard)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"371854": {
+"title": "1 Rouble (Forest dormouse)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"381055": {
+"title": "1 Rouble (Tiraspol-Dubossary)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"353994": {
+"title": "1 Rouble (Acrobatics)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"372475": {
+"title": "1 Rouble (Sambo)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"366809": {
+"title": "1 Rouble (Cycling)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"374868": {
+"title": "1 Rouble (S.E. Savitskaya)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"358110": {
+"title": "1 Rouble (Cossack Regiment)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"356502": {
+"title": "1 Rouble (Airborne Troops)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"356498": {
+"title": "1 Rouble (Engineering Troops)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"356507": {
+"title": "1 Rouble (Missile Forces and Artillery)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"356504": {
+"title": "1 Rouble (Motorized Troops)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"356506": {
+"title": "1 Rouble (Signal Corps)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"356503": {
+"title": "1 Rouble (Tank Forces)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"356501": {
+"title": "1 Rouble (Air Defense Troops)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"386978": {
+"title": "1 Rouble (Year of the Dragon)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"381058": {
+"title": "3 Roubles (Bendery)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"364657": {
+"title": "3 Roubles (Home Front Workers)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"362576": {
+"title": "3 Roubles (Firefighter)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"381044": {
+"title": "3 Roubles (Teacher)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"366810": {
+"title": "10 Roubles (Cycling)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"381041": {
+"title": "10 Roubles (Franz de Volland)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"364635": {
+"title": "10 Roubles (Monk Paisius Velichkovsky)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"381052": {
+"title": "10 Roubles (Tiraspol-Dubossary Diocese)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"368465": {
+"title": "10 Roubles (Red-Nosed Dive)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"389947": {
+"title": "10 Roubles (PMR Botanical Garden)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"360954": {
+"title": "10 Roubles (R.Y. Malinovsky)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"358610": {
+"title": "10 Roubles (S.A. Shestakov)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"364656": {
+"title": "10 Roubles (S.K. Kolesnichenko)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"362568": {
+"title": "10 Roubles (S.V. Rachmaninov)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"374867": {
+"title": "20 Roubles (S.E. Savitskaya)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"386976": {
+"title": "25 Roubles (Eximbank)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"369957": {
+"title": "25 Roubles (G.I. Kotovsky)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"364649": {
+"title": "25 Roubles (Military Institute)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"354425": {
+"title": "25 Roubles (Millet)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"362572": {
+"title": "25 Roubles (P.A. Stolypin)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"389945": {
+"title": "25 Roubles (PMR Botanical Garden)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"391724": {
+"title": "25 Roubles (Postage Stamps of Transnistria)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"353991": {
+"title": "25 Roubles (Sberbank)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"356271": {
+"title": "25 Roubles (Tiraspol Gymnasium)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"391722": {
+"title": "25 Roubles (Tirotex)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"355005": {
+"title": "25 Roubles (Year of Agro-Industrial Complex)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"371855": {
+"title": "25 Roubles (Battle of Kursk)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"364655": {
+"title": "25 Roubles (Battle of Stalingrad)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"360952": {
+"title": "25 Roubles (Odesskayia Operation)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"362569": {
+"title": "25 Roubles (Varnitsky bridgehead)",
+"min_year": 2023,
+"max_year": 2023,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"421421": {
+"title": "1 Rouble (Zozulyany)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"402914": {
+"title": "1 Ruble (Iris pontica)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"419923": {
+"title": "1 Rouble (Mini football)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"419924": {
+"title": "1 Rouble (Volleyball)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"429053": {
+"title": "1 Rouble (Monetary system)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"448458": {
+"title": "1 Rouble (V. V. Gorbatko)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"411626": {
+"title": "1 Ruble (Voskhod-1)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"448459": {
+"title": "1 Rouble (Y.A. Gagarin)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"448457": {
+"title": "1 Rouble (Year of the Snake)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"427257": {
+"title": "3 Rubles (Kyuchuk-Kainarzhi Peace Treaty)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"400433": {
+"title": "3 Roubles (Siege of Leningrad)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"415549": {
+"title": "3 Rubles (Partisan movement)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"439296": {
+"title": "3 Roubles (First intercontinental flight)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"439295": {
+"title": "3 Roubles (First trans-polar non-stop flight)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"427258": {
+"title": "3 Rubles (Metallurgist)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"434658": {
+"title": "3 Rubles (Vadaturkovo)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"400435": {
+"title": "5 Roubles (Shotenzaka's Bison)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"438635": {
+"title": "10 Roubles (MASSR)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"439291": {
+"title": "10 Roubles (V.P. Chkalov)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"439292": {
+"title": "10 Roubles (First trans-polar non-stop flight)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"429054": {
+"title": "10 Roubles (Monetary system)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"419922": {
+"title": "10 Rubles (Mini-football)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"419927": {
+"title": "10 Roubles (Volleyball)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"402916": {
+"title": "10 Roubles (Iris pontica)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"434326": {
+"title": "10 Roubles (MGRES)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"411623": {
+"title": "10 Rubles (M.N. Sharokhin)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"421418": {
+"title": "10 Rubles (F. I. Tolbukhin)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"439294": {
+"title": "10 Roubles (First intercontinental flight)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"415545": {
+"title": "10 Rubles (F.I. Zharchinsky)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"457857": {
+"title": "10 Rubles (D.I. Mendeleev)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"410419": {
+"title": "20 Rubles (Voskhod-1)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"457842": {
+"title": "20 Rubles (V.V. Gorbatko)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"457845": {
+"title": "20 Rubles (Y.A. Gagarin)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"434651": {
+"title": "25 Rubles (SJSC)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"438634": {
+"title": "25 Roubles (MASSR)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"434327": {
+"title": "25 Roubles (MGRES)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"404893": {
+"title": "25 Rubles (Elektromash)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"397064": {
+"title": "25 Roubles (Year of Family)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"434671": {
+"title": "25 Rubles (Newspaper)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"407072": {
+"title": "25 Rubles (Theater)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"427256": {
+"title": "25 Rubles (XXХIII Summer Olympic Games in Paris)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"415543": {
+"title": "25 Rubles (M.V. Frunze)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"434646": {
+"title": "25 Rubles (Liberation of Bendery)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"410416": {
+"title": "25 Rubles (Liberation of Tiraspol)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"436814": {
+"title": "25 Roubles (BMK)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"457846": {
+"title": "25 Rubles (Bendery Museum of History)",
+"min_year": 2024,
+"max_year": 2024,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+}
+},
+"pages": 0,
+"total": null,
+"details": {},
+"years_done": [
+2017,
+2018,
+2019,
+2020,
+2021,
+2022,
+2023,
+2024
+]
+}
