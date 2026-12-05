@@ -1,0 +1,244 @@
+{
+"types": {
+"105609": {
+"title": "1 Euro Cent - Francis",
+"min_year": 2017,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"105610": {
+"title": "2 Euro Cents - Francis",
+"min_year": 2017,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"105611": {
+"title": "5 Euro Cents - Francis",
+"min_year": 2017,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"105612": {
+"title": "10 Euro Cents - Francis",
+"min_year": 2017,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"105613": {
+"title": "20 Euro Cents - Francis",
+"min_year": 2017,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"105614": {
+"title": "50 Euro Cents - Francis",
+"min_year": 2017,
+"max_year": 2025,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"105615": {
+"title": "1 Euro - Francis",
+"min_year": 2017,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"105616": {
+"title": "2 Euros - Francis",
+"min_year": 2017,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"565516": {
+"title": "2 Euros - Francis (Michelangelo Buonarroti)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"565521": {
+"title": "2 Euros - Francis (Holy Year)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"476025": {
+"title": "2 Euros - Sede Vacante",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"557576": {
+"title": "5 Euro – Francis (John Paul II)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"556896": {
+"title": "5 Euro - Sede Vacante",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"591795": {
+"title": "5 Euro – Leo XIV (St. Matthew)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"591797": {
+"title": "10 Euro – Leo XIV (St. Thomas)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"577184": {
+"title": "10 Euro - Leo XIV (Baptism of Christ)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"565511": {
+"title": "20 Euro – Francis (Good Shepherd)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"557464": {
+"title": "20 Euros – Francis (Jubilee; Mother of Hope)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"557582": {
+"title": "25 Euro – Francis (Easter of Resurrection)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"565512": {
+"title": "25 Euro - Sede Vacante",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"542740": {
+"title": "25 Euro - Leo XIV (Christmas)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"613061": {
+"title": "25 Euro - Leo XIV (Michelangelo Buonarroti; silver colored)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"612838": {
+"title": "25 Euro - Leo XIV (Holy Year; silver colored)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"557467": {
+"title": "50 Euros – Francis (Jubilee; Saint Francis)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"577215": {
+"title": "100 Euro - Leo XIV (The Council of Nicaea)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"577230": {
+"title": "200 Euro - Leo XIV (Holy Year 2025)",
+"min_year": 2025,
+"max_year": 2025,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+}
+},
+"pages": 0,
+"total": null,
+"details": {},
+"years_done": [
+2025
+]
+}
