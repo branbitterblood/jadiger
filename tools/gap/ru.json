@@ -5705,6 +5705,312 @@
 "id": 3,
 "name": "Non-circulating coins"
 }
+},
+"81297": {
+"title": "1 Rouble",
+"min_year": 2016,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"81298": {
+"title": "2 Roubles",
+"min_year": 2016,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"583284": {
+"title": "2 Roubles (Issa Pliyev)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"607070": {
+"title": "2 Roubles (Stepan Erzya)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"583175": {
+"title": "2 Roubles (Mikhail Saltykov-Shchedrin)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"607068": {
+"title": "2 Roubles (Akhmat-Khadzhi Kadyrov)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"607071": {
+"title": "2 Roubles (Caucasian Wildcat)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"607072": {
+"title": "2 Roubles (Spectacled Eider)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"607074": {
+"title": "2 Roubles (Toad-headed Agama)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"583289": {
+"title": "2 Roubles (Aleksey Maresyev)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"583294": {
+"title": "2 Roubles (Nikolay Burdenko)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"99557": {
+"title": "3 Roubles (Saint George the Victorious; Silver Bullion Coinage)",
+"min_year": 2016,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"607076": {
+"title": "3 Roubles (Holy Transfiguration Mirozhsky Monastery)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"611537": {
+"title": "3 Roubles (Raven Kutkh)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"611541": {
+"title": "3 Roubles (Golden antelope)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81299": {
+"title": "5 Roubles",
+"min_year": 2016,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"81300": {
+"title": "10 Roubles",
+"min_year": 2016,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"577306": {
+"title": "10 Roubles (Barnaul)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"577596": {
+"title": "10 Roubles (Kamensk-Uralsky)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"577597": {
+"title": "10 Roubles (Kirov)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"577598": {
+"title": "10 Roubles (Kolomna)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"577602": {
+"title": "10 Roubles (Komsomolsk-on-Amur)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"577603": {
+"title": "10 Roubles (Krasnoyarsk)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"577604": {
+"title": "10 Roubles (Magadan)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"577606": {
+"title": "10 Roubles (Penza)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"621631": {
+"title": "10 Roubles (Energy Worker)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"586724": {
+"title": "10 Roubles (Chuvash Republic)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"508680": {
+"title": "25 Roubles (Dynamo)",
+"min_year": 2025,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"508679": {
+"title": "25 Roubles (CSKA)",
+"min_year": 2025,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"508677": {
+"title": "25 Roubles (Labor reserves)",
+"min_year": 2025,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"508676": {
+"title": "25 Roubles (Locomotive)",
+"min_year": 2025,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"508666": {
+"title": "25 Roubles (Spartak)",
+"min_year": 2025,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"606481": {
+"title": "25 Roubles (Golden Antelope)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"606482": {
+"title": "25 Roubles (Golden Antelope; colourized)",
+"min_year": 2026,
+"max_year": 2026,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
 }
 },
 "pages": 0,
@@ -5718,6 +6024,7 @@
 2012,
 2013,
 2014,
-2015
+2015,
+2026
 ]
 }
