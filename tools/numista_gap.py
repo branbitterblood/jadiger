@@ -17,7 +17,7 @@ STATE_P = os.path.join(ROOT, 'tools', 'numista_state.json')
 GAP = os.path.join(ROOT, 'tools', 'gap')
 MONTHLY = int(os.environ.get('NUMISTA_MONTHLY', '1900'))
 MAXN = int(os.environ.get('GAP_MAX', '100'))
-ISSUER = {'kz': 'kazakhstan', 'kg': 'kirghizistan', 'mn': 'mongolie', 'tj': 'tadjikistan', 'tm': 'turkmenistan', 'uz': 'uzbekistan_section', 'hu': 'hongrie', 'lt': 'lituanie', 'cz': 'republique_tcheque', 'tr': 'transnistrie', 'va': 'vatican'}
+ISSUER = {'kz': 'kazakhstan', 'kg': 'kirghizistan', 'mn': 'mongolie', 'tj': 'tadjikistan', 'tm': 'turkmenistan', 'uz': 'uzbekistan_section', 'hu': 'hongrie', 'lt': 'lituanie', 'cz': 'republique_tcheque', 'tr': 'transnistrie', 'va': 'vatican', 'ru': 'russie'}
 
 
 class Budget(Exception): pass
