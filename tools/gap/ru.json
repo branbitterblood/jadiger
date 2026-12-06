@@ -6015,7 +6015,2752 @@
 },
 "pages": 0,
 "total": null,
-"details": {},
+"details": {
+"23523": {
+"title": "50 Roubles (St. George the Victorious)",
+"type": "Non-circulating coins",
+"min_year": 2006,
+"max_year": 2015,
+"value": {
+"text": "50 Roubles",
+"numeric_value": 50,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Gold (.999)"
+},
+"weight": 7.89,
+"size": 22.6,
+"size2": null,
+"thickness": 1.6,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": null,
+"url": "https://en.numista.com/23523",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/5fd6a52278fe61.10274663-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre – the Emblem of the Bank of Russia [the two-headed eagle with wings down, lower – the semicircular inscription – \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim: at the top – \"ПЯТЬДЕСЯТ РУБЛЕЙ\" (FIFTY ROUBLES), at the bottom – the year of issue \"2009\", the letters to the left indicate the metal sign and the fineness, to the right – the fine metal content and the mint trade mark.",
+"lettering": "ПЯТЬДЕСЯТ РУБЛЕЙ\r\nБАНК РОССИИ\r\n•  Au 999  •  2009 г.  •  7,78 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/5fd6a522ee0fb2.73006247-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "The image of St. George the Victorious sitting on horseback and spearing a dragon.",
+"lettering": null
+},
+"issues": []
+},
+"44373": {
+"title": "3 Roubles (Summer Universiade)",
+"type": "Non-circulating coins",
+"min_year": 2013,
+"max_year": 2013,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The XXVII World Summer Universiade of 2013 in the City of Kazan",
+"url": "https://en.numista.com/44373",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/2636-original.jpg",
+"picture_copyright": "spica",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre - the emblem of the Bank of Russia [the two-headed eagle with wings down, under it - the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim - on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left - indications of the precious metal and its fineness, in the centre - the year of issue, to the right - the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2013 г.  •  31,1 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/2637-original.jpg",
+"picture_copyright": "spica",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the mirror field of the disc - the relief image of a sportswoman holding in the raised hands a cloth marked by the Logotype of the Universiade (inscription in four lines: \"UNIVERSIADE KAZAN 2013 RUSSIA\", made by prints of different sizes with five asterisks under it) and the Emblem of the Universiade (stylized graphic image of a tulip) located to the left of the Logotype; in the background - the relief image of the Kazan Kremlin, under it - a horizontal stripe with vegetable ornament, on the strip along the rim formed by the concentric line - inscription going from the left down to the right: \"XXVII ВСЕМИРНАЯ ЛЕТНЯЯ УНИВЕРСИАДА 2013 ГОДА В Г. КАЗАНИ\" (XXVII WORLD SUMMER UNIVERSIADE OF 2013 IN THE CITY OF KAZAN), added above by a vegetable pattern.",
+"lettering": "XXVII ВСЕМИРНАЯ ЛЕТНЯЯ УНИВЕРСИАДА 2013 ГОДА В Г. КАЗАНИ"
+},
+"issues": []
+},
+"45362": {
+"title": "3 Roubles (Curling)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The XXII Olympic Winter Games and the XI Paralympic Winter Games of 2014 in the City of Sochi",
+"url": "https://en.numista.com/45362",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6596f9e8bea733.33197052-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "On the mirror field of the disc - the relief image of the State Coat of Arms of the Russian Federation, over it – the semicircular inscription along the rim: \"РОССИЙСКАЯ ФЕДЕРАЦИЯ\" (THE RUSSIAN FEDERATION), below under the coat of arms: to the left – indications of the metal according to the D.I. Mendeleyev Periodic System of Elements and its purity, to the right in two lines – the indication of the fine metal content and the mint trade mark, on bottom in the centre in two lines – the denomination of the coin: \"3 РУБЛЯ\" (3 ROUBLES) and the date: \"2014 г.\" (2014).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 31,1\r\nСПМД\r\n3 РУБЛЯ\r\n2014 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6596f9e9b04c88.06996086-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "The figure of female curling player, colored branch of primula, sign SOCHI 2014, 5 olympic rings.",
+"lettering": "СОЧИ\r\n2014"
+},
+"issues": []
+},
+"45365": {
+"title": "3 Roubles (Luge)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The XXII Olympic Winter Games and the XI Paralympic Winter Games of 2014 in the City of Sochi",
+"url": "https://en.numista.com/45365",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/659704a98bcee3.74561390-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "On the mirror field of the disc - the relief image of the State Coat of Arms of the Russian Federation, over it – the semicircular inscription along the rim: \"РОССИЙСКАЯ ФЕДЕРАЦИЯ\" (THE RUSSIAN FEDERATION), below under the coat of arms: to the left – indications of the metal according to the D.I. Mendeleyev Periodic System of Elements and its purity, to the right in two lines – the indication of the fine metal content and the mint trade mark, on bottom in the centre in two lines – the denomination of the coin: \"3 РУБЛЯ\" (3 ROUBLES) and the date: \"2014 г.\" (2014).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 31,1\r\nСПМД\r\n3 РУБЛЯ\r\n2014 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/659704aa902950.32610825-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "The figure of luger, colored branch of Ruscus colchicus, sign SOCHI 2014, 5 olympic rings.",
+"lettering": "СОЧИ\r\n2014"
+},
+"issues": []
+},
+"45374": {
+"title": "3 Roubles (Nordic Combined)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The XXII Olympic Winter Games and the XI Paralympic Winter Games of 2014 in the City of Sochi",
+"url": "https://en.numista.com/45374",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6596fd43413928.50939933-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "On the mirror field of the disc - the relief image of the State Coat of Arms of the Russian Federation, over it – the semicircular inscription along the rim: \"РОССИЙСКАЯ ФЕДЕРАЦИЯ\" (THE RUSSIAN FEDERATION), below under the coat of arms: to the left – indications of the metal according to the D.I. Mendeleyev Periodic System of Elements and its purity, to the right in two lines – the indication of the fine metal content and the mint trade mark, on bottom in the centre in two lines – the denomination of the coin: \"3 РУБЛЯ\" (3 ROUBLES) and the date: \"2014 г.\" (2014).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 31,1\r\nСПМД\r\n3 РУБЛЯ\r\n2014 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6596fd44ae3151.46741835-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "The figures of jumping and sliding skiers, colored branch of hellebore, sign SOCHI 2014, 5 olympic rings.",
+"lettering": "СОЧИ\r\n2014"
+},
+"issues": []
+},
+"45375": {
+"title": "3 Roubles (Speed Skating)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The XXII Olympic Winter Games and the XI Paralympic Winter Games of 2014 in the City of Sochi",
+"url": "https://en.numista.com/45375",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6597020f0134b9.93311563-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "On the mirror field of the disc - the relief image of the State Coat of Arms of the Russian Federation, over it – the semicircular inscription along the rim: \"РОССИЙСКАЯ ФЕДЕРАЦИЯ\" (THE RUSSIAN FEDERATION), below under the coat of arms: to the left – indications of the metal according to the D.I. Mendeleyev Periodic System of Elements and its purity, to the right in two lines – the indication of the fine metal content and the mint trade mark, on bottom in the centre in two lines – the denomination of the coin: \"3 РУБЛЯ\" (3 ROUBLES) and the date: \"2014 г.\" (2014).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 31,1\r\nСПМД\r\n3 РУБЛЯ\r\n2014 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/659702106c5ec0.45953864-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "The figure of skater, colored branch of common yew, sign SOCHI 2014, 5 olympic rings.",
+"lettering": "СОЧИ\r\n2014"
+},
+"issues": []
+},
+"46209": {
+"title": "3 Roubles (Penza)",
+"type": "Non-circulating coins",
+"min_year": 2013,
+"max_year": 2013,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "350th Anniversary of Penza",
+"url": "https://en.numista.com/46209",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/2634-original.jpg",
+"picture_copyright": "spica",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre - the emblem of the Bank of Russia [the two-headed eagle with wings down, under it - the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim - on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left - indications of the precious metal and its fineness, in the centre - the year of issue, to the right - the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2013 г.  •  31,1 ММД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/2635-original.jpg",
+"picture_copyright": "spica",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Memorial to the first Penza settlers: a man with pike and plough, a horse. Silhouettes of town buildings and churches.",
+"lettering": "ПЕНЗА∙350"
+},
+"issues": []
+},
+"47017": {
+"title": "3 Roubles (Aleksei Shein)",
+"type": "Non-circulating coins",
+"min_year": 2013,
+"max_year": 2013,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Outstanding Russian Military Leaders and Sea Captains",
+"commemorated_topic": "Military leaders",
+"url": "https://en.numista.com/47017",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/2705-original.jpg",
+"picture_copyright": "spica",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre - the emblem of the Bank of Russia [the two-headed eagle with wings down, under it - the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim - on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left - indications of the precious metal and its fineness, in the centre - the year of issue, to the right - the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2013 г.  •  31,1 ММД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/2706-original.jpg",
+"picture_copyright": "spica",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the mirror field of the disc to the left - the relief portrait of A.S. Shein with the saber in his hand, to the right at the rim - the relief image of a fortress, to the right above - the inscription along the rim: \"А.С. ШЕИН\" (A.S. SHEIN), below - dates: \"1662\" and \"1700\", in the background - the sailing vessel on the smooth sea surface.",
+"lettering": "А.С. ШЕИН\r\n1662\r\n1700"
+},
+"issues": []
+},
+"50438": {
+"title": "3 Roubles (The City of Smolensk)",
+"type": "Non-circulating coins",
+"min_year": 2013,
+"max_year": 2013,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The 1150th Anniversary of Foundation of the City of Smolensk",
+"url": "https://en.numista.com/50438",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/2758-original.jpg",
+"picture_copyright": "spica",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre - the emblem of the Bank of Russia [the two-headed eagle with wings down, under it - the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim - on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left - indications of the precious metal and its fineness, in the centre - the year of issue, to the right - the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2013 г.  •  31,1 ММД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/2759-original.jpg",
+"picture_copyright": "spica",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre of the disc on the mirror field - the relief image of the Saints Peter and Paul Church, to the left the Saint Great (Woman) Martyr Varvara Church, over them to the left - the inscription in two lines: \"1150 лет\" (1150 years), to the right - the outlines of urban buildings, above at the rim - the image of mythical bird Gamayun with spread wings, to the left and to the right at the rim - figures of an archangel and the warier Mercury, on the lower part of the disc - the inscription \"СМОЛЕНСК\" (SMOLENSK) against the background of a vegetable ornament.",
+"lettering": "1150 \r\nлет\r\nСМОЛЕНСК"
+},
+"issues": []
+},
+"59859": {
+"title": "3 Roubles (St. Nicholas Cathedral)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Architectural Monuments of Russia",
+"commemorated_topic": "Architectural monuments of Russia",
+"url": "https://en.numista.com/59859",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/65ff36fe40df67.41826503-original.jpg",
+"picture_copyright": "Kladokop",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2014 г.\" (2014), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2014 г.  •  31,1 ММД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/65ff36feecbde2.17439293-original.jpg",
+"picture_copyright": "Kladokop",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the mirror field of the disc – the relief image of the five-domed cathedral and the bell-tower, over them – the inscription in six lines: \"ХРАМ СВЯТИТЕЛЯ НИКОЛАЯ ЧУДОТВОРЦА\" (THE CHURCH OF SANCTIFIER NIKOLAS THE MIRACLE MAN), to the right and to the left at the rim – crowns of trees, below on the mirror section – the inscription: \"МОСКВА\" (MOSCOW).",
+"lettering": "ХРАМ СВЯТИ-\r\nТЕЛЯ \r\nНИКОЛАЯ ЧУДО-\r\nТВОРЦА\r\nМОСКВА"
+},
+"issues": []
+},
+"61298": {
+"title": "3 Roubles (Sign of rouble currency)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "Sign of ruble currency",
+"url": "https://en.numista.com/61298",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/65fe9e24914c28.52118158-original.jpg",
+"picture_copyright": "Kladokop",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2014 г.\" (2014), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2014 г.  •  31,1 ММД"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/65fe9e24ef8ae0.22487292-original.jpg",
+"picture_copyright": "Kladokop",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Sign of ruble currency.",
+"lettering": "₽"
+},
+"issues": []
+},
+"63339": {
+"title": "3 Roubles (Deposits Insurance System)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "Deposits Insurance System",
+"url": "https://en.numista.com/63339",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/65fe9c3eb77959.08448334-original.jpg",
+"picture_copyright": "Kladokop",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2014 г.\" (2014), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2014 г.  •  31,1 ММД"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/65fe9c3fa16306.38081794-original.jpg",
+"picture_copyright": "Kladokop",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre of the disc against a contour background of scattered coins – relief images of monetary units and elements of the logo of the Agency for Deposits Insurance, along the rim – the circular inscription: \"СИСТЕМА СТРАХОВАНИЯ ВКЛАДОВ\" (DEPOSITS INSURANCE SYSTEM) divided below by dot.",
+"lettering": "СИСТЕМА СТРАХОВАНИЯ ВКЛАДОВ"
+},
+"issues": []
+},
+"64889": {
+"title": "3 Roubles (Moscow zoo)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": null,
+"commemorated_topic": "150 years of Moscow zoo",
+"url": "https://en.numista.com/64889",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/3479-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2014 г.\" (2014), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2014 г.  •  31,1 ММД"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/3480-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre of the disc on the mirror section – the relief image of the Pallas’ cat – the symbol of the Moscow Zoo, under it – the semicircular inscription: \"МОСКОВСКИЙ ЗООПАРК\" (MOSCOW ZOO), to the right – the inscription in two lines: \"150 ЛЕТ\" (150 YEARS), in the background – the main entrance to the zoo, on the wide matted stripe along the rim – contour image of some birds and animals of the Moscow Zoo.",
+"lettering": "МОСКОВСКИЙ ЗООПАРК\r\n150 \r\nЛЕТ"
+},
+"issues": []
+},
+"64891": {
+"title": "3 Roubles (Tkhaba-Erdy Cathedral)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Architectural Monuments of Russia",
+"commemorated_topic": null,
+"url": "https://en.numista.com/64891",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/3314-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2014 г.\" (2014), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2014 г.  •  31,1 ММД"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/3315-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the mirror field of the disc – the relief image of a high stone building under the span roof, to its left – ruins of walls, along the rim – inscriptions, above: \"ИНГУШЕТИЯ\" (INGUSHETIA), below: \"ХРАМ ТХАБА-ЕРДЫ\" (CHURCH TKHABA-YERDY).",
+"lettering": "ИНГУШЕТИЯ\r\nХРАМ ТХАБА-ЕРДЫ"
+},
+"issues": []
+},
+"64894": {
+"title": "3 Roubles (Russia - Tuva union)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The Centenary of the Unity of Russia and Tuva and of Foundation of Kyzyl City",
+"url": "https://en.numista.com/64894",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/651c9ac61a1478.06835102-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2014 г.\" (2014), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2014 г.  •  31,1 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/651c9ac69add44.53287149-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "On the mirror field of the disc in the foreground – the relief image of the Mysic and Drama Theatre on the Arat Square in the city of Kyzyl, in front of it – the Buddhist temple, to the left of them – the house of the republican Parliament (the Great Khural), behind them in the background of mountains – urban blocks. The composition is framed by a figured line similar to the inner outline of a yurta; along the rim – the inscription: \"100-ЛЕТИЕ ЕДИНЕНИЯ РОССИИ И ТУВЫ И ОСНОВАНИЯ Г. КЫЗЫЛА\" (The centenary of the unity of Russia and Tuva and of foundation of Kyzyl city).",
+"lettering": "100-ЛЕТИЕ ЕДИНЕНИЯ РОССИИ И ТУВЫ И ОСНОВАНИЯ Г. КЫЗЫЛА"
+},
+"issues": []
+},
+"77483": {
+"title": "5 Roubles (The Russian Geographic Society)",
+"type": "Circulating commemorative coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "5 Roubles",
+"numeric_value": 5,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 6,
+"size": 25,
+"size2": null,
+"thickness": 1.8,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The 170th Anniversary of the Russian Geographic Society",
+"url": "https://en.numista.com/77483",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210fa390b3009.90459654-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre – the indication of denomination: \"5 РУБЛЕЙ\" (5 ROUBLES), lower – the inscription: \"БАНК РОССИИ\" (BANK OF RUSSIA), under it – the year of issue: \"2015\", to the right at the rim – the mint trade mark, to the left and to the right – fragments of vegetable ornament.",
+"lettering": "5\r\nММД\r\nРУБЛЕЙ\r\nБАНК РОССИИ\r\n2015"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210fa39650026.83624810-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre – the image of a globe standing on a book, surrounded by a scroll, a telescope and olive branches, under them – the inscription: \"ОСНОВАНО в 1845 г.\" (FOUNDED in 1845), the inscription along the rim: \"РУССКОЕ ГЕОГРАФИЧЕСКОЕ ОБЩЕСТВО\" (RUSSIAN GEOGRAPHICAL SOCIETY) divided below by a dot.",
+"lettering": "РУССКОЕ ГЕОГРАФИЧЕСКОЕ ОБЩЕСТВО\r\nОСНОВАНО в 1845 г."
+},
+"issues": []
+},
+"79973": {
+"title": "3 Roubles (First Russian Post Stamp)",
+"type": "Non-circulating coins",
+"min_year": 2008,
+"max_year": 2008,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Gold (.999) plated silver (.925)"
+},
+"weight": 36.77,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Inlaid, Milled (golden inset)"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The 150th Anniversary of the first Russian Post Stamp",
+"url": "https://en.numista.com/79973",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/65edd46c592fa2.64303824-original.jpg",
+"picture_copyright": "Heritage Auctions",
+"picture_copyright_url": "http://www.ha.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre - the emblem of the Bank of Russia [the two-headed eagle with wings down, under it - the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim - on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left - indications of the precious metal and its fineness, in the centre - the year of issue \"2008 г.\" (2008), to the right - the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2008 г.  •  31,1 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/65edd46d2a2305.38975565-original.jpg",
+"picture_copyright": "Heritage Auctions",
+"picture_copyright_url": "http://www.ha.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre - the matted image of the corner part of a post envelope with three post stamps on it in two lines, one of them, below to the right is made in form of golden inset with two inscriptions above: to the left - \"Au 99,9\", to the right - \"1,55\". Two others stamps are drown in half-tint, on one of them, to the left - inscription in half-tint in two lines \"Овручъапрдня 1858\" (Delivered on day of April 1858); above - inscription in four lines \"150-ЛЕТИЕ ПЕРВОЙ РОССИЙСКОЙ ПОЧТОВОЙ МАРКИ\" (150-th ANNIVERSARY OF THE FIRST RUSSIAN POST STAMP), below - a penholder with the steel pen.",
+"lettering": "150-ЛЕТИЕ \r\nПЕРВОЙ \r\nРОССИЙСКОЙ \r\nПОЧТОВОЙ МАРКИ"
+},
+"issues": []
+},
+"80629": {
+"title": "3 Roubles (Derbent)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The 2000th Anniversary of the Foundation of the Town of Derbent, Republic of Dagestan",
+"url": "https://en.numista.com/80629",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/660f0f3e03a491.55876253-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2015 г.  •  31,1 ММД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/660f0f3e602f53.78876792-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the mirror field of the disc – the panorama of a town on the mount slope, surrounded by the fortress wall, in the foreground – two travelers riding a camel and a donkey, along the rim above – the inscription: \"2000-ЛЕТИЕ ОСНОВАНИЯ ГОРОДА ДЕРБЕНТА\" (2000th ANNIVERSARY OF THE FOUNDATION OF THE TOWN OF DERBENT).",
+"lettering": "2000-ЛЕТИЕ ОСНОВАНИЯ ГОРОДА ДЕРБЕНТА"
+},
+"issues": []
+},
+"80877": {
+"title": "3 Roubles (Intercession Cathedral)",
+"type": "Non-circulating coins",
+"min_year": 2009,
+"max_year": 2009,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 35.66,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Inlaid, Milled"
+},
+"orientation": "medal",
+"series": "Architectural Monuments of Russia",
+"commemorated_topic": null,
+"url": "https://en.numista.com/80877",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/65ee20d33ec623.82983892-original.jpg",
+"picture_copyright": "Heritage Auctions",
+"picture_copyright_url": "http://www.ha.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Silver (.925), Gold (.999).\r\nIn the centre - the emblem of the Bank of Russia [the two-headed eagle with wings down, under it - the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim - on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left - indications of the precious metal and its fineness, in the centre - the year of issue \"2009 г.\" (2009), to the right - the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2009 г.  •  31,1 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/65ee20d3aa1eb2.29302336-original.jpg",
+"picture_copyright": "Heritage Auctions",
+"picture_copyright_url": "http://www.ha.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "To the left on the smooth surface - the image of the Intercession Cathedral, to the right - the golden inset in form of the bell with inscription on the inner surface of its lower edge: \"Au 999 1,55\", under it - inscription \"ВОРОНЕЖ\" (VORONEZSH), in the bottom part of the disc on the matted surface - inscription in two lines: \"ПОКРОВСКИЙ СОБОР\" (INTERCESSION CATHEDRAL).",
+"lettering": "ВОРОНЕЖ\r\nПОКРОВСКИЙ \r\nСОБОР"
+},
+"issues": []
+},
+"80986": {
+"title": "5 Roubles (Crimean Partisans and The Underground)",
+"type": "Circulating commemorative coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "5 Roubles",
+"numeric_value": 5,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 6,
+"size": 25,
+"size2": null,
+"thickness": 1.8,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Feat of the Soviet Warriors who fought in the Crimean Peninsula during the Great Patriotic War",
+"commemorated_topic": "70 years of victory in the Great Patriotic War 1941-1945",
+"url": "https://en.numista.com/80986",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210faabd765f8.19001817-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre – the indication of denomination of the coin in two lines: \"5 РУБЛЕЙ\" (5 ROUBLES), lower – the inscription: \"БАНК РОССИИ\" (BANK OF RUSSIA), under it – the issue year: \"2015\", to the left and to the right – a stylized twig of a plant, to the right at the rim – the mint trade mark.",
+"lettering": "5 \r\nММД\r\nРУБЛЕЙ\r\nБАНК РОССИИ\r\n2015"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210faac2e6009.42675035-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre of the disc – the Monument to Partisans and Members of Clandestine Organizations of the Crimea in Simferopol, along the rim – inscriptions, divided by two asterisks, above: \"ПАРТИЗАНАМ И ПОДПОЛЬЩИКАМ КРЫМА\" (TO PARTISANS AND MEMBERS OF CLANDESTINE ORGANIZATIONS OF CRIMEA), below: \"ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ ВОЙНА 1941-1945 гг.\" (GREAT PATRIONIC WAR of 1941-1945).",
+"lettering": "ПАРТИЗАНЫ И ПОДПОЛЬЩИКИ КРЫМА\r\n* ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ ВОЙНА 1941-1945 гг. *"
+},
+"issues": []
+},
+"80987": {
+"title": "5 Roubles (Defense of Sevastopol)",
+"type": "Circulating commemorative coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "5 Roubles",
+"numeric_value": 5,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 6,
+"size": 25,
+"size2": null,
+"thickness": 1.8,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Feat of the Soviet Warriors who fought in the Crimean Peninsula during the Great Patriotic War",
+"commemorated_topic": "70 years of victory in the Great Patriotic War 1941-1945",
+"url": "https://en.numista.com/80987",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210fbef35bcb8.85552765-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre – the indication of denomination of the coin in two lines: \"5 РУБЛЕЙ\" (5 ROUBLES), lower – the inscription: \"БАНК РОССИИ\" (BANK OF RUSSIA), under it – the issue year: \"2015\", to the left and to the right – a stylized twig of a plant, to the right at the rim – the mint trade mark.",
+"lettering": "5 \r\nММД\r\nРУБЛЕЙ\r\nБАНК РОССИИ\r\n2015"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210fbef8040d6.99300572-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre of the disc – the Monument \"Seaman and Soldier\" in Sevastopol, along the rim – inscriptions, divided by two asterisks, above: \"ОБОРОНА СЕВАСТОПОЛЯ\" (DEFENCE OF SEVASTOPOL), below: \"ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ ВОЙНА 1941-1945 гг.\" (GREAT PATRIOTIC WAR OF 1941-1945).",
+"lettering": "ОБОРОНА СЕВАСТОПОЛЯ\r\n* ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ ВОЙНА 1941-1945 гг. *"
+},
+"issues": []
+},
+"80988": {
+"title": "5 Roubles (Defence of Adjimushkay Quarries)",
+"type": "Circulating commemorative coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "5 Roubles",
+"numeric_value": 5,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 6,
+"size": 25,
+"size2": null,
+"thickness": 1.8,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Feat of the Soviet Warriors who fought in the Crimean Peninsula during the Great Patriotic War",
+"commemorated_topic": "70 years of victory in the Great Patriotic War 1941-1945",
+"url": "https://en.numista.com/80988",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210fb8cb351a3.19737597-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre – the indication of denomination of the coin: \"5 РУБЛЕЙ\" (5 ROUBLES), lower – the inscription: \"БАНК РОССИИ\" (BANK OF RUSSIA), under it – the issue year: \"2015\", to the left and to the right – a stylized twig of a plant, to the right at the rim – the mint trade mark.",
+"lettering": "5 \r\nММД\r\nРУБЛЕЙ\r\nБАНК РОССИИ\r\n2015"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210fb8d1a9df1.25904157-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre of the disc – the fragments of bas-relieves of the Ajimushkay Quarries Memorial, along the rim – inscriptions, divided by two dots, above: \"ЗАЩИТА АДЖИМУШКАЙСКИХ КАМЕНОЛОМЕН\" (DEFENCE OF AJIMUSHKAY QUARRIES), below: \"ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ ВОЙНА 1941-1945 гг.\" (GREAT PATRIOTIC WAR OF 1941-1945).",
+"lettering": "ОБОРОНА АДЖИМУШКАЙСКИХ КАМЕНОЛОМЕН\r\n* ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ ВОЙНА 1941-1945 гг. *"
+},
+"issues": []
+},
+"80989": {
+"title": "5 Roubles (Crimean Strategic Offensive Operation)",
+"type": "Circulating commemorative coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "5 Roubles",
+"numeric_value": 5,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 6,
+"size": 25,
+"size2": null,
+"thickness": 1.8,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Feat of the Soviet Warriors who fought in the Crimean Peninsula during the Great Patriotic War",
+"commemorated_topic": "70 years of victory in the Great Patriotic War 1941-1945",
+"url": "https://en.numista.com/80989",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210fb20412fd1.25287184-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre – the indication of denomination of the coin in two lines: \"5 РУБЛЕЙ\" (5 ROUBLES), lower – the inscription: \"БАНК РОССИИ\" (BANK OF RUSSIA), under it – the issue year: \"2015\", to the left and to the right – a stylized twig of a plant, to the right at the rim – the mint trade mark.",
+"lettering": "5 \r\nММД\r\nРУБЛЕЙ\r\nБАНК РОССИИ\r\n2015"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210fb209c7b69.78303148-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre of the disc – the fragment of the Diorama \"Storm of Sapun-Mountain on 7th May 1944\" in Sevastopol, along the rim – inscriptions, divided by two dots, above: \"КРЫМСКАЯ СТРАТЕГИЧЕСКАЯ НАСТУПАТЕЛЬНАЯ ОПЕРАЦИЯ\" (CRIMEAN STRATEGIC OFFENCIVE OPERATION), below: \"ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ ВОЙНА 1941-1945 гг.\" (GREAT PATRIOTIC WAR OF 1941-1945).",
+"lettering": "КРЫМСКАЯ СТРАТЕГИЧЕСКАЯ НАСТУПАТЕЛЬНАЯ ОПЕРАЦИЯ\r\n* ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ ВОЙНА 1941-1945 гг. *"
+},
+"issues": []
+},
+"80990": {
+"title": "5 Roubles (Kerch-Eltigen Landing Operation)",
+"type": "Circulating commemorative coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "5 Roubles",
+"numeric_value": 5,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Nickel plated steel"
+},
+"weight": 6,
+"size": 25,
+"size2": null,
+"thickness": 1.8,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "The Feat of the Soviet Warriors who fought in the Crimean Peninsula during the Great Patriotic War",
+"commemorated_topic": "70 years of victory in the Great Patriotic War 1941-1945",
+"url": "https://en.numista.com/80990",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210fc561e5ae3.44450095-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre – the indication of denomination of the coin in two lines: \"5 РУБЛЕЙ\" (5 ROUBLES), lower – the inscription: \"БАНК РОССИИ\" (BANK OF RUSSIA), under it – the issue year: \"2015\", to the left and to the right – a stylized twig of a plant, to the right at the rim – the mint trade mark.",
+"lettering": "5 \r\nММД\r\nРУБЛЕЙ\r\nБАНК РОССИИ\r\n2015"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6210fc56790bb0.27719561-original.jpg",
+"picture_copyright": "tolnomur",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-NC-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+"description": "In the centre of the disc – the Monument to Heroes of Eltigen \"ПАРУС\" (SAIL), along the rim – inscriptions, divided by two dots, above: \"КЕРЧЕНСКО-ЭЛЬТИГЕНСКАЯ ДЕСАНТНАЯ ОПЕРАЦИЯ\" (KERCH-ELTIGEN LANDING OPERATION), below: \"ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ ВОЙНА 1941-1945 гг.\" (GREAT PATRIOTIC WAR OF 1941-1945).",
+"lettering": "КЕРЧЕНСКО-ЭЛЬТИГЕНСКАЯ ДЕСАНТНАЯ ОПЕРАЦИЯ\r\n* ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ ВОЙНА 1941-1945 гг. *"
+},
+"issues": []
+},
+"81888": {
+"title": "3 Roubles (The Leningrad Zoo)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The 150th Anniversary of the Leningrad Zoo",
+"url": "https://en.numista.com/81888",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/660f0fcadb9d17.28236393-original.jpg",
+"picture_copyright": "Kladokop",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2015 г.  •  31,1 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/660f0fcb923a84.42981758-original.jpg",
+"picture_copyright": "Kladokop",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre on the mirror section of the disc – relief images of a polar bear with a cud, to the right of them below – image of a hippopotamus, on the matted zone along the rim at left and above – images of the entrance to the Zoo and its habitants: a monkey, an elephant, a giraffe, two birds, a moose, a tiger, to the right – contours of the Peter and Paul Church, to the left – the inscription in two lines: \"150 ЛЕТ\" (150 YEARS), below at the rim – the inscription in two lines: \"ЛЕНИНГРАДСКИЙ ЗООПАРК\" (THE LENINGRAD ZOO).",
+"lettering": "150 \r\nЛЕТ\r\nЛЕНИНГРАДСКИЙ \r\nЗООПАРК"
+},
+"issues": []
+},
+"82222": {
+"title": "3 Roubles (Nizhny Novgorod Kremlin)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Symbols of Russia",
+"commemorated_topic": "Symbols of Russia: Nizhny Novgorod Kremlin",
+"url": "https://en.numista.com/82222",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/5671-original.jpg",
+"picture_copyright": "spica",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2015 г.  •  31,1 ММД"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/5672-original.jpg",
+"picture_copyright": null,
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre of the disc – the image of the Nizhny Novgorod Kremlin, inscriptions along the rim, below: \"НИЖЕГОРОДСКИЙ КРЕМЛЬ\" (NIZHNY NOVGOROD KREMLIN), above: \"СИМВОЛЫ РОССИИ\" (SYMBOLS OF RUSSIA).",
+"lettering": "СИМВОЛЫ РОССИИ\r\nНИЖЕГОРОДСКИЙ КРЕМЛЬ"
+},
+"issues": []
+},
+"82223": {
+"title": "3 Roubles (Akhmat Kadyrov Mosque)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Symbols of Russia",
+"commemorated_topic": "Symbols of Russia: Akhmad Kadyrov Mosque in Grozny",
+"url": "https://en.numista.com/82223",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661251e634a806.59843268-original.jpg",
+"picture_copyright": "Kladokop",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2015 г.  •  31,1 ММД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661251e6dcb557.02756500-original.jpg",
+"picture_copyright": "Kladokop",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre of the disc in a cartouche – the image of the Akhmat Kadyrov Mosque in the City of Grozny, inscriptions along the rim – below: \"МЕЧЕТЬ ИМЕНИ АХМАТА КАДЫРОВА\" (AKHMAT KADYROV MOSQUE), above: \"СИМВОЛЫ РОССИИ\" (SYMBOLS OF RUSSIA).",
+"lettering": "СИМВОЛЫ РОССИИ\r\nМЕЧЕТЬ ИМЕНИ АХМАТА КАДЫРОВА"
+},
+"issues": []
+},
+"82869": {
+"title": "3 Roubles (The Temple of Virgin’s Icon \"Joy to All the Lamenting\")",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Architectural Monuments of Russia",
+"commemorated_topic": null,
+"url": "https://en.numista.com/82869",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/660f0d919a5881.86853520-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2015 г.  •  31,1 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/660f0d92555492.84700785-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the mirror field of the disc – the relief image of a five-domed cathedral, under it – the inscription in two lines: \"КУРГАНСКАЯ ОБЛАСТЬ\" (KURGAN REGION), to the left – a fragment of the monastery wall, inscriptions along the rim divided by trees, above: \"ХРАМ ИКОНЫ БОЖИЕЙ МАТЕРИ \"ВСЕХ СКОРБЯЩИХ РАДОСТЬ\" (THE TEMPLE OF VIRGIN’S ICON \"JOY TO ALL THE LAMENTING\"), below: \"СВЯТО-УСПЕНСКИЙ ДАЛМАТОВСКИЙ МОНАСТЫРЬ\" (DALMAT SAINT ASSUMPTION MONASTERY).",
+"lettering": "ХРАМ ИКОНЫ БОЖИЕЙ МАТЕРИ \"ВСЕХ СКОРБЯЩИХ РАДОСТЬ\"\r\nКУРГАНСКАЯ \r\nОБЛАСТЬ\r\nСВЯТО-УСПЕНСКИЙ ДАЛМАТОВСКИЙ МОНАСТЫРЬ"
+},
+"issues": []
+},
+"82870": {
+"title": "25 Roubles (Michelangelo Bounarroti)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 169,
+"size": 60,
+"size2": null,
+"thickness": 6.6,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "Treasury of World Culture",
+"commemorated_topic": null,
+"url": "https://en.numista.com/82870",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661be5b32a45a2.87162259-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ДВАДЦАТЬ ПЯТЬ РУБЛЕЙ\" (TWENTY FIVE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ДВАДЦАТЬ ПЯТЬ РУБЛЕЙ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2015 г.  •  155,5 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661be5b3b785e6.18095855-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the foreground – the sculpture \"Pieta\" in the Saint Peter Cathedral in Rome, behind it to the right – the building of the Saint Peter Cathedral, to the left in an oval – the fragment of portrait of Michelangelo by D. da Volterra, in the background – colored fragments of frescos of the Sistine Chapel in Vatican \"The Delphic Sybil\" and \"Prophet Jeremiah\", along the rim above and to the right – the inscription: \"ТВОРЕНИЯ МИКЕЛАНДЖЕЛО БУОНАРРОТИ\" (CREATIVE WORKS OF MICHELANGELO BUONARROTI).",
+"lettering": "ТВОРЕНИЯ МИКЕЛАНДЖЕЛО БУОНАРРОТИ"
+},
+"issues": []
+},
+"82876": {
+"title": "25 Roubles (Antonio Rinaldi)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 169,
+"size": 60,
+"size2": null,
+"thickness": 6.6,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "Architectural Masterpieces of Russia",
+"commemorated_topic": null,
+"url": "https://en.numista.com/82876",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661be6e62bbea5.62834496-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ДВАДЦАТЬ ПЯТЬ РУБЛЕЙ\" (TWENTY FIVE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ДВАДЦАТЬ ПЯТЬ РУБЛЕЙ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2015 г.  •  155,5 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661be6e6c20a82.31003881-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the mirror field of the disc in a frame – a facade fragment of the Marble Palace in Saint Petersburg, under it – a panoramic view of the palace, between them – the inscription: \"АНТОНИО РИНАЛЬДИ\" (ANTONIO RINALDI), divided by a round medallion with the sculptor’s portrait, below – the colored image of a capital of the Ionic order, at the rim above, to the left and to the right – three fragments of ornament.",
+"lettering": "АНТОНИО РИНАЛЬДИ"
+},
+"issues": []
+},
+"82942": {
+"title": "50 Roubles (Derbent)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "50 Roubles",
+"numeric_value": 50,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Gold (.999)"
+},
+"weight": 7.89,
+"size": 22.6,
+"size2": null,
+"thickness": 1.6,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The 2000th Anniversary of the Foundation of the Town of Derbent, Republic of Dagestan",
+"url": "https://en.numista.com/82942",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661ed9440f77b7.74552505-original.jpg",
+"picture_copyright": "RareCoin",
+"picture_copyright_url": "https://www.rarecoin.store/en",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ПЯТЬДЕСЯТ РУБЛЕЙ\" (FIFTY ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ПЯТЬДЕСЯТ РУБЛЕЙ\r\nБАНК РОССИИ\r\n•  Au 999  •  2015 г.  •  7,78 ММД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661ed944b086b2.06158430-original.jpg",
+"picture_copyright": "RareCoin",
+"picture_copyright_url": "https://www.rarecoin.store/en",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre of the disc on the mirror field – the coat of arms of the town of Derbent, along the rim – the inscription: \"2000-ЛЕТИЕ ОСНОВАНИЯ ГОРОДА ДЕРБЕНТА\" (THE 2000TH ANNIVERSARY OF THE FOUNDATION OF THE TOWN OF DERBENT), divided below by a fragment of ornament.",
+"lettering": "2000-ЛЕТИЕ ОСНОВАНИЯ ГОРОДА ДЕРБЕНТА"
+},
+"issues": []
+},
+"82997": {
+"title": "50 Roubles (The Russian Geographic Society)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "50 Roubles",
+"numeric_value": 50,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Gold (.999)"
+},
+"weight": 7.89,
+"size": 22.6,
+"size2": null,
+"thickness": 1.6,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The 170th Anniversary of the Russian Geographic Society",
+"url": "https://en.numista.com/82997",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661eda29e23f56.11308331-original.jpg",
+"picture_copyright": "RareCoin",
+"picture_copyright_url": "https://www.rarecoin.store/en",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ПЯТЬДЕСЯТ РУБЛЕЙ\" (FIFTY ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ПЯТЬДЕСЯТ РУБЛЕЙ\r\nБАНК РОССИИ\r\n•  Au 999  •  2015 г.  •  7,78 ММД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661eda2a764c93.62875805-original.jpg",
+"picture_copyright": "RareCoin",
+"picture_copyright_url": "https://www.rarecoin.store/en",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre of the disc on the mirror field – the profile portrait of F.P. Litke, to the right of it below – the inscription: \"Ф.П. ЛИТКЕ\" (F.P. LITKE), the inscription above along the rim: \"РУССКОЕ ГЕОГРАФИЧЕСКОЕ ОБЩЕСТВО ОСН. в 1845 г.\" (RUSSIAN GEOGRAPHIC SOCIETY FOUNDED. in 1845).",
+"lettering": "РУССКОЕ ГЕОГРАФИЧЕСКОЕ ОБЩЕСТВО ОСН. в 1845 г.\r\nФ.П. ЛИТКЕ"
+},
+"issues": []
+},
+"82998": {
+"title": "3 Roubles (The Russian Geographic Society)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The 170th Anniversary of the Russian Geographic Society",
+"url": "https://en.numista.com/82998",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/66125078a39741.43023289-original.jpg",
+"picture_copyright": "Heritage Auctions Europe",
+"picture_copyright_url": "http://www.mpoauctions.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2015 г.  •  31,1 ММД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/66125079c5d884.69544161-original.jpg",
+"picture_copyright": "Heritage Auctions",
+"picture_copyright_url": "http://www.ha.com",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre of the disc on the mirror field – the relief profile portrait of Grand Duke Constantine Nikolayevich, to the left of it below – the inscription in three lines: \"ВЕЛИКИЙ КНЯЗЬ КОНСТАНТИН НИКОЛАЕВИЧ\" (GRAND DUKE CONSTANTINE NIKOLAYEVICH), above – the inscription along the rim: \"РУССКОЕ ГЕОГРАФИЧЕСКОЕ ОБЩЕСТВО ОСН. в 1845 г.\" (RUSSIAN GEOGRAPHIC SOCIETY FOUNDED. in 1845).",
+"lettering": "РУССКОЕ ГЕОГРАФИЧЕСКОЕ ОБЩЕСТВО ОСН. в 1845 г.\r\nВЕЛИКИЙ КНЯЗЬ \r\nКОНСТАНТИН \r\nНИКОЛАЕВИЧ"
+},
+"issues": []
+},
+"82999": {
+"title": "3 Roubles (Moscow State University)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": null,
+"commemorated_topic": "260th Anniversary of Lomonosov Moscow State University",
+"url": "https://en.numista.com/82999",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/5970-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2015 г.  •  31,1 ММД"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/5971-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre on the mirror field of the disc – an heraldic shield with images of the Moscow State University building and an opened book under it, in the left upper corner of the shield – an heraldic double-headed eagle, below under the shield – a narrow strip with the inscription on it: \"НАУКА ЕСТЬ ЯСНОЕ ПОЗНАНИЕ ИСТИНЫ, ПРОСВЕЩЕНИЕ РАЗУМА\" (The Science is a clear comprehension of truth, the enlightenment of mind), inscription along the rim: \"МОСКОВСКИЙ ГОСУДАРСТВЕННЫЙ УНИВЕРСИТЕТ ИМ. М.В. ЛОМОНОСОВА ОСНОВАН В 1755 ГОДУ\" (Lomonosov Moscow State University Founded in 1755).",
+"lettering": "МОСКОВСКИЙ ГОСУДАРСТВЕННЫЙ УНИВЕРСИТЕТ ИМ. М.В. ЛОМОНОСОВА ОСНОВАН В 1755 ГОДУ\r\nНАУКА ЕСТЬ ЯСНОЕ ПОЗНАНИЕ ИСТИНЫ, ПРОСВЕЩЕНИЕ РАЗУМА"
+},
+"issues": []
+},
+"83000": {
+"title": "3 Roubles (The Year of Literature in Russia)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The Year of Literature in Russia",
+"url": "https://en.numista.com/83000",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/660f0e6a8d0656.66704349-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2015 г.  •  31,1 ММД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/660f0e6ad61681.67343725-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre on the mirror field of the disc – an opened book, the left part of which is tinctured in the colors of the National Flag of the Russian Federation, under it – the inscription in italics: \"Год литературы в России\" (The Year of Literature in Russia), above – the date \"2015\", in the background to the right – a pale of books.",
+"lettering": "2015\r\nГод \r\nлитературы \r\nв России"
+},
+"issues": []
+},
+"83039": {
+"title": "25 Roubles (Elk)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 169,
+"size": 60,
+"size2": null,
+"thickness": 6.6,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Protect Our World",
+"commemorated_topic": null,
+"url": "https://en.numista.com/83039",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661be763acbbe6.19156228-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ДВАДЦАТЬ ПЯТЬ РУБЛЕЙ\" (TWENTY FIVE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ДВАДЦАТЬ ПЯТЬ РУБЛЕЙ\r\nБАНК РОССИИ\r\n•  Ag 925  •  2015 г.  •  155,5 ММД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/661be7642a3078.69937220-original.jpg",
+"picture_copyright": "Anumis",
+"picture_copyright_url": "http://www.anumis.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the mirror field of the disk – the relief image of the scene of the fight between two he-elks, below along the rim – the inscription: \"СОХРАНИМ НАШ МИР\" (PROTECT OUR WORLD).",
+"lettering": "СОХРАНИМ НАШ МИР"
+},
+"issues": []
+},
+"95305": {
+"title": "25 Roubles (The Year of Italian Culture in Russia and Russian Culture in Italy)",
+"type": "Non-circulating coins",
+"min_year": 2011,
+"max_year": 2011,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 174.03,
+"size": 60,
+"size2": null,
+"thickness": 6.8,
+"shape": "Round",
+"technique": {
+"text": "Milled, Coloured"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "Year of Italian Culture in Russia and Russian Culture in Italy",
+"url": "https://en.numista.com/95305",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6170-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre - the emblem of the Bank of Russia [the two-headed eagle with wings down, under it - the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim - on top: \"ДВАДЦАТЬ ПЯТЬ РУБЛЕЙ\" (TWENTY FIVE ROUBLES), below: to the left - indications of the precious metal and its fineness, in the centre - the year of issue \"2011 г.\" (2011), to the right - the fine metal content and the mint trade mark.",
+"lettering": "ДВАДЦАТЬ ПЯТЬ РУБЛЕЙ\r\nБАНК РОССИИ\r\n• Ag 925 • 2011 г. • 155,5 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6171-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre of the disc above - the right-angled golden insert with the image of St. Nikolas the Sanctifier and indications at the lower edge, to the left - of the metal and its fineness: \"Au 999\", to the right - of the fine metal content: \"4,66\", below under the insert - colored images of the National Flags, to the left - of the Russian Federation, to the right - of the Italian Republic; in the background, on the mirror surface of the coin - relief images of urban blocks with inscriptions, to the left - in old Russian style in two lines: \"СЕРГИЕВ ПОСАД\" (SERGIEV POSAD), to the right: \"БАРИ\" (BARI), along the rim - the circular inscription: \"ГОД РОССИЙСКОЙ КУЛЬТУРЫ И РУССКОГО ЯЗЫКА В ИТАЛЬЯНСКОЙ РЕСПУБЛИКЕ И ГОД ИТАЛЬЯНСКОЙ КУЛЬТУРЫ И ИТАЛЬЯНСКОГО ЯЗЫКА В РОССИЙСКОЙ ФЕДЕРАЦИИ\" (THE YEAR OF RUSSIAN CULTURE AND RUSSIAN LANGUAGE IN ITALIAN REPUBLIC AND THE YEAR OF ITALIAN CULTURE AND ITALIAN LANGUAGE IN THE RUSSIAN FEDERATION).",
+"lettering": "ГОД РОССИЙСКОЙ КУЛЬТУРЫ И РУССКОГО ЯЗЫКА В ИТАЛЬЯНСКОЙ РЕСПУБЛИКЕ И ГОД ИТАЛЬЯНСКОЙ КУЛЬТУРЫ И ИТАЛЬЯНСКОГО ЯЗЫКА В РОССИЙСКОЙ ФЕДЕРАЦИИ\r\nСЕРГИЕВ \r\nПОСАД\r\nБАРИ"
+},
+"issues": []
+},
+"95533": {
+"title": "50 Roubles (Skating)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "50 Roubles",
+"numeric_value": 50,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Gold (.999)"
+},
+"weight": 7.89,
+"size": 22.6,
+"size2": null,
+"thickness": 1.6,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The XXII Olympic Winter Games and the XI Paralympic Winter Games of 2014 in the City of Sochi",
+"url": "https://en.numista.com/95533",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6288-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the mirror field of the disc - the relief image of the National Coat of Arms of the Russian Federation, over it - the semicircular inscription along the rim: \"РОССИЙСКАЯ ФЕДЕРАЦИЯ\" (THE RUSSIAN FEDERATION), below under the coat of arms: to the left - indications of the metal according to the D.I. Mendeleev's Periodic System of Elements and its purity, to the right in two lines - fine precious metal content and the trade mark of the Saint Petersburg Mint, on bottom in the centre in two lines - the denomination of the coin: \"50 РУБЛЕЙ\" (50 ROUBLES) and the date: \"2014 г.\" (2014).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAu 999 7,78\r\nСПМД\r\nБАНК РОССИИ\r\n50 РУБЛЕЙ\r\n2014 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6289-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the matted field of the disc in the centre - the relief image of a running skater on the ice track, in the background - a snowed up hill, behind it to the right - trees, below at the rim - five Olympic rings, under them - the semicircular inscription: \"СОЧИ\" (SOCHI) and the date: \"2014\".",
+"lettering": "СОЧИ 2014"
+},
+"issues": []
+},
+"95534": {
+"title": "50 Roubles (Skiing)",
+"type": "Non-circulating coins",
+"min_year": 2014,
+"max_year": 2014,
+"value": {
+"text": "50 Roubles",
+"numeric_value": 50,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Gold (.999)"
+},
+"weight": 7.89,
+"size": 22.6,
+"size2": null,
+"thickness": 1.6,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": null,
+"commemorated_topic": "The XXII Olympic Winter Games and the XI Paralympic Winter Games of 2014 in the City of Sochi",
+"url": "https://en.numista.com/95534",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6290-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the mirror field of the disc - the relief image of the National Coat of Arms of the Russian Federation, over it - the semicircular inscription along the rim: \"РОССИЙСКАЯ ФЕДЕРАЦИЯ\" (THE RUSSIAN FEDERATION), below under the coat of arms: to the left - indications of the metal according to the D.I. Mendeleev's Periodic System of Elements and its purity, to the right in two lines - fine precious metal content and the trade mark of the Saint Petersburg Mint, on bottom in the centre in two lines - the denomination of the coin: \"50 РУБЛЕЙ\" (50 ROUBLES) and the date: \"2014 г.\" (2014).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAu 999 7,78\r\nСПМД\r\nБАНК РОССИИ\r\n50 РУБЛЕЙ\r\n2014 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6291-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "On the matted field of the disc in the centre - the relief image of a running skier on the track, in the background - a snowed up hill, behind it - trees, below at the rim - five Olympic rings, under them - the semicircular inscription: \"СОЧИ\" (SOCHI) and the date: \" 2014\".",
+"lettering": "СОЧИ 2014"
+},
+"issues": []
+},
+"95615": {
+"title": "3 Roubles (Akhmat Kadyrov Mosque, colored)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled, Coloured"
+},
+"orientation": "medal",
+"series": "Symbols of Russia",
+"commemorated_topic": "Symbols of Russia: Akhmad Kadyrov Mosque in Grozny",
+"url": "https://en.numista.com/95615",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6380-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n• Ag 925 • 2015 г. • 31,1 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6381-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre of the disc in a cartouche – the colored image of the Akhmat Kadyrov Mosque in the City of Grozny, inscriptions along the rim – below: \"МЕЧЕТЬ ИМЕНИ АХМАТА КАДЫРОВА\" (AKHMAT KADYROV MOSQUE), above: \"СИМВОЛЫ РОССИИ\" (SYMBOLS OF RUSSIA).",
+"lettering": "СИМВОЛЫ РОССИИ\r\nМЕЧЕТЬ ИМЕНИ АХМАТА КАДЫРОВА"
+},
+"issues": []
+},
+"95616": {
+"title": "3 Roubles (Nizhny Novgorod Kremlin, colored)",
+"type": "Non-circulating coins",
+"min_year": 2015,
+"max_year": 2015,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled, Coloured"
+},
+"orientation": "medal",
+"series": "Symbols of Russia",
+"commemorated_topic": "Symbols of Russia: Nizhny Novgorod Kremlin",
+"url": "https://en.numista.com/95616",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6382-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre – the emblem of the Bank of Russia [the two-headed eagle with wings down, under it – the semicircular inscription \"БАНК РОССИИ\" (BANK OF RUSSIA)] framed by a circle of dots and inscriptions along the rim – on top: \"ТРИ РУБЛЯ\" (THREE ROUBLES), below: to the left – indications of the precious metal and its fineness, in the centre – the year of issue \"2015 г.\" (2015), to the right – the fine metal content and the mint trade mark.",
+"lettering": "ТРИ РУБЛЯ\r\nБАНК РОССИИ\r\n• Ag 925 • 2015 г. • 31,1 СПМД •"
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6383-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre of the disc – the colored image of the Nizhny Novgorod Kremlin, inscriptions along the rim – below: \"НИЖЕГОРОДСКИЙ КРЕМЛЬ\" (NIZHNY NOVGOROD KREMLIN), above: \"СИМВОЛЫ РОССИИ\" (SYMBOLS OF RUSSIA).",
+"lettering": "СИМВОЛЫ РОССИИ\r\nНИЖЕГОРОДСКИЙ КРЕМЛЬ"
+},
+"issues": []
+},
+"508666": {
+"title": "25 Roubles (Spartak)",
+"type": "Non-circulating coins",
+"min_year": 2025,
+"max_year": 2026,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Copper-nickel"
+},
+"weight": 10,
+"size": 27,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "Russian sport",
+"commemorated_topic": null,
+"url": "https://en.numista.com/508666",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/691ab7806fb816.09217598-original.jpg",
+"picture_copyright": "kamolov2",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre there is a relief image of the National Coat of Arms of the Russian Federation and over it a semicircular inscription along the rim: \"РОССИЙСКАЯ ФЕДЕРАЦИЯ\" (RUSSIAN FEDERATION) framed by doubled rhombuses on both sides, under the emblem, in three lines, there is an inscription: \"БАНК РОССИИ\" (BANK OF RUSSIA), the coin’s par value \"25 РУБЛЕЙ\" (25 ROUBLES), and the year of issue \"2025 г.\" (2025), and on the right there is a mint trade mark.",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nММД\r\nБАНК РОССИИ\r\n25 РУБЛЕЙ\r\n2025 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/691ab780ef81a7.61772033-original.jpg",
+"picture_copyright": "kamolov2",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Spartak Sports Club logo",
+"lettering": "СПАРТАК"
+},
+"issues": []
+},
+"508676": {
+"title": "25 Roubles (Locomotive)",
+"type": "Non-circulating coins",
+"min_year": 2025,
+"max_year": 2026,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Copper-nickel"
+},
+"weight": 10,
+"size": 27,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "Russian sport",
+"commemorated_topic": null,
+"url": "https://en.numista.com/508676",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/695937d0506ab5.87546596-original.jpg",
+"picture_copyright": "kamolov2",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre there is a relief image of the National Coat of Arms of the Russian Federation and over it a semicircular inscription along the rim: \"РОССИЙСКАЯ ФЕДЕРАЦИЯ\" (RUSSIAN FEDERATION) framed by doubled rhombuses on both sides, under the emblem, in three lines, there is an inscription: \"БАНК РОССИИ\" (BANK OF RUSSIA), the coin’s par value \"25 РУБЛЕЙ\" (25 ROUBLES), and the year of issue \"2020 г.\" (2020), and on the right there is a mint trade mark.",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nММД\r\nБАНК РОССИИ\r\n25 РУБЛЕЙ\r\n2025 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/691ab7ab83be05.84134794-original.jpg",
+"picture_copyright": "kamolov2",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Locomotive Sports Club logo",
+"lettering": "ЛОКОМОТИВ"
+},
+"issues": []
+},
+"508677": {
+"title": "25 Roubles (Labor reserves)",
+"type": "Non-circulating coins",
+"min_year": 2025,
+"max_year": 2026,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Copper-nickel"
+},
+"weight": 10,
+"size": 27,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "Russian sport",
+"commemorated_topic": null,
+"url": "https://en.numista.com/508677",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/691b37829c50a7.78156532-original.jpg",
+"picture_copyright": "kamolov2",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre there is a relief image of the National Coat of Arms of the Russian Federation and over it a semicircular inscription along the rim: \"РОССИЙСКАЯ ФЕДЕРАЦИЯ\" (RUSSIAN FEDERATION) framed by doubled rhombuses on both sides, under the emblem, in three lines, there is an inscription: \"БАНК РОССИИ\" (BANK OF RUSSIA), the coin’s par value \"25 РУБЛЕЙ\" (25 ROUBLES), and the year of issue \"2025 г.\" (2025), and on the right there is a mint trade mark.",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nММД\r\nБАНК РОССИИ\r\n25 РУБЛЕЙ\r\n2025 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/691b37830de633.49388121-original.jpg",
+"picture_copyright": "kamolov2",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Labor reserves Sports Club logo",
+"lettering": "ТРУДОВЫЕ РЕЗЕРВЫ"
+},
+"issues": []
+},
+"508679": {
+"title": "25 Roubles (CSKA)",
+"type": "Non-circulating coins",
+"min_year": 2025,
+"max_year": 2026,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Copper-nickel"
+},
+"weight": 10,
+"size": 27,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "Russian sport",
+"commemorated_topic": null,
+"url": "https://en.numista.com/508679",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/691b37a4e516d3.74512124-original.jpg",
+"picture_copyright": "kamolov2",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre there is a relief image of the National Coat of Arms of the Russian Federation and over it a semicircular inscription along the rim: \"РОССИЙСКАЯ ФЕДЕРАЦИЯ\" (RUSSIAN FEDERATION) framed by doubled rhombuses on both sides, under the emblem, in three lines, there is an inscription: \"БАНК РОССИИ\" (BANK OF RUSSIA), the coin’s par value \"25 РУБЛЕЙ\" (25 ROUBLES), and the year of issue \"2025 г.\" (2025), and on the right there is a mint trade mark.",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nММД\r\nБАНК РОССИИ\r\n25 РУБЛЕЙ\r\n2025 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/691b37a560eae3.93202683-original.jpg",
+"picture_copyright": "kamolov2",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "CSKA Sports Club logo",
+"lettering": "ЦСКА"
+},
+"issues": []
+},
+"508680": {
+"title": "25 Roubles (Dynamo)",
+"type": "Non-circulating coins",
+"min_year": 2025,
+"max_year": 2026,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Copper-nickel"
+},
+"weight": 10,
+"size": 27,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "Russian sport",
+"commemorated_topic": null,
+"url": "https://en.numista.com/508680",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/69763ff2b76993.41793455-original.jpg",
+"picture_copyright": "kamolov2",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "In the centre there is a relief image of the National Coat of Arms of the Russian Federation and over it a semicircular inscription along the rim: \"РОССИЙСКАЯ ФЕДЕРАЦИЯ\" (RUSSIAN FEDERATION) framed by doubled rhombuses on both sides, under the emblem, in three lines, there is an inscription: \"БАНК РОССИИ\" (BANK OF RUSSIA), the coin’s par value \"25 РУБЛЕЙ\" (25 ROUBLES), and the year of issue \"2025 г.\" (2025), and on the right there is a mint trade mark.",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nММД\r\nБАНК РОССИИ\r\n25 РУБЛЕЙ\r\n2025 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/691b37c7c361f3.77573861-original.jpg",
+"picture_copyright": "kamolov2",
+"picture_copyright_url": null,
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Dynamo Sports Club logo",
+"lettering": "ДИНАМО"
+},
+"issues": []
+},
+"606481": {
+"title": "25 Roubles (Golden Antelope)",
+"type": "Circulating commemorative coins",
+"min_year": 2026,
+"max_year": 2026,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Copper-nickel"
+},
+"weight": 9,
+"size": 27,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": "medal",
+"series": "Russian (Soviet) animation",
+"commemorated_topic": null,
+"url": "https://en.numista.com/606481",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6aca053a66eba4.74470351-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "The obverse of the coins features a relief image of the National Coat of Arms of the Russian Federation, the inscription above it around the upper circumference ‘РОССИЙСКАЯ ФЕДЕРАЦИЯ’ (RUSSIAN FEDERATION) framed with paired diamonds on both sides, the Moscow Mint trademark on the right, and the three-line inscription in the centre of the coins under the National Coat of Arms: ‘БАНК РОССИИ’ (BANK OF RUSSIA), the coin denomination ‘25 РУБЛЕЙ’ (25 ROUBLES), and the year of issue ‘2026 г.’ (2026).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nММД\r\nБАНК РОССИИ\r\n25 РУБЛЕЙ\r\n2026 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6aca053bdb5967.09937442-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "A relief image of the characters from the cartoon “The Golden Antelope”; at the top left, along the circumference, there is a relief inscription “GOLDEN ANTILEOP”",
+"lettering": "ЗОЛОТАЯ АНТИЛОПА"
+},
+"issues": []
+},
+"606482": {
+"title": "25 Roubles (Golden Antelope; colourized)",
+"type": "Non-circulating coins",
+"min_year": 2026,
+"max_year": 2026,
+"value": {
+"text": "25 Roubles",
+"numeric_value": 25,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Copper-nickel"
+},
+"weight": 9,
+"size": 27,
+"size2": null,
+"thickness": 2.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "Russian (Soviet) animation",
+"commemorated_topic": null,
+"url": "https://en.numista.com/606482",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6aca06dbbdec07.95621444-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "The obverse of the coins features a relief image of the National Coat of Arms of the Russian Federation, the inscription above it around the upper circumference ‘РОССИЙСКАЯ ФЕДЕРАЦИЯ’ (RUSSIAN FEDERATION) framed with paired diamonds on both sides, the Moscow Mint trademark on the right, and the three-line inscription in the centre of the coins under the National Coat of Arms: ‘БАНК РОССИИ’ (BANK OF RUSSIA), the coin denomination ‘25 РУБЛЕЙ’ (25 ROUBLES), and the year of issue ‘2026 г.’ (2026).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nММД\r\nБАНК РОССИИ\r\n25 РУБЛЕЙ\r\n2026 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6aca06dd2e7e68.46245032-original.jpg",
+"picture_copyright": "Sonic_off",
+"picture_copyright_url": null,
+"picture_license_name": "CC BY-SA",
+"picture_license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"description": "A relief image of the characters from the cartoon “The Golden Antelope”; at the top left, along the circumference, there is a relief inscription “GOLDEN ANTILEOP”",
+"lettering": "ЗОЛОТАЯ АНТИЛОПА"
+},
+"issues": []
+},
+"607068": {
+"title": "2 Roubles (Akhmat-Khadzhi Kadyrov)",
+"type": "Non-circulating coins",
+"min_year": 2026,
+"max_year": 2026,
+"value": {
+"text": "2 Roubles",
+"numeric_value": 2,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 17,
+"size": 33,
+"size2": null,
+"thickness": 2.4,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": "Outstanding Personalities of Russia",
+"commemorated_topic": "75th Anniversary of the Birth of Akhmat-Khadzhi Kadyrov",
+"url": "https://en.numista.com/607068",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace9132062e55.32501147-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A relief image of the National Coat of Arms of the Russian Federation, above it along the rim the inscription in a semicircle ‘РОССИЙСКАЯ ФЕДЕРАЦИЯ’ (RUSSIAN FEDERATION) framed with paired diamonds on both sides, under the coat of arms on the left the chemical symbol and fineness of the metal and on the right the fine metal content and the mint mark, at the bottom centre in three lines the inscription ‘БАНК РОССИИ’ (BANK OF RUSSIA), the coin denomination ‘2 РУБЛЯ’ (2 RUBLES), and the year of issue ‘2026 г.’ (2026).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 15,55\r\nСПМД\r\nБАНК РОССИИ\r\n2 РУБЛЯ\r\n2026 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace91323d08c1.88290030-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Relief images of a portrait of Akhmat-Khadzhi Kadyrov and the city of Grozny against the background of an image of the Caucasus Mountains, laser treated for matte finishing, and the inscriptions ‘АХМАТ-ХАДЖИ АБДУЛХАМИДОВИЧ КАДЫРОВ’ (AKHMAT-KHADZHI KADYROV) around the lower circumference and the years of his birth and death ‘1951’ on the left and ‘2004’ on the right.",
+"lettering": "1951 2004\r\nАХМАТ-ХАДЖИ АБДУЛХАМИДОВИЧ КАДЫРОВ"
+},
+"issues": []
+},
+"607070": {
+"title": "2 Roubles (Stepan Erzya)",
+"type": "Non-circulating coins",
+"min_year": 2026,
+"max_year": 2026,
+"value": {
+"text": "2 Roubles",
+"numeric_value": 2,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 17,
+"size": 33,
+"size2": null,
+"thickness": 2.4,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": "Outstanding Personalities of Russia",
+"commemorated_topic": "150th Anniversary of the Birth of Stepan Erzya",
+"url": "https://en.numista.com/607070",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace917be23e25.64282717-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A relief image of the National Coat of Arms of the Russian Federation, above it along the rim the inscription in a semicircle ‘РОССИЙСКАЯ ФЕДЕРАЦИЯ’ (RUSSIAN FEDERATION) framed with paired diamonds on both sides, under the coat of arms on the left the chemical symbol and fineness of the metal and on the right the fine metal content and the mint mark, at the bottom centre in three lines the inscription ‘БАНК РОССИИ’ (BANK OF RUSSIA), the coin denomination ‘2 РУБЛЯ’ (2 RUBLES), and the year of issue ‘2026 г.’ (2026).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 15,55\r\nММД\r\nБАНК РОССИИ\r\n2 РУБЛЯ\r\n2026 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace917c3017b5.95154339-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A relief field in the form of a tree cross-section with an outline self-portrait of Stepan Erzya on it, combined with his facsimile signature, and the years of his birth and death ‘1876’ and ‘1959’ in relief in two lines on the left.",
+"lettering": "1876\r\n1959\r\nЭрзя"
+},
+"issues": []
+},
+"607071": {
+"title": "2 Roubles (Caucasian Wildcat)",
+"type": "Non-circulating coins",
+"min_year": 2026,
+"max_year": 2026,
+"value": {
+"text": "2 Roubles",
+"numeric_value": 2,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 17,
+"size": 33,
+"size2": null,
+"thickness": 2.4,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": null,
+"series": "Red Data Book",
+"commemorated_topic": null,
+"url": "https://en.numista.com/607071",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace91c069cad8.47643843-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A relief image of the National Coat of Arms of the Russian Federation, above it along the rim the inscription in a semicircle ‘РОССИЙСКАЯ ФЕДЕРАЦИЯ’ (RUSSIAN FEDERATION) framed with paired diamonds on both sides, under the coat of arms on the left the chemical symbol and fineness of the metal and on the right the fine metal content and the mint mark, at the bottom centre in three lines the inscription ‘БАНК РОССИИ’ (BANK OF RUSSIA), the coin denomination ‘2 РУБЛЯ’ (2 RUBLES), and the year of issue ‘2026 г.’ (2026).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 15,55\r\nСПМД\r\nБАНК РОССИИ\r\n2 РУБЛЯ\r\n2026 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace91c0906ad5.02523238-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A relief coloured image of a Caucasian wildcat standing on rocks against the background of the image of foliage, laser treated for matte finishing, and the inscription ‘КАВКАЗСКАЯ ЛЕСНАЯ КОШКА’ (CAUCASIAN WILDCAT) around the lower circumference on the left.",
+"lettering": "КАВКАЗСКАЯ ЛЕСНАЯ КОШКА"
+},
+"issues": []
+},
+"607072": {
+"title": "2 Roubles (Spectacled Eider)",
+"type": "Non-circulating coins",
+"min_year": 2026,
+"max_year": 2026,
+"value": {
+"text": "2 Roubles",
+"numeric_value": 2,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 17,
+"size": 33,
+"size2": null,
+"thickness": 2.4,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": null,
+"series": "Red Data Book",
+"commemorated_topic": null,
+"url": "https://en.numista.com/607072",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace9204aa6227.70359330-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A relief image of the National Coat of Arms of the Russian Federation, above it along the rim the inscription in a semicircle ‘РОССИЙСКАЯ ФЕДЕРАЦИЯ’ (RUSSIAN FEDERATION) framed with paired diamonds on both sides, under the coat of arms on the left the chemical symbol and fineness of the metal and on the right the fine metal content and the mint mark, at the bottom centre in three lines the inscription ‘БАНК РОССИИ’ (BANK OF RUSSIA), the coin denomination ‘2 РУБЛЯ’ (2 RUBLES), and the year of issue ‘2026 г.’ (2026).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 15,55\r\nСПМД\r\nБАНК РОССИИ\r\n2 РУБЛЯ\r\n2026 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace9204d13766.00705768-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A relief coloured image of a male spectacled eider standing on the ground against the background of the image of a water surface, laser treated for matte finishing, and the inscription ‘ОЧКОВАЯ ГАГА’ (SPECTACLED EIDER) around the upper circumference on the left.",
+"lettering": "ОЧКОВАЯ ГАГА"
+},
+"issues": []
+},
+"607074": {
+"title": "2 Roubles (Toad-headed Agama)",
+"type": "Non-circulating coins",
+"min_year": 2026,
+"max_year": 2026,
+"value": {
+"text": "2 Roubles",
+"numeric_value": 2,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 17,
+"size": 33,
+"size2": null,
+"thickness": 2.4,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": null,
+"series": "Red Data Book",
+"commemorated_topic": null,
+"url": "https://en.numista.com/607074",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace924ae50845.46279928-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A relief image of the National Coat of Arms of the Russian Federation, above it along the rim the inscription in a semicircle ‘РОССИЙСКАЯ ФЕДЕРАЦИЯ’ (RUSSIAN FEDERATION) framed with paired diamonds on both sides, under the coat of arms on the left the chemical symbol and fineness of the metal and on the right the fine metal content and the mint mark, at the bottom centre in three lines the inscription ‘БАНК РОССИИ’ (BANK OF RUSSIA), the coin denomination ‘2 РУБЛЯ’ (2 RUBLES), and the year of issue ‘2026 г.’ (2026).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 15,55\r\nСПМД\r\nБАНК РОССИИ\r\n2 РУБЛЯ\r\n2026 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace924b331be6.09178436-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A relief coloured image of a toad-headed agama against the background of the image of sand, laser treated for matte finishing, and the inscription ‘УШАСТАЯ КРУГЛОГОЛОВКА’ (TOAD-HEADED AGAMA) around the upper circumference on the right.",
+"lettering": "УШАСТАЯ КРУГЛОГОЛОВКА"
+},
+"issues": []
+},
+"607076": {
+"title": "3 Roubles (Holy Transfiguration Mirozhsky Monastery)",
+"type": "Non-circulating coins",
+"min_year": 2026,
+"max_year": 2026,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Milled"
+},
+"orientation": null,
+"series": "Architectural Monuments of Russia",
+"commemorated_topic": "Holy Transfiguration Mirozhsky Monastery in Pskov",
+"url": "https://en.numista.com/607076",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace92952c5fb7.09141608-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "A relief image of the National Coat of Arms of the Russian Federation, above it along the rim the inscription in a semicircle ‘РОССИЙСКАЯ ФЕДЕРАЦИЯ’ (RUSSIAN FEDERATION) framed with paired diamonds on both sides, under the coat of arms on the left the chemical symbol and fineness of the metal and on the right the fine metal content and the mint mark, at the bottom centre in three lines the inscription ‘БАНК РОССИИ’ (BANK OF RUSSIA), the coin denomination ‘3 РУБЛЯ’ (3 RUBLES), and the year of issue ‘2026 г.’ (2026).",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 31,1\r\nСПМД\r\nБАНК РОССИИ\r\n3 РУБЛЯ\r\n2026 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6ace92956cca13.18219394-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "The relief image of the Holy Transfiguration Mirozhsky Monastery against the background of the images of trees and water reflections, laser treated for matte finishing, and the relief inscriptions ‘СПАСО-ПРЕОБРАЖЕНСКИЙ МИРОЖСКИЙ МУЖСКОЙ МОНАСТЫРЬ’ (HOLY TRANSFIGURATION MIROZHSKY MONASTERY) around the circumference against the background of an ornament, laser treated for matte finishing, and ‘ПСКОВ’ (PSKOV) at the bottom.",
+"lettering": "СПАСО-ПРЕОБРАЖЕНСКИЙ МИРОЖСКИЙ МУЖСКОЙ МОНАСТЫРЬ\r\nПСКОВ"
+},
+"issues": []
+},
+"611537": {
+"title": "3 Roubles (Raven Kutkh)",
+"type": "Non-circulating coins",
+"min_year": 2026,
+"max_year": 2026,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "Legends and Tales of Russian Folks",
+"commemorated_topic": null,
+"url": "https://en.numista.com/611537",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6af9bedc5a26b8.43351247-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "The obverse of the coin features a relief image of the National Coat of Arms of the Russian Federation and the inscriptions ‘РОССИЙСКАЯ ФЕДЕРАЦИЯ’ (RUSSIAN FEDERATION) and ‘БАНК РОССИИ’ (BANK OF RUSSIA), the denomination of the coin ‘3 РУБЛЯ’ (3 ROUBLES), the year of issue ‘2026 г.’ (2026), the chemical symbol of the metal according to Mendeleev’s Periodic Table of Elements, fineness, the Saint Petersburg Mint trademark, and fine metal content.",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 31,1\r\nСПМД\r\nБАНК РОССИИ\r\n3 РУБЛЯ\r\n2026 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6af9bedd09bf79.29107172-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Reverse: a relief image of a fairy‑tale crow riding on a sled pulled by pink salmon, against the backdrop of a landscape featuring mountains and a forest, created using laser matting technology, and a colourful image of the sun, the rays of which feature an interference light effect; around the circumference are inscriptions: at the top – “LEGENDS AND FAIRY TALES OF THE PEOPLES OF RUSSIA”, at the bottom – “KUTKH THE RAVEN”.",
+"lettering": "ЛЕГЕНДЫ И СКАЗКИ НАРОДОВ РОССИИ\r\nВОРОН КУТХ"
+},
+"issues": []
+},
+"611541": {
+"title": "3 Roubles (Golden antelope)",
+"type": "Non-circulating coins",
+"min_year": 2026,
+"max_year": 2026,
+"value": {
+"text": "3 Roubles",
+"numeric_value": 3,
+"currency": {
+"id": 169,
+"name": "Rouble",
+"full_name": "Rouble (1998-date)"
+}
+},
+"composition": {
+"text": "Silver (.925)"
+},
+"weight": 33.94,
+"size": 39,
+"size2": null,
+"thickness": 3.3,
+"shape": "Round",
+"technique": {
+"text": "Coloured, Milled"
+},
+"orientation": "medal",
+"series": "Russian (Soviet) animation",
+"commemorated_topic": null,
+"url": "https://en.numista.com/611541",
+"obverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6af9c392d50748.53275292-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "The obverse of the coin features a relief image of the National Coat of Arms of the Russian Federation and the inscriptions ‘РОССИЙСКАЯ ФЕДЕРАЦИЯ’ (RUSSIAN FEDERATION) and ‘БАНК РОССИИ’ (BANK OF RUSSIA), the denomination of the coin ‘3 РУБЛЯ’ (3 ROUBLES), the year of issue ‘2026 г.’ (2026), the chemical symbol of the metal according to Mendeleev’s Periodic Table of Elements, fineness, the Saint Petersburg Mint trademark, and fine metal content.",
+"lettering": "РОССИЙСКАЯ ФЕДЕРАЦИЯ\r\nAg 925 31,1\r\nСПМД\r\nБАНК РОССИИ\r\n3 РУБЛЯ\r\n2026 г."
+},
+"reverse": {
+"picture": "https://en.numista.com/catalogue/photos/russie/6af9c393c00aa4.86076734-original.jpg",
+"picture_copyright": "Bank of Russia",
+"picture_copyright_url": "http://www.cbr.ru",
+"picture_license_name": null,
+"picture_license_url": null,
+"description": "Reverse: a color image of the characters from the cartoon “Golden Antelope”; at the top left, along the circumference, there is a raised inscription “GOLDEN ANTELOPE”. The background images are created using the laser matting technique.",
+"lettering": "ЗОЛОТАЯ АНТИЛОПА"
+},
+"issues": []
+}
+},
 "years_done": [
 2008,
 2009,
