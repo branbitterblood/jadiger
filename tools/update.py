@@ -50,6 +50,9 @@ def get(url, binary=False, tries=3, timeout=40):
 # ---------------- основной каталог из index.html ----------------
 def read_main():
     h = open(os.path.join(PUB, 'index.html'), encoding='utf-8').read()
+    # тяжёлые данные каталога вынесены в /i/d/<хэш>.js (см. cat/build.py) — читаем их вместе со страницей
+    m = re.search(r'<script src="(/i/d/[0-9a-f]+\.js)">', h)
+    if m: h += '\n' + open(os.path.join(PUB, m.group(1).lstrip('/')), encoding='utf-8').read()
     grab = lambda name: json.loads(re.search(r'const ' + name + r' = (.*);(?: //[^\n]*)?\n', h).group(1))
     src = h[h.index('const SRC_URL = '):]
     if src.startswith('const SRC_URL = Object.fromEntries'):
