@@ -1,0 +1,5723 @@
+{
+"types": {
+"1220": {
+"title": "1 Kopeck",
+"min_year": 1997,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"1218": {
+"title": "5 Kopecks",
+"min_year": 1997,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"4578": {
+"title": "10 Kopecks (magnetic; smooth edge)",
+"min_year": 2006,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"4580": {
+"title": "50 Kopecks (magnetic; smooth edge)",
+"min_year": 2006,
+"max_year": 2026,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"2088": {
+"title": "1 Rouble (curved \"БАНК РОССИИ\" under Eagle; non-magnetic)",
+"min_year": 2002,
+"max_year": 2009,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"4829": {
+"title": "2 Roubles (curved \"БАНК РОССИИ\" under Eagle; non-magnetic)",
+"min_year": 2002,
+"max_year": 2009,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"28150": {
+"title": "2 Roubles (Black-Capped Marmot)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"61057": {
+"title": "2 Roubles (Shemaya-Fish of the Azov Sea and Black Sea)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"68287": {
+"title": "2 Roubles (L.D. Landau)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79329": {
+"title": "2 Roubles (V.P. Glushko)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79330": {
+"title": "2 Roubles (D.F. Oistrakh)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"68288": {
+"title": "2 Roubles (I.M. Frank)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79343": {
+"title": "2 Roubles (N.N. Nosov)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"69106": {
+"title": "2 Roubles (V.I. Nemirovich-Danchenko)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79344": {
+"title": "2 Roubles (E.V. Vuchetich)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"69861": {
+"title": "2 Roubles (Emperor Dragon-Fly)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"77808": {
+"title": "3 Roubles (Year of the Rat)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79973": {
+"title": "3 Roubles (First Russian Post Stamp)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79970": {
+"title": "3 Roubles (Moscow Medicine Academy)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79967": {
+"title": "3 Roubles (Udmurtiya)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"42408": {
+"title": "3 Roubles (Cathedral of Saint Demetrius)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79321": {
+"title": "3 Roubles (House of N. I. Sevastyanov)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79323": {
+"title": "3 Roubles (Cathedral of Nativity of Our Lady)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"28973": {
+"title": "3 Roubles (Assumption Church)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"39904": {
+"title": "3 Roubles (Saint Nicholas Cathedral)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30541": {
+"title": "3 Roubles (Saint Vladimir Cathedral)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79439": {
+"title": "3 Roubles (European Beaver)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79345": {
+"title": "3 Roubles (Volcanoes of Kamchatka)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79326": {
+"title": "3 Roubles (World Walking-Race Cup)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30543": {
+"title": "3 Roubles (Moscow)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79327": {
+"title": "3 Roubles (Olympic Summer Games)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"7705": {
+"title": "5 Roubles (curved \"БАНК РОССИИ\" under Eagle; non-magnetic)",
+"min_year": 2002,
+"max_year": 2009,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"79348": {
+"title": "5 Roubles (Pereslavl-Zalessky)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79349": {
+"title": "5 Roubles (Alexandrov)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"2764": {
+"title": "10 Roubles (Udmurt Republic)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"7558": {
+"title": "10 Roubles (Vladimir)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"6707": {
+"title": "10 Roubles (Astrakhan Region)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"4999": {
+"title": "10 Roubles (Sverdlovsk Region)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"7559": {
+"title": "10 Roubles (Azov)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"5361": {
+"title": "10 Roubles (Kabardin-Balkar Republic)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"7557": {
+"title": "10 Roubles (Priozersk)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"9626": {
+"title": "10 Roubles (Smolensk)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"79975": {
+"title": "25 Roubles (Goznak)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79320": {
+"title": "25 Roubles (Astrakhan Kremlin)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79440": {
+"title": "25 Roubles (European Beaver)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"23523": {
+"title": "50 Roubles (St. George the Victorious)",
+"min_year": 2006,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79963": {
+"title": "50 Roubles (Udmurtiya)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79451": {
+"title": "50 Roubles (European Beaver)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79328": {
+"title": "50 Roubles (Olympic Summer Games)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79964": {
+"title": "100 Roubles (Udmurtiya)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79455": {
+"title": "100 Roubles (European Beaver; .900 gold)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79454": {
+"title": "100 Roubles (European Beaver; .999 gold)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79452": {
+"title": "100 Roubles (European Beaver)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79346": {
+"title": "100 Roubles (Volcanoes of Kamchatka)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79350": {
+"title": "100 Roubles (Pereslavl-Zalessky)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79351": {
+"title": "100 Roubles (Alexandrov)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79456": {
+"title": "200 Roubles (European Beaver)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79347": {
+"title": "1000 Roubles (Volcanoes of Kamchatka)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79962": {
+"title": "10 000 Roubles (Udmurtiya)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79457": {
+"title": "10 000 Roubles (European Beaver)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"79977": {
+"title": "25 000 Roubles (Goznak)",
+"min_year": 2008,
+"max_year": 2008,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"29039": {
+"title": "1 Rouble (Air Force)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"29040": {
+"title": "1 Rouble (Air Force)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"49182": {
+"title": "1 Rouble (Air Force)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"24546": {
+"title": "1 Rouble (curved \"БАНК РОССИИ\" under Eagle; magnetic)",
+"min_year": 2009,
+"max_year": 2015,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"80316": {
+"title": "2 Roubles (D.I. Mendeleyev)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"70252": {
+"title": "2 Roubles (A.V. Koltsov)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80876": {
+"title": "2 Roubles (A.N. Voronikhin)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81025": {
+"title": "2 Roubles (V.M. Bobrov)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81024": {
+"title": "2 Roubles (A.N. Maltzev)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81023": {
+"title": "2 Roubles (V.B. Kharlamov)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"24547": {
+"title": "2 Roubles (curved \"БАНК РОССИИ\" under Eagle; magnetic)",
+"min_year": 2009,
+"max_year": 2015,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"79325": {
+"title": "3 Roubles (Year of the Bull)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"38587": {
+"title": "3 Roubles (Moon Research)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"55974": {
+"title": "3 Roubles (Russian Currency)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30544": {
+"title": "3 Roubles (KALMYKIYA)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80880": {
+"title": "3 Roubles (N. V. Gogol)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30549": {
+"title": "3 Roubles (Battle of Poltava)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"49186": {
+"title": "3 Roubles (Vitebsky Railway Station)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30547": {
+"title": "3 Roubles (Tula Kremlin)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"36296": {
+"title": "3 Roubles (Odygitriya Church)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80877": {
+"title": "3 Roubles (Intercession Cathedral)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30550": {
+"title": "3 Roubles (Tales)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81022": {
+"title": "3 Roubles (Velikiy Novgorod and its Suburbs)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30552": {
+"title": "3 Roubles (Bear)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"23522": {
+"title": "3 Roubles (Saint George the Victorious; Silver Bullion Coinage)",
+"min_year": 2009,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"22538": {
+"title": "5 Roubles (curved \"БАНК РОССИИ\" under Eagle; magnetic)",
+"min_year": 2009,
+"max_year": 2016,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"7587": {
+"title": "10 Roubles (Kaluga)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"7590": {
+"title": "10 Roubles (Vyborg)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"7588": {
+"title": "10 Roubles (Galich)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"7586": {
+"title": "10 Roubles (Republic of Kalmykiya)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"10279": {
+"title": "10 Roubles (Republic of Adygeya)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"10748": {
+"title": "10 Roubles (Veliky Novgorod)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"7589": {
+"title": "10 Roubles (Jewish Autonomous Region)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"10281": {
+"title": "10 Roubles (Republic of Komi)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"10280": {
+"title": "10 Roubles (Kirov Region)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"8553": {
+"title": "10 Roubles",
+"min_year": 2009,
+"max_year": 2015,
+"object_type": {
+"id": 1,
+"name": "Standard circulation coins"
+}
+},
+"80317": {
+"title": "25 Roubles (Alexander I Monument)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80323": {
+"title": "25 Roubles (Poltava Battle)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80321": {
+"title": "25 Roubles (\"Arkhangelskoye\")",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80879": {
+"title": "25 Roubles (Saint Trinity Skanov Monastery)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80878": {
+"title": "25 Roubles (Saint Nikolas Monastery)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81021": {
+"title": "25 Roubles (Velikiy Novgorod and its Suburbs)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80324": {
+"title": "50 Roubles (Kalmykia)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80881": {
+"title": "50 Roubles (N. V. Gogol)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81019": {
+"title": "50 Roubles (Velikiy Novgorod and its Suburbs)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80287": {
+"title": "100 Roubles (History of Russian Currency)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"55975": {
+"title": "100 Roubles (History of Russian Currency)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80327": {
+"title": "100 Roubles (Kalmykia)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80882": {
+"title": "100 Roubles (N. V. Gogol)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80326": {
+"title": "100 Roubles (Poltava Battle)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80883": {
+"title": "200 Roubles (N. V. Gogol)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81020": {
+"title": "200 Roubles (Velikiy Novgorod and its Suburbs)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81081": {
+"title": "200 Roubles (Speed Skating)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81079": {
+"title": "200 Roubles (Ski Jumping)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81075": {
+"title": "200 Roubles (Luge)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81073": {
+"title": "200 Roubles (Biathlon)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81071": {
+"title": "200 Roubles (Figure Skating)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80328": {
+"title": "1000 Roubles (History of Russian Currency)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81016": {
+"title": "10 000 Roubles (Velikiy Novgorod and its Suburbs)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80329": {
+"title": "25 000 Roubles (History of Russian Currency)",
+"min_year": 2009,
+"max_year": 2009,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"29047": {
+"title": "1 Rouble (Armoured Force)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"29041": {
+"title": "1 Rouble (Armoured Force)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"29042": {
+"title": "1 Rouble (Armoured Force)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81939": {
+"title": "1 Rouble (Russian Knight)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81938": {
+"title": "1 Rouble (Sukhoy Superjet-100)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80874": {
+"title": "2 Roubles (G.S. Ulanova)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80886": {
+"title": "2 Roubles (L.I. Yashin)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80884": {
+"title": "2 Roubles (K.I. Beskov)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80885": {
+"title": "2 Roubles (E.A. Streltsov)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82720": {
+"title": "2 Roubles (N.I. Pirogov)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82717": {
+"title": "2 Roubles (I.I. Levitan)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"61812": {
+"title": "2 Roubles (Ussuri Sika Deer)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"61813": {
+"title": "2 Roubles (Short-Tailed Albatross)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81940": {
+"title": "2 Roubles (Gjursa)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81088": {
+"title": "3 Roubles (A. P. Chekhov)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80319": {
+"title": "3 Roubles (The Year of the Tiger)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"36297": {
+"title": "3 Roubles (The Saviour's Transfiguration Cathedral)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82711": {
+"title": "3 Roubles (The Battle Tower \"Vovnushki\")",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"28974": {
+"title": "3 Roubles (The Holy Trinity Church)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40238": {
+"title": "3 Roubles (Petrozavodsk)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"55984": {
+"title": "3 Roubles (The Bank of Russia)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"28975": {
+"title": "3 Roubles (Yaroslavl)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81929": {
+"title": "3 Roubles (A tank)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"42313": {
+"title": "3 Roubles (Home front)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81936": {
+"title": "3 Roubles (A medical orderly girl)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81937": {
+"title": "3 Roubles (EAEC)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"35235": {
+"title": "3 Roubles (RUSSIAN BATH)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81941": {
+"title": "3 Roubles (The Russian General Census)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82722": {
+"title": "3 Roubles (Rodnina I.K. - Zaitsev A.G.)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82721": {
+"title": "3 Roubles (Pakhomova L.A. - Gorshkov A.G.)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"45867": {
+"title": "3 Roubles (World Chess Olympiad)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"18544": {
+"title": "10 Roubles (The Russian General Census)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"15745": {
+"title": "10 Roubles (Bryansk)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"20998": {
+"title": "10 Roubles (Yuryevets)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"26783": {
+"title": "10 Roubles (Perm Krai)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"17527": {
+"title": "10 Roubles (Nenets Autonomous Okrug)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"28180": {
+"title": "10 Roubles (Chechen Republic)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"28181": {
+"title": "10 Roubles (The Yamal-Nenets Autonomous Area)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"18126": {
+"title": "10 Roubles (WWII Victory)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"81943": {
+"title": "25 Roubles (The Rostral Columns)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82715": {
+"title": "25 Roubles (The Country Estate \"Khmelita\")",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82716": {
+"title": "25 Roubles (The Kirillo-Belozersky Monastery)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82712": {
+"title": "25 Roubles (The Alexandro-Svirsky Monastery)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82714": {
+"title": "25 Roubles (The Sanaksar Monastery)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82724": {
+"title": "25 Roubles (The Bank of Russia)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82727": {
+"title": "25 Roubles (Yaroslavl)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82725": {
+"title": "50 Roubles (The Bank of Russia)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82728": {
+"title": "50 Roubles (Yaroslavl)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81091": {
+"title": "50 Roubles (A. P. Chekhov)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81092": {
+"title": "100 Roubles (A. P. Chekhov)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82729": {
+"title": "200 Roubles (Yaroslavl)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81093": {
+"title": "200 Roubles (A. P. Chekhov)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82731": {
+"title": "200 Roubles (Hockey)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82732": {
+"title": "200 Roubles (Ski-Race)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82735": {
+"title": "200 Roubles (Nordic Combined)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82736": {
+"title": "200 Roubles (Freestyle Skiing)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82733": {
+"title": "200 Roubles (Short Track)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82737": {
+"title": "200 Roubles (Curling)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82738": {
+"title": "200 Roubles (Snowboard)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82734": {
+"title": "200 Roubles (Skeleton)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82740": {
+"title": "200 Roubles (Bobsleigh)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82739": {
+"title": "200 Roubles (Skiing)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81944": {
+"title": "1000 Roubles (\"Goto Predestination\")",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82730": {
+"title": "10 000 Roubles (Yaroslavl)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82726": {
+"title": "50 000 Roubles (TThe Bank of Russia)",
+"min_year": 2010,
+"max_year": 2010,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"88745": {
+"title": "1 Rouble (TU-144)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"88748": {
+"title": "1 Rouble (Biplane U-2)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"29043": {
+"title": "1 Rouble (Strategic Missile Forces)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"29044": {
+"title": "1 Rouble (Strategic Missile Forces)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"29045": {
+"title": "1 Rouble (Strategic Missile Forces)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95594": {
+"title": "2 Roubles (M.V. Lomonosov)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"37516": {
+"title": "2 Roubles (Italy)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95592": {
+"title": "2 Roubles (M.M. Botvinnik)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95593": {
+"title": "2 Roubles (A.I. Raykin)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"34890": {
+"title": "3 Roubles (Southwest Asian Leopard)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"31867": {
+"title": "3 Roubles (Sberbank)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"35904": {
+"title": "3 Roubles (CIS)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95596": {
+"title": "3 Roubles (The First Russian Insurance Institution)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95597": {
+"title": "3 Roubles (The Russian Olympic Committee)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"35573": {
+"title": "3 Roubles (The Leopard)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"45316": {
+"title": "3 Roubles (Year of Cultural Exchange)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81942": {
+"title": "3 Roubles (The Year of the Rabbit)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"39493": {
+"title": "3 Roubles (Sergiyevo-Kazansky Cathedral)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95598": {
+"title": "3 Roubles (The Internal Troops of Russia)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30553": {
+"title": "3 Roubles (First Manned Spaceflight)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"30554": {
+"title": "3 Roubles (Buryatia)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95555": {
+"title": "3 Roubles (The World of Our Children)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"31199": {
+"title": "3 Roubles (Great Silk Way)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"27467": {
+"title": "10 Roubles (Yelets)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"25027": {
+"title": "10 Roubles (Solikamsk)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"24514": {
+"title": "10 Roubles (Yelets)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"25026": {
+"title": "10 Roubles (Republic of Buryatia)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"25025": {
+"title": "10 Roubles (Belgorod)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"25166": {
+"title": "10 Roubles (Kursk)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"24853": {
+"title": "10 Roubles (Oryol)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"24542": {
+"title": "10 Roubles (Voronezh oblast)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"26366": {
+"title": "10 Roubles (Vladikavkaz)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"26181": {
+"title": "10 Roubles (Malgobek)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"26743": {
+"title": "10 Roubles (Rzhev)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"28099": {
+"title": "10 Roubles (Yelnya)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"28282": {
+"title": "10 Roubles (The First Manned Spaceflight)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"95311": {
+"title": "25 Roubles (The Saint trinity Cathedral)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95312": {
+"title": "25 Roubles (Southwest Asian Leopard)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95306": {
+"title": "25 Roubles (The Tsarskoye Selo Lyceum)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"37371": {
+"title": "25 Roubles (Winter Olympics, Logo, colored)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95307": {
+"title": "25 Roubles (The Virgin Mary Monastery)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95308": {
+"title": "25 Roubles (The Pavlovsky Palace and Park Ensemble)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95309": {
+"title": "25 Roubles (\"Optin Hermitage\")",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95305": {
+"title": "25 Roubles (The Year of Italian Culture in Russia and Russian Culture in Italy)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95310": {
+"title": "25 Roubles (Kazan Cathedral)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"26624": {
+"title": "25 Roubles (Winter Olympics, Logo)",
+"min_year": 2011,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"95604": {
+"title": "50 Roubles (Southwest Asian Leopard)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95603": {
+"title": "50 Roubles (Sberbank)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54542": {
+"title": "50 Roubles (The Leopard)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95601": {
+"title": "50 Roubles (The Internal Troops of Russia's Internal Ministry)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95602": {
+"title": "50 Roubles (Buryatiya)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95591": {
+"title": "100 Roubles (Southwest Asian Leopard)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95590": {
+"title": "100 Roubles (Sberbank)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95588": {
+"title": "100 Roubles (The First Russian Insurance Institution)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95587": {
+"title": "100 Roubles (Southwest Asian Leopard)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54544": {
+"title": "100 Roubles (The Leopard)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95589": {
+"title": "100 Roubles (Buryatiya)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95554": {
+"title": "200 Roubles (Southwest Asian Leopard)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95552": {
+"title": "1000 Roubles (The Abolition of Serfdom)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95551": {
+"title": "1000 Roubles (The Man's First Space Flight)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54775": {
+"title": "10 000 Roubles (Southwest Asian Leopard)",
+"min_year": 2011,
+"max_year": 2011,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"88751": {
+"title": "1 Rouble (I-16)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"88752": {
+"title": "1 Rouble (IL-76)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95520": {
+"title": "1 Rouble (Courts of Arbitration)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95542": {
+"title": "2 Roubles (I.A. Goncharov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95540": {
+"title": "2 Roubles (P.A. Stolypin)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95544": {
+"title": "2 Roubles (M.V. Nesterov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95541": {
+"title": "2 Roubles (I.N. Kramskoy)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95543": {
+"title": "2 Roubles (A.I. Vasilyev)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95548": {
+"title": "2 Roubles (Alpine Weasel)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80766": {
+"title": "2 Roubles (Yellow-billed Loon)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80768": {
+"title": "2 Roubles (Emerald Rosalia Beetle)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95545": {
+"title": "2 Roubles (Isakova M.G.)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95546": {
+"title": "2 Roubles (Skoblikova L.P.)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95547": {
+"title": "2 Roubles (Grishin E.R.)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"35164": {
+"title": "2 Roubles (The Emblem)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38087": {
+"title": "2 Roubles (Mikhail Kutuzov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"37478": {
+"title": "2 Roubles (Barclay de Tolly)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38088": {
+"title": "2 Roubles (Pyotr Bagration)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38095": {
+"title": "2 Roubles (Leonty Bennigsen)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38096": {
+"title": "2 Roubles (Pyotr Wittgenstein)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38097": {
+"title": "2 Roubles (Denis Davydov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38086": {
+"title": "2 Roubles (Dmitry Dokhturov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38098": {
+"title": "2 Roubles (Nadezhda Durova)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38099": {
+"title": "2 Roubles (Aleksey Ermolov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38100": {
+"title": "2 Roubles (Vasilisa Kozhina)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38101": {
+"title": "2 Roubles (Alexander Kutaysov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38102": {
+"title": "2 Roubles (Mikhail Miloradovich)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38103": {
+"title": "2 Roubles (Alexander Ostermann-Tolstoy)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38104": {
+"title": "2 Roubles (Nikolay Raevsky)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38105": {
+"title": "2 Roubles (Matvei Platov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"37153": {
+"title": "2 Roubles (Emperor Alexander I)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"40337": {
+"title": "3 Roubles (Temple of Saint Martin The Confessor)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"38472": {
+"title": "3 Roubles (Kolotsky Assumption Monastery)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"38473": {
+"title": "3 Roubles (Ferapontov Luzhetsky Monastery)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"38494": {
+"title": "3 Roubles (Savior's Transfiguration Cathedral in Belozersk)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"38493": {
+"title": "3 Roubles (Cathedral of the Saint Virgin’s Nativity)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"38585": {
+"title": "3 Roubles (Mordovia)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"32375": {
+"title": "3 Rouble (People's Voluntary Corps)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40856": {
+"title": "3 Roubles (Hussar)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"38586": {
+"title": "3 Roubles (Pushkin State Museum of Fine Arts)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40764": {
+"title": "3 Roubles (Wrangel Island)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40763": {
+"title": "3 Roubles (Church of the Ascension in Kolomenskoe)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95532": {
+"title": "3 Roubles (Judo)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95595": {
+"title": "3 Roubles (The Year of the Dragon)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"35903": {
+"title": "3 Roubles (Russian Statehood)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"44372": {
+"title": "3 Roubles (Language and Literature Exchange between Russia and France)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"40339": {
+"title": "3 Roubles (Tula Arms)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95531": {
+"title": "3 Roubles (The Air Forces)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54394": {
+"title": "3 Roubles (The Bear)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"36899": {
+"title": "5 Roubles (Battle of Smolensk)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"36901": {
+"title": "5 Roubles (Battle of Borodino)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"36904": {
+"title": "5 Roubles (Battle of Tarutino)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"36903": {
+"title": "5 Roubles (Battle of Maloyaroslavets)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"36902": {
+"title": "5 Roubles (Battle of Vyazma)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"36897": {
+"title": "5 Roubles (Battle of Krasny)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"36905": {
+"title": "5 Roubles (Battle of Berezina)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38114": {
+"title": "5 Roubles (Battle of Kulm)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38115": {
+"title": "5 Roubles (Battle of Leipzig)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38116": {
+"title": "5 Roubles (Capture of Paris)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"37288": {
+"title": "10 Roubles (Belozersk)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"32867": {
+"title": "10 Roubles (Voronezh)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"34009": {
+"title": "10 Roubles (Luga)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"36396": {
+"title": "10 Roubles (Polyarny)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"36398": {
+"title": "10 Roubles (Rostov-on-Don)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"37287": {
+"title": "10 Roubles (Tuapse)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"37941": {
+"title": "10 Roubles (Velikiye Luki)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38615": {
+"title": "10 Roubles (Veliky Novgorod)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"40278": {
+"title": "10 Roubles (Dmitrov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"32726": {
+"title": "10 Roubles (Russian Statehood)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"37370": {
+"title": "10 Roubles (Triumphal Arch)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"38497": {
+"title": "25 Roubles (The Museum-Estate of V. D. Polenov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95301": {
+"title": "25 Roubles (Voskresensky New Jerusalem Monastery)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"38496": {
+"title": "25 Roubles (Spaso-Borodinsky Monastery)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"38495": {
+"title": "25 Roubles (The Alekseevo-Akatov Monastery)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95297": {
+"title": "25 Roubles (The People's Voluntary Corps)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95304": {
+"title": "25 Roubles (Partisans)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95303": {
+"title": "25 Roubles (Four soldiers)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95263": {
+"title": "25 Roubles (The A.S. Pushkin State Museum)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95261": {
+"title": "25 Roubles (APEC)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"41561": {
+"title": "25 Roubles (Winter Olympics, Mascots, colored)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95299": {
+"title": "25 Roubles (Giacomo Quarenghi)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95300": {
+"title": "25 Roubles (A.D. Zakharov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95264": {
+"title": "25 Roubles (The Winter Palace)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"35583": {
+"title": "25 Roubles (Winter Olympics, Mascots)",
+"min_year": 2012,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"95536": {
+"title": "50 Roubles (Mordovia)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95537": {
+"title": "50 Roubles (M.I. Kutuzov)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95539": {
+"title": "50 Roubles (Judo)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95302": {
+"title": "50 Roubles (The Russian Statehood)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95538": {
+"title": "50 Roubles (The Courts of Arbitration)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54545": {
+"title": "50 Roubles (The Bear)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95523": {
+"title": "100 Roubles (St. George the Victorious)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95525": {
+"title": "100 Roubles (Mordovia)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95526": {
+"title": "100 Roubles (The People's Voluntary Corps)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54546": {
+"title": "100 Roubles (The Bear)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95528": {
+"title": "100 Roubles (The Russian Statehood)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95401": {
+"title": "500 Roubles (Victory in the Patriotic War)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95521": {
+"title": "1000 Roubles (\"Ingermanland\")",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95519": {
+"title": "10 000 Roubles (The Russian Statehood)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54779": {
+"title": "10 000 Roubles (Sberbank)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95399": {
+"title": "25 000 Roubles (The Cathedral of Christ the Savior)",
+"min_year": 2012,
+"max_year": 2012,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64914": {
+"title": "1 Rouble (Tu-160 Airplane)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64912": {
+"title": "1 Rouble (ANT-25 Airplane)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64920": {
+"title": "2 Roubles (G.A. Kulakova)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64922": {
+"title": "2 Roubles (R.P. Smetanina)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64919": {
+"title": "2 Roubles (General Staff of the Russian Armed Forces)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54488": {
+"title": "2 Roubles (A. Dargomyzhsky)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54489": {
+"title": "2 Roubles (V. Vernadsky)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64916": {
+"title": "2 Roubles (V.S. Chernomirdin)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64918": {
+"title": "2 Roubles (A.I. Pokryshkin)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"42936": {
+"title": "3 Roubles (The Year of the Snake)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95530": {
+"title": "3 Roubles (The Year of the Snake; with crystal)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"58061": {
+"title": "3 Roubles (Sambo)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"58060": {
+"title": "3 Roubles (G. I. Nevelskoy)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"57336": {
+"title": "3 Roubles (Preservation of the Environment)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"44373": {
+"title": "3 Roubles (Summer Universiade)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"46209": {
+"title": "3 Roubles (Penza)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"47017": {
+"title": "3 Roubles (Aleksei Shein)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"50438": {
+"title": "3 Roubles (The City of Smolensk)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"53788": {
+"title": "3 Roubles (The Battle of Stalingrad)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"52237": {
+"title": "3 Roubles (Year of Russia in Germany and Year of Germany in Russia)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95369": {
+"title": "3 Roubles (The Assumption Cathedral)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95368": {
+"title": "3 Roubles (The Cathedral of Virgin's Saint Entrance Presentation)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"53789": {
+"title": "3 Roubles (World Championships in Athletics)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"52235": {
+"title": "3 Roubles (Trinity Cathedral in Verkhoturye)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"52234": {
+"title": "3 Roubles (Naval Cathedral of Saint Nicholas in Kronstadt)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54393": {
+"title": "3 Roubles (The Hare)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"53332": {
+"title": "10 Roubles (Bryansk)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"53089": {
+"title": "10 Roubles (Constitution)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"43903": {
+"title": "10 Roubles (Summer Universiade, Logo)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"43904": {
+"title": "10 Roubles (Summer Universiade, Mascot)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"44776": {
+"title": "10 Roubles (Vyazma)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"45106": {
+"title": "10 Roubles (Kronstadt)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"46036": {
+"title": "10 Roubles (Stalingrad Battle)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"46360": {
+"title": "10 Roubles (Naro-Fominsk)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"47271": {
+"title": "10 Roubles (Pskov)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"48764": {
+"title": "10 Roubles (Kozelsk)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"49939": {
+"title": "10 Roubles (Arkhangelsk)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"50987": {
+"title": "10 Roubles (Volokolamsk)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"50962": {
+"title": "10 Roubles (Republic of North Ossetia-Alania)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"51833": {
+"title": "10 Roubles (Republic of Dagestan)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"95203": {
+"title": "25 Roubles (V. I. Bazhenov)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95205": {
+"title": "25 Roubles (Saint Trinity Alexander Nevsky Lavra)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"94874": {
+"title": "25 Roubles (Creative Work of Giuseppe Verdi)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95258": {
+"title": "25 Roubles (The Constitution of the Russian Federation)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95259": {
+"title": "25 Roubles (World Summer Universiade)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95202": {
+"title": "25 Roubles (Kazan-Verona)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95246": {
+"title": "25 Roubles (A.S. Shein)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95355": {
+"title": "25 Roubles (Football)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95354": {
+"title": "25 Roubles (Hockey)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95345": {
+"title": "25 Roubles (Biathlon)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95260": {
+"title": "25 Roubles (The City of Smolensk)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"94880": {
+"title": "25 Roubles (The Country Estate \"Ostankino\")",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"94860": {
+"title": "25 Roubles (KARL ROSSI)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95204": {
+"title": "25 Roubles (The Saint-Assumption Monastery)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95244": {
+"title": "25 Roubles (The Saint-Joseph-Volotsky Monastery)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"50580": {
+"title": "25 Roubles (Winter Paralympics - Mascots, colored)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"44780": {
+"title": "25 Roubles (Winter Paralympics- Mascots)",
+"min_year": 2013,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"95490": {
+"title": "50 Roubles (Sambo)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54640": {
+"title": "50 Roubles (The General Staff of the Russian Armed Forces)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95489": {
+"title": "50 Roubles (World Summer Universiade)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95488": {
+"title": "50 Roubles (A.S. Shein)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95492": {
+"title": "50 Roubles (The City of Smolensk)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54547": {
+"title": "50 Roubles (The Hare)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95366": {
+"title": "100 Roubles (G.I. Nevelskoy)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95360": {
+"title": "100 Roubles (\"Dynamo\")",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95481": {
+"title": "100 Roubles (Battle of Stalingrad)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"54548": {
+"title": "100 Roubles (The Hare)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95358": {
+"title": "200 Roubles (Football)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95357": {
+"title": "200 Roubles (Ice Hockey)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95356": {
+"title": "200 Roubles (Biathlon)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95364": {
+"title": "1000 Roubles (\"Dynamo\")",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95468": {
+"title": "10 000 Roubles (The Constitution)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95365": {
+"title": "10 000 Roubles (G .I. Nevelskoy)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95467": {
+"title": "10 000 Roubles (World Summer Universiade)",
+"min_year": 2013,
+"max_year": 2013,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"62056": {
+"title": "1 Rouble (Symbol of the Ruble)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"64885": {
+"title": "1 Rouble (Yak-3)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64884": {
+"title": "1 Rouble (BE-200 Airplane)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"67122": {
+"title": "2 Roubles (B.A. Shahlin)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"67123": {
+"title": "2 Roubles (L.S. Latinina)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"67124": {
+"title": "2 Roubles (N.E. Andrianov)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64631": {
+"title": "2 Roubles (V.N Chelomey)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64886": {
+"title": "2 Roubles (Kulan)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64887": {
+"title": "2 Roubles (Glossy Ibis)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64888": {
+"title": "2 Roubles (Northern Sheatfish)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95471": {
+"title": "3 Roubles (The Year of the Horse)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"67756": {
+"title": "3 Roubles (Hermitage)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"37876": {
+"title": "3 Roubles (Biathlon)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"37919": {
+"title": "3 Roubles (Alpine Skiing)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"37920": {
+"title": "3 Roubles (Figure Skating)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"37921": {
+"title": "3 Roubles (Hockey)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"37450": {
+"title": "3 Roubles (Skeleton)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"37466": {
+"title": "3 Roubles (Snowboard)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"37487": {
+"title": "3 Roubles (Ski Jumping)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"38708": {
+"title": "3 Roubles (Freestyle Skiing)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"45362": {
+"title": "3 Roubles (Curling)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"45374": {
+"title": "3 Roubles (Nordic Combined)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"45375": {
+"title": "3 Roubles (Speed Skating)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"45365": {
+"title": "3 Roubles (Luge)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56532": {
+"title": "3 Roubles (Bobsleigh)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"57118": {
+"title": "3 Roubles (Cross-country Skiing)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"57121": {
+"title": "3 Roubles (Sledge Hockey)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"57120": {
+"title": "3 Roubles (Short Track Speed Skating)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64889": {
+"title": "3 Roubles (Moscow zoo)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"63339": {
+"title": "3 Roubles (Deposits Insurance System)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"61298": {
+"title": "3 Roubles (Sign of rouble currency)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64626": {
+"title": "3 Roubles (Judo championship)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64876": {
+"title": "3 Roubles (M.Y. Lermontov)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"65380": {
+"title": "3 Roubles (Sergey Radonezhskiy)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64894": {
+"title": "3 Roubles (Russia - Tuva union)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"59859": {
+"title": "3 Roubles (St. Nicholas Cathedral)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64891": {
+"title": "3 Roubles (Tkhaba-Erdy Cathedral)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64892": {
+"title": "3 Roubles (The House-Museum of I.S. Turgenev)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64890": {
+"title": "3 Roubles (The Church of Saint George)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"66051": {
+"title": "3 Roubles (Gostiniy dvor - Orenburg)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"67758": {
+"title": "5 Roubles (Baltic Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"69039": {
+"title": "5 Roubles (Berlin Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"67760": {
+"title": "5 Roubles (Budapest Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"69048": {
+"title": "5 Roubles (East-Prussian Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"67759": {
+"title": "5 Roubles (Karelia and the Arctic Liberation Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"69040": {
+"title": "5 Roubles (Prague Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"67761": {
+"title": "5 Roubles (The Wisla-Oder Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"69038": {
+"title": "5 Roubles (Vienna Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"64628": {
+"title": "5 Roubles (Battle for Moscow)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"64629": {
+"title": "5 Roubles (Battle of Stalingrad)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"64630": {
+"title": "5 Roubles (Battle of Caucasus)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"65384": {
+"title": "5 Roubles (Battle of Kursk)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"65385": {
+"title": "5 Roubles (Battle for Dnieper)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"65386": {
+"title": "5 Roubles (Dnieper-Carpathians Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"66055": {
+"title": "5 Roubles (Battle of Leningrad)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"66054": {
+"title": "5 Roubles (Belarus Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"66053": {
+"title": "5 Roubles (Lvov-Sandomierz Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"66052": {
+"title": "5 Roubles (Iasi-Kishinev Operation)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"61295": {
+"title": "10 Roubles (XXX Summer Olympics)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"67120": {
+"title": "10 Roubles (Kolpino)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"66048": {
+"title": "10 Roubles (Crimea)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"66049": {
+"title": "10 Roubles (Sevastopol)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"54305": {
+"title": "10 Roubles (Nerekhta)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"58325": {
+"title": "10 Roubles (Penza Oblast)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"58323": {
+"title": "10 Roubles (Saratov Oblast)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"59880": {
+"title": "10 Roubles (Republic of Ingushetia)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"64883": {
+"title": "10 Roubles (Tyumenskaya Oblast)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"64873": {
+"title": "10 Roubles (Chelyabinskaya Oblast)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"58322": {
+"title": "10 Roubles (Nalchik)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"59879": {
+"title": "10 Roubles (Vyborg)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"60559": {
+"title": "10 Roubles (Stary Oskol)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"62614": {
+"title": "10 Roubles (Vladivostok)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"64632": {
+"title": "10 Roubles (Tikhvin)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"64875": {
+"title": "10 Roubles (Tver)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"66050": {
+"title": "10 Roubles (Anapa)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"67757": {
+"title": "25 Roubles (Hermitage)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"51500": {
+"title": "25 Roubles (Winter Olympics - Olympic Torch)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"54256": {
+"title": "25 Roubles (Winter Olympics - Olympic Torch, colored)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64623": {
+"title": "25 Roubles (Baikal-Amur road)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"65378": {
+"title": "25 Roubles (Galileo)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"65379": {
+"title": "25 Roubles (Galileo, colorized)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64877": {
+"title": "25 Roubles (M.Y. Lermontov)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64882": {
+"title": "25 Roubles (M.F. Kazakov)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64879": {
+"title": "25 Roubles (August Montferrand)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64881": {
+"title": "25 Roubles (Staro-Golutvinskiy Monastery)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64880": {
+"title": "25 Roubles (Spaso-Elezarovskiy Monastery)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"65388": {
+"title": "25 Roubles (Moscow Historical Museum)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95599": {
+"title": "50 Roubles (Bobsleigh)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95600": {
+"title": "50 Roubles (Curling)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95533": {
+"title": "50 Roubles (Skating)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95534": {
+"title": "50 Roubles (Skiing)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95498": {
+"title": "50 Roubles (Ice hockey)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95499": {
+"title": "50 Roubles (Ski jumping)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95497": {
+"title": "50 Roubles (Biathlon)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95496": {
+"title": "50 Roubles (Figure skating)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"61296": {
+"title": "50 Roubles (XXX Summer Olympics)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64624": {
+"title": "50 Roubles (Baikal Amur Magistral)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64627": {
+"title": "50 Roubles (Judo)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64878": {
+"title": "50 Roubles (M. Y. Lermontov)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"65382": {
+"title": "50 Roubles (Sergey Radonezhskiy)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64895": {
+"title": "50 Roubles - Tuva",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95586": {
+"title": "100 Roubles (Russian winter)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95524": {
+"title": "100 Roubles (Russian Winter)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95485": {
+"title": "100 Roubles (Russian winter)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95484": {
+"title": "100 Roubles (Russian winter)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"61297": {
+"title": "100 Roubles (Summer Olympics)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"65381": {
+"title": "100 Roubles (Sergey Radonezhskiy)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64896": {
+"title": "100 Roubles (Tuva)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64633": {
+"title": "100 Roubles (Judo)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95473": {
+"title": "200 Roubles (Athletic Facilities of Sochi)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64634": {
+"title": "200 Roubles (Judo)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95553": {
+"title": "1000 Roubles (Flora)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95522": {
+"title": "1000 Roubles (Fauna)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64625": {
+"title": "1000 Roubles (Gangut)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64635": {
+"title": "1000 Roubles (Judo)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64897": {
+"title": "1000 Roubles (STATUE OF THE PROVINCIAL AND DISTRICT ZEMSTVO AGENCIES)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"66056": {
+"title": "1000 Roubles (Judicial Charts)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56524": {
+"title": "10 000 Roubles (Prometheus)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56526": {
+"title": "10 000 Roubles (Matsesta)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"65383": {
+"title": "10 000 Roubles (Sergey Radonezhskiy)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"64636": {
+"title": "10 000 Roubles (Judo)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"56521": {
+"title": "25 000 Roubles (History of the Olympic Movement)",
+"min_year": 2014,
+"max_year": 2014,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82867": {
+"title": "1 Rouble (Surface Fleet of the Navy)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82868": {
+"title": "1 Rouble (Surface Fleet of the Navy)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81474": {
+"title": "1 Rouble (Surface Fleet of the Navy)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83041": {
+"title": "1 Rouble (Emergency Ministry of Russia)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"69759": {
+"title": "2 Roubles (V. A. Serov)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"69760": {
+"title": "2 Roubles (S. T. Richter)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82865": {
+"title": "2 Roubles (A. K. Glazunov)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82864": {
+"title": "2 Roubles (P.I. Tchaikovsky)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"75018": {
+"title": "3 Roubles (Cross-Exaltation Cathedral)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"75019": {
+"title": "3 Roubles (Saint Ascension Army Cathedral)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"70140": {
+"title": "3 Roubles (Saint Sophia Cathedral)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"70141": {
+"title": "3 Roubles (The Building of Railway Station, City of Vladivostok)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82869": {
+"title": "3 Roubles (The Temple of Virgin’s Icon \"Joy to All the Lamenting\")",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80973": {
+"title": "3 Roubles (Elk)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82223": {
+"title": "3 Roubles (Akhmat Kadyrov Mosque)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95615": {
+"title": "3 Roubles (Akhmat Kadyrov Mosque, colored)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95621": {
+"title": "3 Roubles (Baikal)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95620": {
+"title": "3 Roubles (Baikal, colored)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95627": {
+"title": "3 Roubles (Kizhi)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95626": {
+"title": "3 Roubles (Kizhi, colored)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95625": {
+"title": "3 Roubles (Kolomna Kremlin)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95624": {
+"title": "3 Roubles (Kolomna Kremlin, colored)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95623": {
+"title": "3 Roubles (Mamay Mound)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95622": {
+"title": "3 Roubles (Mamay Mound, colored)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82222": {
+"title": "3 Roubles (Nizhny Novgorod Kremlin)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95616": {
+"title": "3 Roubles (Nizhny Novgorod Kremlin, colored)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95635": {
+"title": "3 Roubles (Peterhof)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95634": {
+"title": "3 Roubles (Peterhof, colored)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95633": {
+"title": "3 Roubles (Pskov Kremlin)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95632": {
+"title": "3 Roubles (Pskov Kremlin, colored)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95631": {
+"title": "3 Roubles (Rostov Kremlin)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95630": {
+"title": "3 Roubles (Rostov Kremlin, colored)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95629": {
+"title": "3 Roubles (The Holy Trinity-St.Sergius Lavra)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95628": {
+"title": "3 Roubles (The Holy Trinity-St.Sergius Lavra, colored)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82999": {
+"title": "3 Roubles (Moscow State University)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95618": {
+"title": "3 Roubles (Artek)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82928": {
+"title": "3 Roubles (BRICS Summit in Ufa)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83042": {
+"title": "3 Roubles (Grand Duke Vladimir – Baptizer of Russia)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82996": {
+"title": "3 Roubles (The United Nations Convention Against Corruption)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95617": {
+"title": "3 Roubles (The City of Elista)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"81888": {
+"title": "3 Roubles (The Leningrad Zoo)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"76319": {
+"title": "3 Roubles (The Bank of Russia)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82998": {
+"title": "3 Roubles (The Russian Geographic Society)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80629": {
+"title": "3 Roubles (Derbent)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82937": {
+"title": "3 Roubles (The First Man’s Outing into the Outer Space)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82879": {
+"title": "3 Roubles (The Banner of Victory)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82993": {
+"title": "3 Roubles (The Eurasian Economic Union)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"95614": {
+"title": "3 Roubles (The First Payment Cards)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82929": {
+"title": "3 Roubles (The Meeting of SCO)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83001": {
+"title": "3 Roubles (World Aquatic Championship)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83000": {
+"title": "3 Roubles (The Year of Literature in Russia)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"80986": {
+"title": "5 Roubles (Crimean Partisans and The Underground)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"80989": {
+"title": "5 Roubles (Crimean Strategic Offensive Operation)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"80988": {
+"title": "5 Roubles (Defence of Adjimushkay Quarries)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"80987": {
+"title": "5 Roubles (Defense of Sevastopol)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"80990": {
+"title": "5 Roubles (Kerch-Eltigen Landing Operation)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"77483": {
+"title": "5 Roubles (The Russian Geographic Society)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"71977": {
+"title": "10 Roubles (Emblem)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"71979": {
+"title": "10 Roubles (End of the Second World War)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"71978": {
+"title": "10 Roubles (Liberating the World from the Fascism)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"77481": {
+"title": "10 Roubles (Grozny)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"79732": {
+"title": "10 Roubles (Kalach-on-Don)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"79735": {
+"title": "10 Roubles (Khabarovsk)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"79733": {
+"title": "10 Roubles (Kovrov)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"79734": {
+"title": "10 Roubles (Lomonosov)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"80978": {
+"title": "10 Roubles (Maloyaroslavets)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"80979": {
+"title": "10 Roubles (Mozhaysk)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"80977": {
+"title": "10 Roubles (Petropavlovsk-Kamchatsky)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"80975": {
+"title": "10 Roubles (Taganrog)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 2,
+"name": "Circulating commemorative coins"
+}
+},
+"82876": {
+"title": "25 Roubles (Antonio Rinaldi)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"69754": {
+"title": "25 Roubles (F.O. Schechtel)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82872": {
+"title": "25 Roubles (N.P. Krasnov)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"69756": {
+"title": "25 Roubles (Petrovsky Road Palace)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82878": {
+"title": "25 Roubles (Vysoko-Petrovsky Monastery)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83039": {
+"title": "25 Roubles (Elk)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82870": {
+"title": "25 Roubles (Michelangelo Bounarroti)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83040": {
+"title": "25 Roubles (Grand Duke Vladimir – Baptizer of Russia)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82943": {
+"title": "25 Roubles (Derbent)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82880": {
+"title": "25 Roubles (The Victory in the Great Patriotic War)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82925": {
+"title": "25 Roubles (Dante Alighieri)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82924": {
+"title": "25 Roubles (Dante Alighieri, colorized)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83038": {
+"title": "50 Roubles (Elk)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82997": {
+"title": "50 Roubles (The Russian Geographic Society)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82942": {
+"title": "50 Roubles (Derbent)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82881": {
+"title": "50 Roubles (The Victory in the Great Patriotic War)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83037": {
+"title": "100 Roubles (Elk)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83035": {
+"title": "100 Roubles (Elk)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82988": {
+"title": "100 Roubles (The Eurasian Economic Union)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83030": {
+"title": "200 Roubles (Elk)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"82933": {
+"title": "1000 Roubles (The Bank of Russia)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+},
+"83027": {
+"title": "10 000 Roubles (Elk)",
+"min_year": 2015,
+"max_year": 2015,
+"object_type": {
+"id": 3,
+"name": "Non-circulating coins"
+}
+}
+},
+"pages": 0,
+"total": null,
+"details": {},
+"years_done": [
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015
+]
+}
