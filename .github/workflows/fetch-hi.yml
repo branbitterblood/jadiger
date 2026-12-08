@@ -1,0 +1,31 @@
+# Ручной разовый запуск: крупные исходники фото с Wikimedia Commons → ветка hi-src (в main ничего не попадает).
+name: Крупные исходники фото (Commons)
+on:
+  workflow_dispatch:
+    inputs:
+      max: { description: 'сколько файлов взять (0 — все)', default: '0' }
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install requests pillow
+      - env:
+          HI_MAX: ${{ inputs.max }}
+        run: python tools/fetch_hi.py
+      - run: |
+          git config user.name "jadiger-bot"
+          git config user.email "jadiger-bot@users.noreply.github.com"
+          mv hi_src /tmp/hi_src
+          git checkout --orphan hi-src
+          git rm -rf --cached . > /dev/null
+          git clean -fdx > /dev/null
+          mv /tmp/hi_src hi_src
+          git add hi_src
+          git commit -q -m "Крупные исходники фото с Wikimedia Commons (временная ветка)"
+          git push -f origin hi-src
