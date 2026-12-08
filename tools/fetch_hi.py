@@ -24,7 +24,13 @@ for i in range(0, min(MAXN, len(titles)), 40):
         if not ii: bad.append(t); continue
         url = ii['url'] if ii['width'] <= 1200 else ii.get('thumburl') or ii['url']
         try:
-            im = Image.open(io.BytesIO(get(url).content)); im = im.convert('RGBA' if im.mode in ('RGBA', 'LA', 'P') else 'RGB')
+            im = None
+            for k, u in enumerate((url, url, ii['url'], ii['url'])):   # миниатюра иногда отдаётся пустой — повтор, затем оригинал
+                try: im = Image.open(io.BytesIO(get(u).content)); im.load(); break
+                except Exception:
+                    im = None; time.sleep(4 + 4 * k)
+            if im is None: raise RuntimeError('not an image')
+            im = im.convert('RGBA' if im.mode in ('RGBA', 'LA', 'P') else 'RGB')
             if max(im.size) > 1200: im.thumbnail((1200, 1200), Image.LANCZOS)
             name = hashlib.sha1(t.encode()).hexdigest()[:12] + '.webp'; im.save('hi_src/' + name, 'WEBP', quality=90, method=4)
             index[t] = [name, ii['width'], ii['height']]
