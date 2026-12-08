@@ -2,7 +2,7 @@
 // Загрузка без ключей: GitHub Actions присылает файлы, а сайт пишет в R2 только те, чей SHA-256
 // совпадает с img/manifest.json в публичном репозитории на указанном коммите. Чужой файл записать нельзя.
 const REPO = 'branbitterblood/jadiger';
-const PATH_RE = /^(i\/[tf]\/\d+[ab]\.webp|og\/\d+\.jpg)$/;
+const PATH_RE = /^(i\/[tfh]\/\d+[ab]\.webp|og\/\d+\.jpg)$/;
 const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
 
