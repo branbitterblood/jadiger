@@ -15,9 +15,13 @@ def get(url, **kw):
         r.raise_for_status(); return r
     raise RuntimeError('too many retries: ' + url[:80])
 index, bad = {}, []
-for i in range(0, min(MAXN, len(titles)), 40):
-    part = titles[i:i + 40]
-    j = get(API, params={'action': 'query', 'format': 'json', 'prop': 'imageinfo', 'iiprop': 'url|size', 'iiurlwidth': 1200, 'titles': '|'.join('File:' + t for t in part)}).json()
+for i in range(0, min(MAXN, len(titles)), 20):
+    part = titles[i:i + 20]
+    try:   # POST: длинные кириллические имена не помещаются в адрес запроса
+        r = S.post(API, data={'action': 'query', 'format': 'json', 'prop': 'imageinfo', 'iiprop': 'url|size', 'iiurlwidth': 1200, 'titles': '|'.join('File:' + t for t in part)}, timeout=60)
+        r.raise_for_status(); j = r.json()
+    except Exception as e:
+        bad += part; print('  ! batch', i, type(e).__name__, str(e)[:100], flush=True); time.sleep(10); continue
     norm = {n['to']: n['from'] for n in j['query'].get('normalized', [])}
     for p in j['query']['pages'].values():
         t = norm.get(p['title'], p['title'])[5:]; ii = (p.get('imageinfo') or [None])[0]
@@ -36,6 +40,6 @@ for i in range(0, min(MAXN, len(titles)), 40):
             index[t] = [name, ii['width'], ii['height']]
         except Exception as e: bad.append(t); print('  !', t[:60], type(e).__name__, str(e)[:80], flush=True)
         time.sleep(1.0)
-    print(min(i + 40, len(titles)), '/', len(titles), 'ok', len(index), 'bad', len(bad), flush=True)
+    print(min(i + 20, len(titles)), '/', len(titles), 'ok', len(index), 'bad', len(bad), flush=True)
 json.dump({'files': index, 'bad': bad}, open('hi_src/index.json', 'w'), ensure_ascii=False)
 print('done', len(index), 'bad', len(bad))
