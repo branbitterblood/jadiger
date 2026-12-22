@@ -1166,7 +1166,8 @@ function T(s) {
   r = lead + r + trail; _tcache.set(s, r); _tcache.set(r, r); return r;
 }
 function translateNode(root) {
-  if (root.nodeType === 3) { const v = root.nodeValue; if (CYR.test(v)) { const t = T(v); if (t !== v) root.nodeValue = t; } return; }
+  // текст внутри <script> не трогаем: при загрузке страницы иначе переводились строки ещё не запущенного кода
+  if (root.nodeType === 3) { if (root.parentElement && root.parentElement.closest('script,style,noscript,textarea')) return; const v = root.nodeValue; if (CYR.test(v)) { const t = T(v); if (t !== v) root.nodeValue = t; } return; }
   if (root.nodeType !== 1 || root.closest && root.closest('script,style,noscript,textarea,input')) return;
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); const list = [];
   while (w.nextNode()) list.push(w.currentNode);
