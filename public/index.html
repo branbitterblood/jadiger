@@ -601,6 +601,7 @@ const I18N_DATA = window.JADIGER_I18N || { t: {}, s: {}, o: {} }, KK_EXACT = {
 "Аверс": "Аверс",
 "Реверс": "Реверс",
 "Подбросить": "Лақтыру",
+"Снимок этой монеты нечёткий, поэтому она показана без рельефа. Ищем фото лучше.": "Бұл монетаның суреті анық емес, сондықтан ол бедерсіз көрсетілген. Жақсырақ фото іздеп жүрміз.",
 "Авто": "Авто",
 "Свет": "Жарық",
 "Поделиться ссылкой на монету": "Монетаның сілтемесімен бөлісу",
@@ -1003,7 +1004,7 @@ const I18N_EN = {
     'Недрагоценные': 'Base metal', 'Серебро': 'Silver', 'Золото': 'Gold', 'Платина и палладий': 'Platinum & palladium', 'Источники данных': 'Data sources', 'база Банка России': 'Bank of Russia database', 'медно-никелевый сплав': 'copper-nickel', 'золото + серебро': 'gold + silver', 'сталь': 'steel', 'платина': 'platinum', 'палладий': 'palladium', 'золото': 'gold', 'новость о выпуске': 'issue announcement', 'сталь с мельхиоровым покрытием': 'cupronickel-clad steel', 'алюминиевая бронза': 'aluminium bronze', 'латунь': 'brass', 'мельхиор, позолота': 'cupronickel, gold-plated', 'мельхиор, посеребрение': 'cupronickel, silver-plated', 'сталь с никелевым покрытием': 'nickel-clad steel', 'СССР': 'USSR', 'биметалл': 'bimetallic', 'Каталог Википедии': 'Wikipedia catalog', 'серебро': 'silver', 'золото': 'gold', 'недрагоценные': 'base metal',
     'Выпуск': 'Issued', 'Номинал': 'Denomination', 'Металл': 'Metal', 'Вес / ⌀': 'Weight / ⌀', 'Вес / форма': 'Weight / shape', 'Тираж': 'Mintage', 'фото': 'photo', 'макет': 'mock-up', 'фото аналога': 'similar coin photo',
     'Добавить ещё': 'Add one more', 'Убрать одну': 'Remove one', 'В вишлист': 'Add to wishlist', 'Убрать из вишлиста': 'Remove from wishlist',
-    'Тяните — вращать · колесо — масштаб': 'Drag to rotate · scroll to zoom', 'Аверс': 'Obverse', 'Реверс': 'Reverse', 'Подбросить': 'Flip', 'Авто': 'Auto', 'Свет': 'Light',
+    'Тяните — вращать · колесо — масштаб': 'Drag to rotate · scroll to zoom', 'Аверс': 'Obverse', 'Реверс': 'Reverse', 'Подбросить': 'Flip', 'Снимок этой монеты нечёткий, поэтому она показана без рельефа. Ищем фото лучше.': 'The photo of this coin is blurry, so it is shown without relief. We are looking for a better one.', 'Авто': 'Auto', 'Свет': 'Light',
     'Поделиться ссылкой на монету': 'Share a link to this coin', 'Поделиться': 'Share', 'Ссылка скопирована': 'Link copied', 'Мой экземпляр': 'My copy', 'Состояние': 'Condition', 'Количество': 'Quantity',
     'Где приобретена': 'Where bought', 'магазин Нацбанка, обмен…': 'central bank shop, trade…', 'Дата покупки': 'Purchase date', 'Заметка': 'Note', 'В капсуле, коробка и сертификат есть…': 'In capsule, with box and certificate…',
     'нет фото': 'no photo', 'Фото моего экземпляра': 'Photo of my copy', 'Загрузить': 'Upload', 'Удалить': 'Delete', 'Предыдущая': 'Previous', 'Следующая': 'Next', 'Сохранено': 'Saved',
@@ -2218,7 +2219,7 @@ const EDGE_K = 0.065; // толщина = 6,5% диаметра (медиана 
 const DENS = m => /au/i.test(m) ? 19.3 : /ag/i.test(m) ? 10.4 : /тантал/i.test(m) ? 16.6 : /нибрасс/i.test(m) ? 8.5 : 8.8;
 const EDGE = m => /au/i.test(m) ? 0xe6c46a : /ag/i.test(m) ? 0xdfe1e4 : /тантал/i.test(m) ? 0x8a909a : /нибрасс/i.test(m) ? 0xd8bf7a : 0xcfd0d2;
 const coinGroup = new THREE.Group(); scene.add(coinGroup);
-let camZ = 7, baseZ = 7; const texLoader = new THREE.TextureLoader();
+let camZ = 7, baseZ = 7, zoomMin = .6; const texLoader = new THREE.TextureLoader();
 function faceTexture(coin, side) {
   if (coin.photo && fullCache[coin.id]) { const t = texLoader.load(fullCache[coin.id][side === 'obv' ? 0 : 1]); t.colorSpace = THREE.SRGBColorSpace; return t; }
   const cv = document.createElement('canvas'); cv.width = cv.height = 1024; drawFace(cv, coin, side); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t;
@@ -2318,11 +2319,19 @@ function proofMaps(img, metal) {
   const out = d => { const c = mk(); c.getContext('2d').putImageData(d, 0, 0); return c; };
   return { albedo: out(alb), orm: out(orm), bump: out(bmp), coat: out(coat) };
 }
+// Качество снимка (измерено по ширине краёв рисунка): 0 — чёткий, 1 — средний, 2 — мыльный. Чем хуже фото, тем скромнее показ:
+// объём и блеск подчёркивают дефекты. Числа — номера сторон (id * 2 + сторона), записаны разностями.
+const PHOTO_Q = new Map(); ['3f6.1.5f.4.18.1.2b.82.1.4.2.1.1.19.b2.36.8.4.38e.61a.1.3e.46.7.20.e.4.1.3.10.17ab.1c6.62.a7.1.68.3.1.1.1.3d.1.a.2.9.1.20.2.15.1.15.5.5.2.5.b.24.1.d.2.37.1d.10.1.17.1.1.1.59.15.1.1.2.4b.1.8.23.4.20.1.1.1.1.2.1.4.2.5.1.1.1.5.2.1.5.2.1.1.2.1.3.1.7.1.3.1.4.7.4.1.1.1.3.1.1.1.1.1.2.4.2.7.3.1.1.1.4.1.3.7.5.1.3.2.1.1.1.1.1.3.4.1.13.1.3.1.3.1.2.1.1.2.1.1.2.1.1.9d.4a.1.2.10.a.2.24.11.1.8.1.1.10.3.1.1.4.1.1.3.5.1.b.1.5.1a.1.1.1.2.d.1.3.f.2.3.1.7.a89.4.8.2.1ab.4.1.9.1.1.1.3.2.1.9.6.1.3.1a.5.b.2.1.7.1.5.3.f.1.3.1.1.1.1.1.1.1.1.1.1.1.5.1.d.1.1.18.1.1.2.1.1.1.1.2.1.1.2.1.1.1.1.1.1.1.1.2.1.1.2.1.1.2.2.a.2.1.1.8.1.1.1.1.6.1.1.1.1.1.1.1.3.1.1.1.3.2.a.1.1.1.11.2.1.3.1.1.1.1.1.3.2.2.1.1.2.1.1.1.1.1.1.1.1.1.3.1.1.1.1.1.1.1.1.1.1.1.3.1.1.1.3.1.1.1.1.1.1.1.1.1.1.1.1.2.1.1.1.1.1.1.1.1.1.1.a.1.5.6.1.7.2.2.1.1.1.1.1.1.1.4.1.1.1.1.3.1.3.2.2.1.1.1.1.2.2.1.1.1.1.1.1.2.1.1.1.1.1.1.1.5.1.1.1.1.2.1.1.1.1.2.1.1.1.3.1.2.2.2.a.7.1.1.1.1.1.1.1.2.3.1.1.1.1.7.25.1.1.1.2.3.1.5.1.1.1.1.1.3.1.1.1.1.1.1.2.1.1.1.1.1.f.1.3.8.1.7.1.1.1.10.4e.5.13.c.1f.1.1.1.8.4.89.1.3.4.1.3.1.3.1.3.4.1.3.1.3.1.1a.70.3.1.a.4.23.7.2.6.5e.1.5.2.6.7a.394.1.1.1.2.1.3.1.1.1.1.2.1.1.1.1.1.2.2.1.1.3.1.2.1.2.1.1.1.1.1.1.1.3.3.3.2.1.1.1.1.2.1.1.1.1.1.2.1.1.2.1.1.1.1.1.1.1.1.1.1.1.2.1.1.1.2.1.1.1.1.1.1.2.1.1.3.1.1.2.3.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1d2.1f.1.1e.b.1.4.1.1.3.1.f.1.1.4.1.7.2.10.1be',
+  '526.3cf.2.2.2.3.1.1c.2271.1.a7.1.19d.42.1.6.3.1.1.2.2.1.1.1.5.1.1.1.2.3.1.1.1.2.4.3.1.3.1.1.1.1.1.3.1.3.1.1.2.1.1.1.1.4.1.5.1.7.2.1.1.2.2.1.1.1.1.1.2.6.1.1.3.1.2.1.1.1.1.1.2.1.1.1.3.1.2.7.1.2.1.1.3.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.3.1.3.1.3.4.4.126.2.4.e.1.1f.1.a.5.1.9.1.f.2.2.2.2.1a.1.1.1.1f.1.2.1.1.9f1.1.167.1.17.12.1.17.1.3.a1.14.7.1.38.48.2.2a.4.4.2.2.a.4.22.2.21.1.c.4.19.1.5.1.2a.7.1.28.a.b.1.c.12.1e.48.89.e1.10.45.1.f1.88.3b4.3.9.1.2.1.2.1.2.6.18.d.9.2.1.1e4.1c.1.68']
+  .forEach((s, q) => { let n = 0; s.split('.').forEach(d => { n += parseInt(d, 16); PHOTO_Q.set(n, q + 1); }); });
+const sideQ = (id, side) => PHOTO_Q.get(id * 2 + (side === 'obv' ? 0 : 1)) || 0, coinQ = id => Math.max(sideQ(id, 'obv'), sideQ(id, 'rev'));
 const NO_MIRROR = /антик|antique|патин|оксид|oxid/i;
 function faceMat(coin, side, bumpScale, metalness = 0.55) {
   const mat = new THREE.MeshPhysicalMaterial({ bumpScale, metalness, roughness: 0.38, envMapIntensity: .9 }), an = renderer.capabilities.getMaxAnisotropy();
   if (!(coin.photo && fullCache[coin.id])) { const t = faceTexture(coin, side); t.anisotropy = an; mat.map = mat.bumpMap = t; return mat; }
+  const q = sideQ(coin.id, side); bumpScale *= [1, .45, .15][q]; mat.bumpScale = bumpScale; if (q === 2) { mat.metalness = .3; mat.roughness = .6; }
   const t = texLoader.load(fullCache[coin.id][side === 'obv' ? 0 : 1], tt => {
+    if (q === 2) return;   // мыльный снимок: спокойный матовый вид без зеркала
     if (NO_MIRROR.test((coin.quality || '') + ' ' + (coin.metal || ''))) return;
     try {
       const m = proofMaps(tt.image, coin.metal); if (!m || !mat.map) return;
@@ -2477,7 +2486,7 @@ let rotY = -.5, rotX = .12, velY = 0, velX = 0, auto = true, dragging = false, l
 canvas.addEventListener('pointerdown', e => { dragging = true; anim = null; lx = e.clientX; ly = e.clientY; canvas.setPointerCapture(e.pointerId); });
 canvas.addEventListener('pointermove', e => { if (!dragging) return; velY = (e.clientX - lx) * .01; velX = (e.clientY - ly) * .01; lx = e.clientX; ly = e.clientY; rotY += velY; rotX = THREE.MathUtils.clamp(rotX + velX, -1.2, 1.2); });
 const up = () => dragging = false; canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
-canvas.addEventListener('wheel', e => { e.preventDefault(); camZ = THREE.MathUtils.clamp(camZ + e.deltaY * .003 * baseZ / 7, baseZ * .6, baseZ * 1.8); }, { passive: false });
+canvas.addEventListener('wheel', e => { e.preventDefault(); camZ = THREE.MathUtils.clamp(camZ + e.deltaY * .003 * baseZ / 7, baseZ * zoomMin, baseZ * 1.8); }, { passive: false });
 function animateTo(ty, tx = 0, dur = 900) { const n = ty + Math.round((rotY - ty) / (Math.PI * 2)) * Math.PI * 2; anim = { y0: rotY, x0: rotX, y1: n, x1: tx, t0: performance.now(), dur }; velX = velY = 0; }
 const setAuto = v => { auto = v; $('bAuto').classList.toggle('on', v); };
 $('bObv').onclick = () => { setAuto(false); animateTo(0); }; $('bRev').onclick = () => { setAuto(false); animateTo(Math.PI); };
@@ -2555,11 +2564,12 @@ window.openCoin = async (id, fromHistory) => {
   fillForm(id); showPhoto(null);
   $('mNote').textContent = PHOTO_NOTE[id] ? PHOTO_NOTE[id] : coin.photo && (PHOTO_CREDIT[id] || '').startsWith('CIT#') ? `3D собрано из фотографий производителя монеты — CIT Coin Invest (cit.li, № ${PHOTO_CREDIT[id].slice(4)}); рельеф имитируется по яркости изображения.` : coin.photo && PHOTO_CREDIT[id] ? `3D собрано из фотографий коллекционеров с сайта Numista (фото: ${PHOTO_CREDIT[id]}); рельеф имитируется по яркости изображения.` : coin.photo ? `3D собрано из официальных фотографий аверса и реверса (${C.short}); рельеф имитируется по яркости изображения.`
     : (NO_PHOTO_NOTE[id] || 'На сайте Нацбанка нет фото этой монеты: показан условный макет с реальным номиналом, диаметром и металлом.');
+  if (coin.photo && coinQ(id) === 2) { const s = document.createElement('span'); s.textContent = 'Снимок этой монеты нечёткий, поэтому она показана без рельефа. Ищем фото лучше.'; $('mNote').append(document.createElement('br'), s); }
   // карточку открываем сразу, а 3D собираем, когда догрузятся текстуры (обычно доли секунды)
   modal.classList.add('open'); document.body.style.overflow = 'hidden'; ev('open3d');
   if (SHAPES[id] && !SHAPES[id].f && !SHAPES[id].obj) { await loadShapes(); if (current !== id) return; }
   if (coin.photo && !fullCache[id]) { coinGroup.children.slice().forEach(ch => { dispose(ch); coinGroup.remove(ch); }); renderer.render(scene, camera); try { fullCache[id] = await getFull(id); } catch (e) {} if (current !== id) return; }
-  ensureEnv(); buildCoin(coin); rotY = -.5; rotX = .12; setAuto(true); anim = null; flip = null;
+  ensureEnv(); buildCoin(coin); zoomMin = coin.photo ? [.6, .8, .95][coinQ(id)] : .6; if (coin.photo && coinQ(id) === 2) camZ = baseZ * 1.12; rotY = -.5; rotX = .12; setAuto(true); anim = null; flip = null;
   // соседние монеты в списке грузим заранее — стрелки ← → листают без ожидания
   const vi = view.findIndex(c => c.id === id);
   [view[vi - 1], view[vi + 1]].forEach(c => { if (c && c.photo && !fullCache[c.id]) getFull(c.id).then(u => { fullCache[c.id] = u; }).catch(() => {}); });
