@@ -2243,29 +2243,73 @@ function proofMaps(img, metal) {
   const P = sx.getImageData(0, 0, w, h), p = P.data, N = w * h;
   const ss = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
   const L = new Float32Array(N), paint = new Float32Array(N), dark = new Float32Array(N), gold = /au|золот/i.test(metal);
-  let inside = 0, nd = 0;
+  const hist = new Uint32Array(256); let inside = 0;
   for (let i = 0, k = 0; k < N; i += 4, k++) {
     const r = p[i] / 255, g = p[i + 1] / 255, b = p[i + 2] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = .299 * r + .587 * g + .114 * b; L[k] = l;
     const S = mx > .08 ? (mx - mn) / mx : 0; let hue = 0;
     if (mx > mn) { hue = mx === r ? ((g - b) / (mx - mn)) % 6 : mx === g ? (b - r) / (mx - mn) + 2 : (r - g) / (mx - mn) + 4; hue = (hue * 60 + 360) % 360; }
     const warm = hue > 18 && hue < 68;   // оттенок золота и меди — это металл, а не краска
-    paint[k] = ss(.30, .55, S) * (warm ? (gold ? 0 : .35) : 1) * ss(.12, .25, mx);
-    if (p[i + 3] > 128) { inside++; dark[k] = (1 - ss(.07, .22, l)) * (1 - paint[k]); if (l < .1) nd++; }
+    paint[k] = ss(.30, .55, S) * (warm ? (gold ? 0 : mx < .35 ? .1 : .35) : 1) * ss(.12, .25, mx) * ss(.10, .20, mx - mn);   // коричневатый отблеск на чёрном поле — не краска
+    if (p[i + 3] > 128) { inside++; hist[Math.min(255, l * 256 | 0)]++; }
   }
-  if (!inside || nd / inside < .16) return null;
-  // зеркало — только крупные сплошные тёмные области; тонкие тёмные линии рисунка остаются рельефом
-  const r0 = Math.max(2, Math.round(w / 110)), big = boxBlur(Float32Array.from(dark), w, h, r0), soft = boxBlur(Float32Array.from(dark), w, h, 1);
+  if (!inside) return null;
+  // «чёрный» у каждого фото свой: берём яркость самых тёмных 8 % монеты и отсчитываем пороги от неё
+  let blk = 0; for (let s = 0; blk < 255 && (s += hist[blk]) < inside * .08; blk++); blk /= 256;
+  if (blk > .2) return null; const lift = Math.max(0, blk - .05);
+  for (let k = 0; k < N; k++) if (p[k * 4 + 3] > 128) dark[k] = (1 - ss(.07 + lift, .22 + lift, L[k])) * (1 - paint[k]);
+  // Зеркало ищем заливкой: от чёрных участков по гладкой поверхности до границы рельефа. Так в поле попадают
+  // и серые отблески с фотографии, и узкие чёрные рамки, и чёрные буквы; мелкие тени рисунка остаются рельефом.
+  const Lb = boxBlur(Float32Array.from(L), w, h, 1), reg = new Uint8Array(N), stack = new Int32Array(N), r0 = Math.max(2, Math.round(w / 110));
+  const big = boxBlur(Float32Array.from(dark), w, h, r0), lim = 3.2 / Math.max(w, 256) * 5, minA = inside * .0012;
+  const ok = k => { if (p[k * 4 + 3] <= 128 || paint[k] > .4) return false; const l = Lb[k]; if (l < .15 + lift) return true; if (l > .46) return false;
+    const x = k % w; if (x < 2 || x > w - 3 || k < 2 * w || k >= N - 2 * w) return false;
+    return Math.abs(Lb[k + 2] - Lb[k - 2]) + Math.abs(Lb[k + 2 * w] - Lb[k - 2 * w]) < lim; };
+  for (let s = 0; s < N; s++) {
+    if (reg[s] || dark[s] < .55) continue;
+    let n = 0, a = 0, core = 0; stack[n++] = s; reg[s] = 1;
+    while (a < n) { const k = stack[a++], x = k % w; if (big[k] > .8) core++;
+      for (const q of [x > 0 ? k - 1 : -1, x < w - 1 ? k + 1 : -1, k - w, k + w]) if (q >= 0 && q < N && !reg[q] && ok(q)) { reg[q] = 1; stack[n++] = q; } }
+    if (n < minA || core < n * .04) for (let c = 0; c < n; c++) reg[stack[c]] = 2;   // мелкое пятно — тень, а не поле
+  }
+  // Та же заливка без предела яркости: если чёрное плавно продолжается в светлое, то поле на самом деле одинаковое,
+  // а чёрная часть — лишь свет на снимке. Половину поля зеркальной не делаем, материал остаётся прежним.
+  let area = 0, n = 0, lit = 0, nd = 0; const seen = Uint8Array.from(reg, v => v === 1 ? 1 : 0);
+  for (let k = 0; k < N; k++) { if (p[k * 4 + 3] > 128 && L[k] < .1) nd++; if (seen[k]) { area++; stack[n++] = k; } }
+  const smooth = k => { const x = k % w; if (x < 2 || x > w - 3 || k < 2 * w || k >= N - 2 * w || p[k * 4 + 3] <= 128 || paint[k] > .4) return false;
+    return Math.abs(Lb[k + 2] - Lb[k - 2]) + Math.abs(Lb[k + 2 * w] - Lb[k - 2 * w]) < lim * 4.2; };
+  for (let a = 0; a < n; a++) { const k = stack[a]; for (const q of [k - 1, k + 1, k - w, k + w]) if (q >= 0 && q < N && !seen[q] && smooth(q)) { seen[q] = 1; stack[n++] = q; } }
+  for (let a = area; a < n; a++) if (Lb[stack[a]] > .5) lit++;
+  if (area < inside * .1 || lit > area * (nd > inside * .16 ? .58 : .08)) return null;   // явно чёрному снимку верим больше
+  // небольшой засвеченный участок настоящего поля — тоже зеркало (только широкие места, не кромки рельефа)
+  if (n > area * 1.02 && n < area * 1.18 && lit < area * .2) {
+    const rw = Math.max(3, Math.round(w / 100)), core = new Float32Array(N); for (let k = 0; k < N; k++) core[k] = seen[k] ? 1 : 0;
+    boxBlur(core, w, h, rw); const wide = Float32Array.from(core, v => v > .97 ? 1 : 0); boxBlur(wide, w, h, rw);
+    for (let k = 0; k < N; k++) if (seen[k] && reg[k] !== 1 && wide[k] > 1e-3) reg[k] = 1;
+  }
+  // пылинки и шум внутри поля закрываем, чтобы зеркало было сплошным
+  const hole = Math.max(4, N * .00012);
+  for (let s = 0; s < N; s++) { if (reg[s] === 1 || reg[s] === 3) continue;
+    let m = 0, a = 0, open = false; stack[m++] = s; reg[s] = 3;
+    while (a < m) { const k = stack[a++], x = k % w; if (p[k * 4 + 3] <= 128 || paint[k] > .4 || Lb[k] > .5) open = true;
+      for (const q of [x > 0 ? k - 1 : -1, x < w - 1 ? k + 1 : -1, k - w, k + w]) if (q >= 0 && q < N && reg[q] !== 1 && reg[q] !== 3) { reg[q] = 3; stack[m++] = q; } }
+    if (!open && m < hole) for (let c = 0; c < m; c++) reg[stack[c]] = 1; }
+  // узкие щели между частями поля смыкаем: расширяем область и сужаем обратно
+  const bin = (f, r, thr) => { const a = new Float32Array(N); for (let k = 0; k < N; k++) a[k] = f(k) ? 1 : 0; boxBlur(a, w, h, r); return a.map(v => v > thr ? 1 : 0); };
+  const rc = Math.max(2, Math.round(w / 256)), grown = bin(k => reg[k] === 1, rc, 1e-3), shut = bin(k => grown[k], rc, .999);
+  const soft = new Float32Array(N); for (let k = 0; k < N; k++) soft[k] = reg[k] === 1 || shut[k] && Lb[k] < .42 && paint[k] < .4 && p[k * 4 + 3] > 128 ? 1 : 0;
+  boxBlur(soft, w, h, 1); boxBlur(soft, w, h, 1);
   const M = gold ? [242, 196, 104] : [214, 216, 220];
   const alb = sx.createImageData(w, h), orm = sx.createImageData(w, h), hgt = new Float32Array(N); let nm = 0;
   for (let i = 0, k = 0; k < N; i += 4, k++) {
-    const mirror = soft[k] * ss(.5, .82, big[k]), pt = paint[k], q = mirror * .9; if (mirror > .5) nm++;
+    const mirror = ss(.15, .85, soft[k]) * (1 - paint[k]), pt = paint[k], q = mirror * mirror * mirror * .9;   // куб: край поля остаётся тёмным, без светлой каймы
+    if (mirror > .5) nm++;
     for (let c = 0; c < 3; c++) alb.data[i + c] = p[i + c] * (1 - q) + M[c] * q; alb.data[i + 3] = p[i + 3];
-    orm.data[i] = 255; orm.data[i + 1] = (pt * .32 + (1 - pt) * (mirror * .06 + (1 - mirror) * (.62 - .22 * L[k]))) * 255;
+    orm.data[i] = 255; orm.data[i + 1] = (pt * .32 + (1 - pt) * (q * .067 + (1 - q / .9) * (.62 - .22 * L[k]))) * 255;
     orm.data[i + 2] = (1 - pt * .9) * (.55 + .45 * mirror) * 255; orm.data[i + 3] = 255;
     hgt[k] = mirror * .18 + (1 - mirror) * (.35 + .65 * L[k]);
   }
-  if (nm / inside < .1) return null;
-  boxBlur(hgt, w, h, 1); const bmp = sx.createImageData(w, h);
+  if (nm / inside < .07) return null;
+  boxBlur(hgt, w, h, 1); boxBlur(hgt, w, h, 1); const bmp = sx.createImageData(w, h);
   for (let i = 0, k = 0; k < N; i += 4, k++) { bmp.data[i] = bmp.data[i + 1] = bmp.data[i + 2] = hgt[k] * 255; bmp.data[i + 3] = 255; }
   const out = d => { const c = mk(); c.getContext('2d').putImageData(d, 0, 0); return c; };
   return { albedo: out(alb), orm: out(orm), bump: out(bmp) };
