@@ -3,7 +3,8 @@
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
-/auto/coins.js
-  Cache-Control: public, max-age=300
 /auto/*
   Cache-Control: public, max-age=86400
+/auto/coins.js
+  ! Cache-Control
+  Cache-Control: public, max-age=300

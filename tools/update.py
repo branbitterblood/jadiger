@@ -11,7 +11,7 @@
 Сайт подключает coins.js до основного скрипта и добавляет монеты с id = N, N+1, …;
 страницы /kz|uz|kg/<slug> для них отдаёт functions/_lib/coinpage.js.
 """
-import base64, io, json, os, re, sys, time, unicodedata, urllib.parse
+import hashlib, base64, io, json, os, re, sys, time, unicodedata, urllib.parse
 from datetime import datetime, timezone
 
 import numpy as np
@@ -86,6 +86,15 @@ def save_auto(a):
         f.write('// Новые выпуски, добавленные автоматически (tools/update.py). Не править руками.\nwindow.JADIGER_AUTO = ')
         json.dump(a, f, ensure_ascii=False, separators=(',', ':'))
         f.write(';\n')
+    stamp_auto()
+
+
+def stamp_auto():
+    """/auto/coins.js?v=<хеш> в index.html: иначе Cloudflare и браузеры до суток отдают старый список монет."""
+    v = hashlib.sha1(open(AUTO_JS, 'rb').read()).hexdigest()[:10]; p = os.path.join(PUB, 'index.html')
+    h = open(p, encoding='utf-8', newline='').read()
+    n, k = re.subn(r'/auto/coins\.js(\?v=\w+)?(?="></script>)', '/auto/coins.js?v=' + v, h)
+    if k == 1 and n != h: open(p, 'w', encoding='utf-8', newline='').write(n)
 
 
 # ---------------- общие утилиты ----------------
