@@ -32,17 +32,25 @@ def log(*a):
     msg = ' '.join(str(x) for x in a); LOG.append(msg); print(msg, flush=True)
 
 
-def get(url, binary=False, tries=3, timeout=40):
+DEAD, FAILS = set(), {}   # сайт, который дважды подряд не ответил, до конца запуска больше не ждём
+
+
+def get(url, binary=False, tries=3, timeout=(10, 40)):
+    host = urllib.parse.urlsplit(url).netloc
+    if host in DEAD: return None
     for i in range(tries):
         try:
-            r = S.get(url, timeout=timeout)
+            r = S.get(url, timeout=timeout); FAILS[host] = 0
             if r.status_code == 200:
                 if binary: return r.content
                 if r.encoding in (None, 'ISO-8859-1'): r.encoding = r.apparent_encoding
                 return r.text
             if r.status_code in (403, 404, 410): return None
         except Exception as e:
+            FAILS[host] = FAILS.get(host, 0) + 1
             if i == tries - 1: log('  ! сеть:', url, type(e).__name__)
+            if FAILS[host] >= 2 * tries:
+                DEAD.add(host); log(f'  ! {host} не отвечает — пропускаем его до следующего запуска'); return None
         time.sleep(2 + 3 * i)
     return None
 
@@ -201,6 +209,27 @@ def img_manifest_add(rel):
         json.dump(dict(sorted(d.items())), open(path, 'w'), separators=(',', ':'))
 
 
+def uncard(im):
+    """Монета в подарочной карточке: прямоугольное фото → вырезаем круг монеты. Если карточки нет, фото не меняется."""
+    import cv2
+    im = im.convert('RGBA'); al = np.array(im)[..., 3] > 128
+    m = al if al.mean() < 0.999 else coin_mask(im); ys, xs = np.where(m)   # у карточки прозрачные уголки
+    if len(xs) < 2000: return im
+    x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1; w, h = x1 - x0, y1 - y0
+    if m[y0:y1, x0:x1].mean() < 0.85 or not 1.15 < max(w / h, h / w) < 1.8: return im
+    crop = im.crop((x0, y0, x1, y1)); flat = Image.alpha_composite(Image.new('RGBA', crop.size, (255, 255, 255, 255)), crop).convert('RGB')
+    s = int(min(w, h)); g = cv2.GaussianBlur(cv2.cvtColor(np.array(flat), cv2.COLOR_RGB2GRAY), (0, 0), max(1.5, s / 400))
+    for p1, p2 in ((120, 45), (80, 40), (60, 32), (50, 25)):
+        c = cv2.HoughCircles(g, cv2.HOUGH_GRADIENT, 1.2, s / 2, param1=p1, param2=p2, minRadius=int(s * .16), maxRadius=int(s * .3))
+        if c is not None: break
+    if c is None: return im
+    cx, cy, r = (float(v) for v in c[0][0]); r -= 1
+    n = round(2 * r); x, y = round(cx - r), round(cy - r)
+    out = flat.crop((x, y, x + n, y + n)).convert('RGBA')
+    a = Image.new('L', (n * 4, n * 4), 0); ImageDraw.Draw(a).ellipse((0, 0, n * 4 - 1, n * 4 - 1), fill=255)
+    out.putalpha(a.resize((n, n), Image.LANCZOS)); return out
+
+
 def build_images(cid, design, emblem):
     """design/emblem: PIL → пишет t/f паки, возвращает shape (или None для круглой)."""
     d = prepare(design); e = prepare(emblem)
@@ -234,14 +263,16 @@ def build_images(cid, design, emblem):
 def fetch_image(url):
     b = get(url, binary=True)
     if b is None and 'api-kazcoins' in url:   # api-kazcoins иногда закрыт — тот же файл через прокси картинок магазина
-        b = get('https://kazcoins.nationalbank.kz/_next/image?url=' + urllib.parse.quote(url, safe='') + '&w=3840&q=100', binary=True)
+        b = get('https://kazcoins.nationalbank.kz/_next/image?url=' + urllib.parse.quote(url, safe='') + '&w=1920&q=75', binary=True)
+        m = re.search(r'/media/img/coin/(\d+)/([\w-]+\.\w+)$', url)
+        if b is None and m: b = get(f'{SITE}/api/kz/img/{m[1]}/{m[2]}', binary=True)
     if not b: raise ValueError('не скачалась картинка ' + url)
     return Image.open(io.BytesIO(b))
 
 
 # ---------------- Казахстан: магазин kazcoins ----------------
 def kz_coin(kid):
-    h = get(f'https://kazcoins.nationalbank.kz/ru/catalog/{kid}')
+    h = get(f'https://kazcoins.nationalbank.kz/ru/catalog/{kid}') or get(f'{SITE}/api/kz/page/{kid}')
     if not h: return None
     chunks = re.findall(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)', h)
     txt = ''.join(json.loads('"' + c + '"') for c in chunks)
@@ -269,11 +300,16 @@ def kz_update(main, auto, taken):
     seen = set(auto.setdefault('kz_seen', list(range(1, 743))))
     known_series = sorted({r[9] for r in main if (r[10:] or ['kz'])[0] == 'kz'})
     have = {(norm(r[0]), str(r[2]), metal_tag(r[3])) for r in main + [c['r'] for c in auto['coins']] if (r[10:] or ['kz'])[0] == 'kz'}
-    top = max(seen); added = 0
+    top = max(seen); added = miss = 0
     for kid in range(top - 40, top + 61):   # магазин выкладывает новинки с id чуть выше последнего; пропуски бывают
         if kid in seen or kid < 1: continue
+        if kid > top + 8 and miss >= 12: break   # дальше последнего выпуска пусто — не перебираем все 60 номеров
         o = kz_coin(kid); time.sleep(0.4)
-        if not o: continue
+        if not o:
+            miss += kid > top
+            if 'kazcoins.nationalbank.kz' in DEAD and 'jadiger.com' in DEAD: log('KZ: магазин недоступен'); break
+            continue
+        miss = 0
         nom = str((o.get('nominal') or {}).get('denomination') or '0')
         metal = (o.get('metal') or {}).get('name') or ''
         title = re.sub(r'^[«"]+|[»"]+$', '', re.sub(r'\s+', ' ', o.get('name') or '').strip())
@@ -292,7 +328,8 @@ def kz_update(main, auto, taken):
         entry = dict(id=cid, r=row, src=f'https://kazcoins.nationalbank.kz/ru/catalog/{kid}', kz=kid, added=today())
         if o.get('price'): entry['price'] = int(o['price'])
         try:
-            entry['shape'] = build_images(cid, fetch_image(o['avers_image']), fetch_image(o['revers_image'])); entry['photo'] = True
+            card = uncard if sec == 'Недрагоценные' else (lambda x: x)   # в карточках продают только недрагоценные; прямоугольное серебро не трогаем
+            entry['shape'] = build_images(cid, card(fetch_image(o['avers_image'])), card(fetch_image(o['revers_image']))); entry['photo'] = True
             if not entry['shape']: del entry['shape']
         except Exception as e:
             log(f'  ! KZ {kid}: фото не обработано ({e}), монета будет с макетом'); entry['photo'] = False
