@@ -2402,7 +2402,7 @@ function faceMat(coin, side, K) {
       const c = document.createElement('canvas'); c.width = c.height = 24; const g = c.getContext('2d'); g.drawImage(tt.image, 0, 0, 24, 24); const d = g.getImageData(0, 0, 24, 24).data; let R = 0, B = 0;
       for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200 && d[i] > 70) { R += d[i]; B += d[i + 2]; }
       const k = Math.min(1, Math.max(0, (.55 - (R ? 1 - B / R : 1)) / .2)); mat.color.setRGB(1, 1 - .07 * k, 1 - .24 * k); } catch (e) {}
-    if (coin.country === 'kz' && !NO_MIRROR.test((coin.quality || '') + ' ' + (coin.metal || ''))) try {
+    if (coin.country === 'kz') try {
       const m = silverMaps(tt.image, /^(au|золото|северное|латун|никелевая латун|нибрасс|алюминиевая бронза)/i.test(coin.metal || ''), /Ta|тантал/i.test(coin.metal || '')); if (!m || !mat.map) return;
       const ct = (c, srgb) => { const x = new THREE.CanvasTexture(c); if (srgb) x.colorSpace = THREE.SRGBColorSpace; x.anisotropy = an; return x; }, old = mat.map, o = ct(m.orm);
       mat.map = ct(m.albedo, 1); mat.bumpMap = ct(m.bump); mat.roughnessMap = mat.metalnessMap = o; mat.metalness = mat.roughness = 1; mat.envMap = studioEnv(true); mat.envMapIntensity = 1; mat.bumpScale = bumpScale * 1.5; mat.needsUpdate = true; old.dispose(); return;
