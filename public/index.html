@@ -2233,7 +2233,7 @@ function faceTexture(coin, side) {
 let _studioEnv = null;
 let _silverEnv = null;
 function studioEnv(silver) { if (silver ? _silverEnv : _studioEnv) return silver ? _silverEnv : _studioEnv; const s = new THREE.Scene(), VS = 'varying vec3 d;varying vec2 q;void main(){d=position;q=uv*2.-1.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}';
-  s.add(new THREE.Mesh(new THREE.SphereGeometry(40, 32, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, vertexShader: VS, fragmentShader: 'varying vec3 d;void main(){vec3 n=normalize(d);' + (silver ? 'float v=n.y+n.x*.45,f=smoothstep(-.42,.40,v),e=smoothstep(.45,.95,v);vec3 c=mix(vec3(.16,.17,.19),vec3(1.12,1.12,1.13),f)*(1.-.62*e);c*=1.-.5*exp(-pow((v+.10)/.045,2.));gl_FragColor=vec4(c,1.);' : 'gl_FragColor=vec4(mix(vec3(.018,.02,.026),vec3(.26,.27,.29),smoothstep(.02,1.,n.y)),1.);') + '}' })));
+  s.add(new THREE.Mesh(new THREE.SphereGeometry(40, 32, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, vertexShader: VS, fragmentShader: 'varying vec3 d;void main(){vec3 n=normalize(d);' + (silver ? 'float v=n.y+n.x*.45,f=smoothstep(-.34,.30,v),e=smoothstep(.45,.95,v);vec3 c=mix(vec3(.07,.075,.09),vec3(1.05,1.05,1.06),f)*(1.-.62*e);c*=1.-.2*exp(-pow((v+.10)/.07,2.));gl_FragColor=vec4(c,1.);' : 'gl_FragColor=vec4(mix(vec3(.018,.02,.026),vec3(.26,.27,.29),smoothstep(.02,1.,n.y)),1.);') + '}' })));
   const box = (w, h, x, y, z, i, c) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.ShaderMaterial({ side: THREE.DoubleSide, transparent: true, uniforms: { c: { value: new THREE.Color(c).multiplyScalar(i) } }, vertexShader: VS,
     fragmentShader: 'uniform vec3 c;varying vec2 q;void main(){vec2 a=abs(q);gl_FragColor=vec4(c,smoothstep(1.,.55,a.x)*smoothstep(1.,.55,a.y));}' })); m.position.set(x, y, z); m.lookAt(0, 0, 0); s.add(m); };
   if (silver) { box(12, 6, -3, 10, 7, 5, 0xfffaf2); box(3, 15, -11, 2, 6, 4.5, 0xfff7ea); box(2.5, 14, 11, 1, 5, 4, 0xeef3ff); }
@@ -2360,29 +2360,58 @@ function proofMaps(img, metal) {
   const out = d => { const c = mk(); c.getContext('2d').putImageData(d, 0, 0); return c; };
   return { albedo: out(alb), orm: out(orm), bump: out(bmp), coat: out(coat) };
 }
-// Казахстанские монеты: чёрное на официальных снимках — это полированный металл, в котором отразилась тёмная студия.
-// Осветляем его одной кривой по яркости на всей монете (без масок, поэтому без швов), краску не трогаем.
-// warm — золото и латунь: цвет осветлённых мест берём у соседнего металла, иначе поле стало бы серебряным
-function silverMaps(img, warm, ta) {
+// Казахстанские монеты: металл — однородный материал, а не фотография. Из снимка берём только рельеф и границы,
+// свет фотографа (тёмная и светлая половины поля, чёрное зеркало) отбрасываем. Серебро везде одного цвета и фактуры,
+// позолота — отдельный материал, эмаль и цветной тантал остаются с фото.
+// kind: 'gold' — вся монета золотая, 'mix' — есть латунь, иначе серебро; ta — танталовый центр
+function metalMaps(img, kind, ta) {
   const w = img.naturalWidth || img.width, h = img.naturalHeight || img.height; if (!w || !h || w * h > 1200 * 1200) return null;
   const mk = () => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; }, src = mk(), sx = src.getContext('2d', { willReadFrequently: true }); sx.drawImage(img, 0, 0);
-  const P = sx.getImageData(0, 0, w, h), p = P.data, N = w * h, L = new Float32Array(N), pt = new Float32Array(N), ss = (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t); };
-  const cr = new Float32Array(warm ? N : 0), cb = new Float32Array(warm ? N : 0), cw = new Float32Array(warm ? N : 0);
-  for (let i = 0, k = 0; k < N; i += 4, k++) { const r = p[i] / 255, g = p[i + 1] / 255, b = p[i + 2] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = L[k] = .299 * r + .587 * g + .114 * b, S = mx > .06 ? (mx - mn) / mx : 0;
-    const gild = r >= g && g > b && (g - b) > (r - g) * .45;   // оттенок позолоты
-    pt[k] = ss(.22, .45, S) * ss(.10, .22, mx) * ss(.06, .15, mx - mn) * (gild ? (warm ? 0 : ss(.18, .4, mx)) : 1);
-    if (warm && p[i + 3] > 128 && l > .3 && pt[k] < .3) { cr[k] = r / l; cb[k] = b / l; cw[k] = 1; } }
-  if (ta) {   // тантал: центр цветной и тёмный на самом деле — чёрное рядом с цветным там не трогаем
-    const near = boxBlur(boxBlur(Float32Array.from(pt), w, h, Math.round(w / 12)), w, h, Math.round(w / 20)); for (let k = 0; k < N; k++) if (Math.hypot(k % w - w / 2, (k / w | 0) - h / 2) < w * .34) pt[k] = Math.max(pt[k], ss(.06, .2, near[k]) * (1 - ss(.3, .55, L[k]))); }
-  if (warm) { const R = Math.round(w / 14); boxBlur(cr, w, h, R); boxBlur(cb, w, h, R); boxBlur(cw, w, h, R); }
-  const Lb = boxBlur(Float32Array.from(L), w, h, 1), alb = sx.createImageData(w, h), orm = sx.createImageData(w, h), bmp = sx.createImageData(w, h), sm = new Float32Array(N), hg = new Float32Array(N);
-  for (let k = 0; k < N; k++) sm[k] = (1 - ss(.12, .5, Lb[k])) * (1 - pt[k]); const wide = boxBlur(Float32Array.from(sm), w, h, Math.max(2, Math.round(w / 90))); boxBlur(sm, w, h, 1);   // wide — ровное поле, а не тонкая тень рисунка
-  for (let i = 0, k = 0; k < N; i += 4, k++) { const l = L[k], q = pt[k], t0 = .30 + .40 * ss(.45, .95, wide[k]), t = t0 + (.97 - t0) * Math.pow(l, .75);
-    let R = 1, B = 1; if (warm) { const c = cw[k] > .02 ? cw[k] : 0; R = c ? cr[k] / c : 1.12; B = c ? cb[k] / c : .6; } const G = (1 - .299 * R - .114 * B) / .587, u = ss(.12, .4, l) * .8, il = 1 / Math.max(l, .05);
-    [R, G, B].forEach((m, c) => { const own = Math.min(1.5, p[i + c] / 255 * il), tint = m * (1 - u) + own * u; alb.data[i + c] = Math.min(255, (t * tint * (1 - q) + p[i + c] / 255 * q) * 255); }); alb.data[i + 3] = p[i + 3];
-    orm.data[i] = 255; orm.data[i + 1] = (q * .36 + (1 - q) * (.33 - .18 * sm[k])) * 255; orm.data[i + 2] = (1 - q * .75) * .92 * 255; orm.data[i + 3] = 255;
-    hg[k] = .2 + .8 * (.2 + Math.max(0, l - .2) * ss(.12, .42, l)); }
-  boxBlur(hg, w, h, 1); for (let i = 0, k = 0; k < N; i += 4, k++) { bmp.data[i] = bmp.data[i + 1] = bmp.data[i + 2] = hg[k] * 255; bmp.data[i + 3] = 255; }
+  const P = sx.getImageData(0, 0, w, h), p = P.data, N = w * h, F = () => new Float32Array(N), ss = (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t); }, R = f => Math.max(1, Math.round(w * f)), blur = (a, r) => boxBlur(Float32Array.from(a), w, h, r);
+  const L = F(), pt = F(), gi = F(), inn = F(), all = kind === 'gold'; let inside = 0;
+  for (let i = 0, k = 0; k < N; i += 4, k++) { if (p[i + 3] <= 128) continue; inn[k] = 1; inside++;
+    const r = p[i] / 255, g = p[i + 1] / 255, b = p[i + 2] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), S = mx > .06 ? (mx - mn) / mx : 0; L[k] = .299 * r + .587 * g + .114 * b;
+    if (all) { gi[k] = 1; continue; }
+    if (r >= g && g > b && (g - b) > (r - g) * .45) gi[k] = kind === 'mix' ? ss(.16, .28, S) * ss(.12, .25, mx) : ss(.28, .42, S) * ss(.18, .35, mx);
+    else pt[k] = ss(.13, .34, S) * ss(.10, .22, mx) * ss(.05, .13, mx - mn); }
+  if (!inside) return null;
+  // тёмные тени внутри позолоты и эмали относим к ним же, одиночные цветные точки на серебре — к серебру
+  if (!all) { const maj = (a, r) => { const m = blur(a, r), n = blur(inn, r); for (let k = 0; k < N; k++) { const v = m[k] / Math.max(n[k], .01); a[k] = inn[k] ? Math.max(ss(.42, .62, v), a[k] * ss(.12, .3, v)) : 0; } }; maj(gi, R(1 / 70)); maj(pt, R(1 / 90));
+    if (ta) { const near = boxBlur(blur(pt, R(1 / 12)), w, h, R(1 / 20)); for (let k = 0; k < N; k++) if (Math.hypot(k % w - w / 2, (k / w | 0) - h / 2) < w * .34) pt[k] = Math.max(pt[k], ss(.06, .2, near[k]) * (1 - ss(.3, .55, L[k]))); }
+    // светлые блики, со всех сторон окружённые позолотой, — тоже позолота
+    const vs = new Uint8Array(N), sk = new Int32Array(N); for (let s = 0; s < N; s++) { if (vs[s] || gi[s] > .5 || pt[s] > .3) continue; let n = 0, a = 0, rim = 0, out = 0; sk[n++] = s; vs[s] = 1;
+      while (a < n) { const k = sk[a++]; for (const q of [k - 1, k + 1, k - w, k + w]) { if (q < 0 || q >= N || !inn[q]) { out++; continue; } if (gi[q] > .5) rim++; else if (pt[q] > .3) out++; else if (!vs[q]) { vs[q] = 1; sk[n++] = q; } } }
+      if (n < N * .003 && rim > out * 12) for (let c = 0; c < n; c++) gi[sk[c]] = 1; }
+    for (let k = 0; k < N; k++) gi[k] *= 1 - pt[k]; }
+  // Поле: от чёрных участков по гладкой поверхности, в том числе туда, где на снимке оно засвечено
+  const Lb = blur(L, 1), fl = new Uint8Array(N), st = new Int32Array(N), lim = 16 / Math.max(w, 256) * 8, minA = inside * .002;
+  const dv = F(); for (let k = 0; k < N; k++) if (k > 3 * w && k < N - 3 * w) dv[k] = Math.abs(2 * Lb[k] - Lb[k + 3] - Lb[k - 3]) + Math.abs(2 * Lb[k] - Lb[k + 3 * w] - Lb[k - 3 * w]); boxBlur(dv, w, h, R(1 / 170));   // изгиб яркости: у рисунка он есть, у плавного света — нет
+  const same = (k, q) => Math.abs(gi[k] - gi[q]) < .3, smooth = k => { const X = k % w; if (X < 3 || X > w - 4 || k < 3 * w || k >= N - 3 * w || !inn[k] || pt[k] > .3 || Lb[k] > .2 && dv[k] > .05) return false;
+    return Math.abs(Lb[k + 2] - Lb[k - 2]) + Math.abs(Lb[k + 2 * w] - Lb[k - 2 * w]) < lim * 1.1; };
+  for (let s = 0; s < N; s++) { if (fl[s] || Lb[s] > .13 || !smooth(s)) continue; let n = 0, a = 0; st[n++] = s; fl[s] = 1;
+    while (a < n) { const k = st[a++]; for (const q of [k - 1, k + 1, k - w, k + w]) if (!fl[q] && same(k, q) && smooth(q)) { fl[q] = 1; st[n++] = q; } }
+    if (n < minA) for (let c = 0; c < n; c++) fl[st[c]] = 2; }
+  // узкие «протечки» внутрь рисунка убираем: поле — это широкие места и всё, что к ним вплотную
+  const f1 = F(); for (let k = 0; k < N; k++) f1[k] = fl[k] === 1 ? 1 : 0;
+  const core = blur(f1, R(1 / 170)); for (let k = 0; k < N; k++) core[k] = core[k] > .93 ? 1 : 0; boxBlur(core, w, h, R(1 / 120)); for (let k = 0; k < N; k++) if (core[k] < .02) f1[k] = 0;
+  const hole = Math.max(4, N * .00008), v = new Uint8Array(N); for (let s = 0; s < N; s++) { if (v[s] || f1[s] || !inn[s]) continue; let n = 0, a = 0; st[n++] = s; v[s] = 1;
+    while (a < n) { const k = st[a++]; for (const q of [k - 1, k + 1, k - w, k + w]) if (q >= 0 && q < N && !v[q] && !f1[q]) { v[q] = 1; st[n++] = q; } } if (n < hole) for (let c = 0; c < n; c++) f1[st[c]] = 1; }
+  boxBlur(f1, w, h, 1);
+  // Рельеф — только местные детали: яркость относительно соседей в двух масштабах. Ступеньки между полем и рисунком нет,
+  // поэтому граница найденного поля нигде не видна; маска поля лишь гасит на нём шум и отблески.
+  boxBlur(f1, w, h, 1); const mean = r => { const a = boxBlur(blur(L, r), w, h, r), b = boxBlur(blur(inn, r), w, h, r); for (let k = 0; k < N; k++) a[k] /= Math.max(b[k], .02); return a; }, mA = mean(R(1 / 34)), mB = mean(R(1 / 110)), H = F();
+  for (let k = 0; k < N; k++) { if (!inn[k]) { H[k] = .45; continue; } const n = .30 + .70 * mA[k], c = (v, m) => m * Math.tanh(v / m), d = c((L[k] - mA[k]) / n, .42) * .42 + c((L[k] - mB[k]) / n, .3) * .55, q = Math.abs(d); H[k] = .45 + (1 - .92 * f1[k]) * d * ss(.004, .03, q); }
+  boxBlur(H, w, h, 1); const occ = blur(H, R(1 / 130));
+  const cr = F(), cg = F(), cb = F(), cw = F(); let ar = 0, ag = 0, ab = 0, an = 0;
+  for (let i = 0, k = 0; k < N; i += 4, k++) if (gi[k] > .5 && L[k] > .25) { cr[k] = p[i]; cg[k] = p[i + 1]; cb[k] = p[i + 2]; cw[k] = 1; ar += p[i]; ag += p[i + 1]; ab += p[i + 2]; an++; }
+  if (an && !all) { const r = R(1 / 30); [cr, cg, cb, cw].forEach(a => boxBlur(a, w, h, r)); }
+  if (all) { const q = an ? 1 / ar : 0; ar = 236; ag = q ? Math.min(205, Math.max(186, ag * q * 236)) : 196; ab = q ? Math.min(132, Math.max(98, ab * q * 236)) : 112; } else if (an) { ar /= an; ag /= an; ab /= an; }
+  const alb = sx.createImageData(w, h), orm = sx.createImageData(w, h), bmp = sx.createImageData(w, h);
+  for (let i = 0, k = 0; k < N; i += 4, k++) { const g = gi[k], q = pt[k], ao = Math.max(.3, Math.min(1.06, 1 - 4.2 * Math.max(0, occ[k] - H[k]) + .5 * Math.max(0, H[k] - occ[k])));
+    let G = [ar, ag, ab]; if (!all && g > .02 && cw[k] > .01) { const c = 1 / cw[k], r = cr[k] * c, y = cg[k] * c, b = cb[k] * c, m = Math.max(r, y, b), up = (110 + .55 * m) / m; G = [r * up, y * up, b * up]; }
+    const Sv = [232, 233, 235]; for (let c = 0; c < 3; c++) alb.data[i + c] = Math.min(255, ((Sv[c] * (1 - g) + G[c] * g) * ao) * (1 - q) + p[i + c] * q); alb.data[i + 3] = p[i + 3];
+    orm.data[i] = 255; orm.data[i + 1] = (q * .36 + (1 - q) * (.13 + .07 * (1 - f1[k]))) * 255; orm.data[i + 2] = (1 - q * .75) * .96 * 255; orm.data[i + 3] = 255;
+    bmp.data[i] = bmp.data[i + 1] = bmp.data[i + 2] = H[k] * 255; bmp.data[i + 3] = 255; }
   const out = d => { const c = mk(); c.getContext('2d').putImageData(d, 0, 0); return c; }; return { albedo: out(alb), orm: out(orm), bump: out(bmp) };
 }
 // Качество снимка (измерено по ширине краёв рисунка): 0 — чёткий, 1 — средний, 2 — мыльный. Чем хуже фото, тем скромнее показ:
@@ -2403,9 +2432,9 @@ function faceMat(coin, side, K) {
       for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200 && d[i] > 70) { R += d[i]; B += d[i + 2]; }
       const k = Math.min(1, Math.max(0, (.55 - (R ? 1 - B / R : 1)) / .2)); mat.color.setRGB(1, 1 - .07 * k, 1 - .24 * k); } catch (e) {}
     if (coin.country === 'kz') try {
-      const m = silverMaps(tt.image, /^(au|золото|северное|латун|никелевая латун|нибрасс|алюминиевая бронза)/i.test(coin.metal || ''), /Ta|тантал/i.test(coin.metal || '')); if (!m || !mat.map) return;
+      const M = coin.metal || '', m = metalMaps(tt.image, /^(au|золото)/i.test(M) ? 'gold' : /латун|нибрасс|бронз|северное/i.test(M) ? 'mix' : 'silver', /\bTa\b|тантал/i.test(M)); if (!m || !mat.map) return;
       const ct = (c, srgb) => { const x = new THREE.CanvasTexture(c); if (srgb) x.colorSpace = THREE.SRGBColorSpace; x.anisotropy = an; return x; }, old = mat.map, o = ct(m.orm);
-      mat.map = ct(m.albedo, 1); mat.bumpMap = ct(m.bump); mat.roughnessMap = mat.metalnessMap = o; mat.metalness = mat.roughness = 1; mat.envMap = studioEnv(true); mat.envMapIntensity = 1; mat.bumpScale = bumpScale * 1.5; mat.needsUpdate = true; old.dispose(); return;
+      mat.map = ct(m.albedo, 1); mat.bumpMap = ct(m.bump); mat.roughnessMap = mat.metalnessMap = o; mat.metalness = mat.roughness = 1; mat.envMap = studioEnv(true); mat.envMapIntensity = 1; mat.bumpScale = bumpScale * 1.7; mat.color.setRGB(1, 1, 1); mat.needsUpdate = true; old.dispose(); return;
     } catch (e) {}
     if (q === 2) return;   // мыльный снимок: спокойный матовый вид без зеркала
     if (NO_MIRROR.test((coin.quality || '') + ' ' + (coin.metal || ''))) return;
