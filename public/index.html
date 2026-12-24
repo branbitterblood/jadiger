@@ -2237,28 +2237,7 @@ function studioEnv() { if (_studioEnv) return _studioEnv; const s = new THREE.Sc
     fragmentShader: 'uniform vec3 c;varying vec2 q;void main(){vec2 a=abs(q);gl_FragColor=vec4(c,smoothstep(1.,.55,a.x)*smoothstep(1.,.55,a.y));}' })); m.position.set(x, y, z); m.lookAt(0, 0, 0); s.add(m); };
   box(14, 7, -3, 10, 7, 7, 0xfff6e8); box(4, 15, -12, 2, 5, 5.5, 0xffefd8); box(3, 14, 12, 1, 3, 4.5, 0xe3ecff); box(16, 2.2, 0, -7, 8, 1.6, 0xffffff);
   _studioEnv = pmrem.fromScene(s, .025).texture; s.traverse(o => { if (o.geometry) { o.geometry.dispose(); o.material.dispose(); } }); return _studioEnv; }
-// ---- опора: тень под монетой и слабое отражение. Отражение — те же детали, перевёрнутые относительно пола ----
-const FL = { y: { value: -1 }, k: { value: 1 } }, mirror = new THREE.Group(), mirrorIn = new THREE.Group(); mirror.scale.y = -1; mirror.add(mirrorIn); scene.add(mirror);
-const FU = { k: { value: 1 }, t: { value: 0 }, w: { value: 1 }, fw: { value: 0 }, th: { value: 0 } };
-const floor = new THREE.Mesh(new THREE.PlaneGeometry(9, 9), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: FU, vertexShader: 'varying vec2 q;void main(){q=(uv-.5)*9.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-  // w — полуширина монеты, fw — какая доля низа прямая (0 у круга), t — наклон, th — добавка толщины у брусков
-  fragmentShader: `uniform float k,t,w,fw,th;varying vec2 q;void main(){
-    float x=max(0.,abs(q.x)/w-fw)/(1.-fw), z=-q.y+t, h=1.-sqrt(max(0.,1.-min(x*x,1.)));
-    float a=exp(-pow(abs(z)/(.095+th+h*.42),2.))*(1.-smoothstep(.55,1.15,x))/(1.+h*3.2)*.62, c=exp(-pow(z/(.055+th),2.))*exp(-pow(x/.2,2.))*.4;
-    float u=abs(t), b=u*.6*exp(-pow(q.x*q.x/(w*w*1.1)+q.y*q.y/(u*u*1.1+.02),2.));
-    float s=k*clamp(max(a+c,b),0.,.92), r=length(q*vec2(.62,.8)), g=.34*exp(-r*r);   // g — мягкое пятно света на столе
-    float A=s+g*(1.-s); gl_FragColor=vec4(vec3(.22,.263,.353)*g*(1.-s)/max(A,.001),A); }` }));
-floor.rotation.x = -Math.PI / 2; floor.renderOrder = 2; const floorG = new THREE.Group(); floorG.add(floor); floorG.visible = false; scene.add(floorG);
-function onFloor(m) { const old = m.onBeforeCompile, key = m.customProgramCacheKey(); m.transparent = true;
-  m.onBeforeCompile = (s, r) => { old.call(m, s, r); s.uniforms.uFy = FL.y; s.uniforms.uFk = FL.k;
-    s.vertexShader = 'varying float vWy;\n' + s.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\nvWy = (modelMatrix * vec4(transformed, 1.)).y;');
-    s.fragmentShader = 'varying float vWy;uniform float uFy,uFk;\n' + s.fragmentShader.replace('#include <opaque_fragment>', '#include <opaque_fragment>\ngl_FragColor.a = vWy < uFy - uFk * .002 ? .3 * exp((vWy - uFy) / uFk * 3.8) : 1.;'); };
-  m.customProgramCacheKey = () => key + 'fl'; return m; }
-let stand = { r: 1, h: .06 };   // от центра до низа монеты и половина толщины
-function putOnFloor(K, r, h, w, fw = 0, th = 0) { stand = { r, h }; FL.k.value = K; FL.y.value = -r; FU.w.value = w / K; FU.fw.value = fw; FU.th.value = th / K; floorG.scale.setScalar(K); floorG.position.y = -r + K * .001; mirror.position.y = -2 * r; floorG.visible = true;
-  const seen = new Set(); coinGroup.children.forEach(o => { if (!seen.has(o.material)) { seen.add(o.material); if (!o.material.userData.fl) { o.material.userData.fl = 1; onFloor(o.material); } } o.renderOrder = 4;
-    const q = new THREE.Mesh(o.geometry, o.material); q.position.copy(o.position); q.quaternion.copy(o.quaternion); q.renderOrder = 1; mirrorIn.add(q); }); }
-function clearCoin() { coinGroup.children.slice().forEach(ch => { dispose(ch); coinGroup.remove(ch); }); mirrorIn.clear(); floorG.visible = false; }
+function clearCoin() { coinGroup.children.slice().forEach(ch => { dispose(ch); coinGroup.remove(ch); }); }
 // ---- край монеты: приподнятый ободок со скруглением к ребру. [доля радиуса, высота] ----
 const RIM = [[0, 0], [.3, 0], [.6, 0], [.8, 0], [.9, 0], [.935, 0], [.945, .002], [.954, .008], [.962, .013], [.97, .0155], [.978, .0155], [.985, .012], [.9905, .005], [.995, -.004], [.998, -.013], [1, -.024]];
 const rimSl = j => { const a = RIM[Math.max(0, j - 1)], b = RIM[Math.min(RIM.length - 1, j + 1)]; return (b[1] - a[1]) / (b[0] - a[0]); };
@@ -2407,7 +2386,7 @@ function faceMat(coin, side, K) {
       // отражение лака как у полированного металла, а не как у пластика (4 %)
       const f0 = /au|золот/i.test(coin.metal) ? '.5, .36, .14' : '.42';
       mat.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace('#include <lights_physical_fragment>', '#include <lights_physical_fragment>\nmaterial.clearcoatF0 = vec3(' + f0 + '); material.clearcoatF90 = .6;'); }; mat.customProgramCacheKey = () => 'coat' + f0;
-      mat.metalness = 1; mat.roughness = 1; onFloor(mat); mat.needsUpdate = true; old.dispose();
+      mat.metalness = 1; mat.roughness = 1; mat.needsUpdate = true; old.dispose();
     } catch (e) {}
   });
   t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = an; mat.map = mat.bumpMap = t; return mat;
@@ -2500,9 +2479,6 @@ function buildShaped(coin, sh) {
   (sh.h || []).forEach(([cx, cy, r]) => coinGroup.add(new THREE.Mesh(wallGeo(Array.from({ length: 64 }, (_, k) => [(cx - .5) * W + r * W * Math.cos(k * Math.PI / 32), (.5 - cy) * H + r * W * Math.sin(k * Math.PI / 32)]), T, true), edgeMat))); // стенки отверстий
   const asp = Math.min(1, (canvas.clientWidth / canvas.clientHeight) || 1); // узкий экран телефона: широкая монета должна влезть по ширине
   baseZ = camZ = Math.max(H, W / asp) / 2 * 4.3; // камера по размеру этой монеты (раньше оставалась от предыдущей)
-  // низ монеты и ширина его прямой части — для тени
-  const pb = pts(sh.b), lo = -Math.min(...pb.map(q => q[1])), xs = pb.filter(q => q[1] < -lo + H * .012).map(q => Math.abs(q[0]));
-  putOnFloor(Math.max(W, H) / 2, lo, T / 2, W / 2, oval ? 0 : Math.min(.9, Math.max(0, ...xs) / (W / 2) * .95));
 }
 // объёмные монеты (слиток, куб, цилиндр): настоящие грани; текстуры a/b — атласы развёрток граней, uv = [u0, v0, u1, v1] от левого верхнего угла
 function buildObject(coin, o) {
@@ -2539,7 +2515,6 @@ function buildObject(coin, o) {
   }
   const asp = Math.min(1, (canvas.clientWidth / canvas.clientHeight) || 1);
   baseZ = camZ = Math.max(span[1], span[0] / asp, span[2] * .8) / 2 * 4.9;
-  putOnFloor(Math.max(span[0], span[1]) / 2, span[1] / 2, span[2] / 2, span[0] / 2, o.t === 'box' ? .9 : 0, span[2] / 2);
 }
 function buildCoin(coin) {
   clearCoin();
@@ -2551,7 +2526,7 @@ function buildCoin(coin) {
   const b = new THREE.Mesh(f.geometry.clone(), faceMat(coin, 'rev', R)); b.rotation.y = Math.PI; b.position.z = -T / 2;
   // насечка условная: какое ребро у монеты на самом деле, в каталоге не указано
   const e = new THREE.Mesh(reedGeo(R, T / 2 - .024 * R), new THREE.MeshStandardMaterial({ color: EDGE(coin.metal), metalness: 1, roughness: .27, envMapIntensity: 1.2 }));
-  coinGroup.add(f, b, e); baseZ = camZ = R * 4.3; putOnFloor(R, R, T / 2, R);
+  coinGroup.add(f, b, e); baseZ = camZ = R * 4.3;
 }
 let rotY = -.5, rotX = .12, velY = 0, velX = 0, auto = true, dragging = false, lx = 0, ly = 0, anim = null, flip = null, running = false;
 canvas.addEventListener('pointerdown', e => { dragging = true; anim = null; lx = e.clientX; ly = e.clientY; canvas.setPointerCapture(e.pointerId); });
@@ -2573,12 +2548,9 @@ function tick(now) {
   else if (!dragging) { if (auto) rotY += dt * .6; rotY += velY; rotX = THREE.MathUtils.clamp(rotX + velX, -1.2, 1.2); velY *= .92; velX *= .92; if (!auto) rotX += -rotX * .02; }
   let fx = 0, lift = 0;
   if (flip) { const p = Math.min((now - flip.t0) / flip.dur, 1); fx = ease(p) * flip.turns * Math.PI * 2; lift = Math.sin(p * Math.PI) * baseZ * .15; if (p >= 1) { flip = null; fx = 0; lift = 0; } }
-  // монета опирается на стол: при наклоне центр опускается; при подбрасывании — летит
-  const tl = rotX + fx, low = Math.abs(Math.cos(tl)) * stand.r + Math.abs(Math.sin(tl)) * stand.h, y = (flip ? 0 : low - stand.r) + lift;
-  coinGroup.rotation.set(tl, rotY, 0, 'YXZ'); coinGroup.position.y = mirrorIn.position.y = y; mirrorIn.rotation.copy(coinGroup.rotation);
-  floorG.rotation.y = rotY; FU.t.value = Math.sin(flip ? rotX : tl) * stand.r / FL.k.value; FU.k.value = 1 / (1 + 5 * lift / FL.k.value);
+  coinGroup.rotation.set(rotX + fx, rotY, 0, 'YXZ'); coinGroup.position.y = lift;
   const w = canvas.clientWidth, h = canvas.clientHeight, fit = (w < h ? 1.35 * h / w : 1) * (w < 700 ? 1.3 : 1);
-  camera.position.z += (camZ * fit - camera.position.z) * .15; camera.position.y = camera.position.z * .13; camera.lookAt(0, -.08 * FL.k.value * Math.min(1, camZ / baseZ), 0); renderer.render(scene, camera); requestAnimationFrame(tick);
+  camera.position.z += (camZ * fit - camera.position.z) * .15; renderer.render(scene, camera); requestAnimationFrame(tick);
 }
 
 /* ================= coin modal & my copy ================= */
