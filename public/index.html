@@ -601,7 +601,7 @@ const I18N_DATA = window.JADIGER_I18N || { t: {}, s: {}, o: {} }, KK_EXACT = {
 "Аверс": "Аверс",
 "Реверс": "Реверс",
 "Подбросить": "Лақтыру",
-"Снимок этой монеты нечёткий, поэтому она показана без рельефа. Ищем фото лучше.": "Бұл монетаның суреті анық емес, сондықтан ол бедерсіз көрсетілген. Жақсырақ фото іздеп жүрміз.",
+"Снимок этой монеты нечёткий. Ищем фото лучше.": "Бұл монетаның суреті анық емес. Жақсырақ фото іздеп жүрміз.",
 "Авто": "Авто",
 "Свет": "Жарық",
 "Поделиться ссылкой на монету": "Монетаның сілтемесімен бөлісу",
@@ -1004,7 +1004,7 @@ const I18N_EN = {
     'Недрагоценные': 'Base metal', 'Серебро': 'Silver', 'Золото': 'Gold', 'Платина и палладий': 'Platinum & palladium', 'Источники данных': 'Data sources', 'база Банка России': 'Bank of Russia database', 'медно-никелевый сплав': 'copper-nickel', 'золото + серебро': 'gold + silver', 'сталь': 'steel', 'платина': 'platinum', 'палладий': 'palladium', 'золото': 'gold', 'новость о выпуске': 'issue announcement', 'сталь с мельхиоровым покрытием': 'cupronickel-clad steel', 'алюминиевая бронза': 'aluminium bronze', 'латунь': 'brass', 'мельхиор, позолота': 'cupronickel, gold-plated', 'мельхиор, посеребрение': 'cupronickel, silver-plated', 'сталь с никелевым покрытием': 'nickel-clad steel', 'СССР': 'USSR', 'биметалл': 'bimetallic', 'Каталог Википедии': 'Wikipedia catalog', 'серебро': 'silver', 'золото': 'gold', 'недрагоценные': 'base metal',
     'Выпуск': 'Issued', 'Номинал': 'Denomination', 'Металл': 'Metal', 'Вес / ⌀': 'Weight / ⌀', 'Вес / форма': 'Weight / shape', 'Тираж': 'Mintage', 'фото': 'photo', 'макет': 'mock-up', 'фото аналога': 'similar coin photo',
     'Добавить ещё': 'Add one more', 'Убрать одну': 'Remove one', 'В вишлист': 'Add to wishlist', 'Убрать из вишлиста': 'Remove from wishlist',
-    'Тяните — вращать · колесо — масштаб': 'Drag to rotate · scroll to zoom', 'Аверс': 'Obverse', 'Реверс': 'Reverse', 'Подбросить': 'Flip', 'Снимок этой монеты нечёткий, поэтому она показана без рельефа. Ищем фото лучше.': 'The photo of this coin is blurry, so it is shown without relief. We are looking for a better one.', 'Авто': 'Auto', 'Свет': 'Light',
+    'Тяните — вращать · колесо — масштаб': 'Drag to rotate · scroll to zoom', 'Аверс': 'Obverse', 'Реверс': 'Reverse', 'Подбросить': 'Flip', 'Снимок этой монеты нечёткий. Ищем фото лучше.': 'The photo of this coin is blurry. We are looking for a better one.', 'Авто': 'Auto', 'Свет': 'Light',
     'Поделиться ссылкой на монету': 'Share a link to this coin', 'Поделиться': 'Share', 'Ссылка скопирована': 'Link copied', 'Мой экземпляр': 'My copy', 'Состояние': 'Condition', 'Количество': 'Quantity',
     'Где приобретена': 'Where bought', 'магазин Нацбанка, обмен…': 'central bank shop, trade…', 'Дата покупки': 'Purchase date', 'Заметка': 'Note', 'В капсуле, коробка и сертификат есть…': 'In capsule, with box and certificate…',
     'нет фото': 'no photo', 'Фото моего экземпляра': 'Photo of my copy', 'Загрузить': 'Upload', 'Удалить': 'Delete', 'Предыдущая': 'Previous', 'Следующая': 'Next', 'Сохранено': 'Saved',
@@ -2207,17 +2207,10 @@ const $ = id => document.getElementById(id);
 /* ================= 3D viewer ================= */
 const canvas = $('c'), stage = $('stage'), modal = $('modal');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping;
-const scene = new THREE.Scene(); const pmrem = new THREE.PMREMGenerator(renderer);
-// карта окружения считается при первом открытии монеты, а не при загрузке страницы
-const ensureEnv = () => { if (!scene.environment) scene.environment = studioEnv(); };
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 2000); // дальняя плоскость с запасом: крупные монеты (160 мм) иначе обрезались при повороте
-scene.add(new THREE.AmbientLight(0xffffff, 0.35));
-const key = new THREE.DirectionalLight(0xfff4e0, 1.5); scene.add(key);
-const back = new THREE.DirectionalLight(0xbfd2ff, 0.6); back.position.set(-3, -2, -4); scene.add(back);
-const setLight = d => { const a = d * Math.PI / 180; key.position.set(Math.sin(a) * 4, 2.6, Math.cos(a) * 4); };
 $('condQ').addEventListener('click', e => { e.preventDefault(); $('condHelp').hidden = !$('condHelp').hidden; });
-setLight(-40);   // свет фиксированный, ползунок убран
 const EDGE_K = 0.065; // толщина = 6,5% диаметра (медиана по каталогу)
 const DENS = m => /au/i.test(m) ? 19.3 : /ag/i.test(m) ? 10.4 : /тантал/i.test(m) ? 16.6 : /нибрасс/i.test(m) ? 8.5 : 8.8;
 const isGold = m => /au|золото/i.test(m) && !/ag|серебр|северное/i.test(m);
@@ -2228,17 +2221,6 @@ function faceTexture(coin, side) {
   if (coin.photo && fullCache[coin.id]) { const t = texLoader.load(fullCache[coin.id][side === 'obv' ? 0 : 1]); t.colorSpace = THREE.SRGBColorSpace; return t; }
   const cv = document.createElement('canvas'); cv.width = cv.height = 1024; drawFace(cv, coin, side); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t;
 }
-// ---- зеркальное поле пруф-монет: карты материала из одного фото (поле / матовый рельеф / цветная печать) ----
-// студийный свет: мягкие лампы сверху и по бокам, перед монетой темно — зеркальное поле остаётся чёрным, а блики скользят при повороте
-let _studioEnv = null;
-let _silverEnv = null;
-function studioEnv(silver) { if (silver ? _silverEnv : _studioEnv) return silver ? _silverEnv : _studioEnv; const s = new THREE.Scene(), VS = 'varying vec3 d;varying vec2 q;void main(){d=position;q=uv*2.-1.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}';
-  s.add(new THREE.Mesh(new THREE.SphereGeometry(40, 32, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, vertexShader: VS, fragmentShader: 'varying vec3 d;void main(){vec3 n=normalize(d);' + (silver ? 'float v=n.y+n.x*.45,f=smoothstep(-.34,.30,v),e=smoothstep(.45,.95,v);vec3 c=mix(vec3(.07,.075,.09),vec3(1.05,1.05,1.06),f)*(1.-.62*e);c*=1.-.2*exp(-pow((v+.10)/.07,2.));gl_FragColor=vec4(c,1.);' : 'gl_FragColor=vec4(mix(vec3(.018,.02,.026),vec3(.26,.27,.29),smoothstep(.02,1.,n.y)),1.);') + '}' })));
-  const box = (w, h, x, y, z, i, c) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.ShaderMaterial({ side: THREE.DoubleSide, transparent: true, uniforms: { c: { value: new THREE.Color(c).multiplyScalar(i) } }, vertexShader: VS,
-    fragmentShader: 'uniform vec3 c;varying vec2 q;void main(){vec2 a=abs(q);gl_FragColor=vec4(c,smoothstep(1.,.55,a.x)*smoothstep(1.,.55,a.y));}' })); m.position.set(x, y, z); m.lookAt(0, 0, 0); s.add(m); };
-  if (silver) { box(12, 6, -3, 10, 7, 5, 0xfffaf2); box(3, 15, -11, 2, 6, 4.5, 0xfff7ea); box(2.5, 14, 11, 1, 5, 4, 0xeef3ff); }
-  else { box(14, 7, -3, 10, 7, 7, 0xfff6e8); box(4, 15, -12, 2, 5, 5.5, 0xffefd8); box(3, 14, 12, 1, 3, 4.5, 0xe3ecff); box(16, 2.2, 0, -7, 8, 1.6, 0xffffff); }
-  const tex = pmrem.fromScene(s, .025).texture; if (silver) _silverEnv = tex; else _studioEnv = tex; s.traverse(o => { if (o.geometry) { o.geometry.dispose(); o.material.dispose(); } }); return tex; }
 function clearCoin() { coinGroup.children.slice().forEach(ch => { dispose(ch); coinGroup.remove(ch); }); }
 // ---- край монеты: приподнятый ободок со скруглением к ребру. [доля радиуса, высота] ----
 const RIM = [[0, 0], [.3, 0], [.6, 0], [.8, 0], [.9, 0], [.935, 0], [.945, .002], [.954, .008], [.962, .013], [.97, .0155], [.978, .0155], [.985, .012], [.9905, .005], [.995, -.004], [.998, -.013], [1, -.024]];
@@ -2271,187 +2253,19 @@ function rimShaped(P, K, W, H, holes) {
     J.forEach((j, m) => { const s = m ? rimSl(j) : 0, l = Math.hypot(1, s), z = RIM[j][1] * K, a = at(i, j), c = at(i2, j); put(a[0], a[1], z, [-s * na[0] / l, -s * na[1] / l, 1 / l]); put(c[0], c[1], z, [-s * nc[0] / l, -s * nc[1] / l, 1 / l]);
       if (m) { const u = o + m * 2; ix.push(u - 2, u, u + 1, u - 2, u + 1, u - 1); } }); }
   return meshGeo(p, no, uv, ix); }
-function boxBlur(a, w, h, r) { const b = new Float32Array(a.length), n = 2 * r + 1;
-  for (let y = 0; y < h; y++) { let s = 0; const o = y * w; for (let x = -r; x <= r; x++) s += a[o + Math.min(w - 1, Math.max(0, x))];
-    for (let x = 0; x < w; x++) { b[o + x] = s / n; s += a[o + Math.min(w - 1, x + r + 1)] - a[o + Math.max(0, x - r)]; } }
-  for (let x = 0; x < w; x++) { let s = 0; for (let y = -r; y <= r; y++) s += b[Math.min(h - 1, Math.max(0, y)) * w + x];
-    for (let y = 0; y < h; y++) { a[y * w + x] = s / n; s += b[Math.min(h - 1, y + r + 1) * w + x] - b[Math.max(0, y - r) * w + x]; } }
-  return a; }
-// null — у стороны нет зеркального поля (не пруф, патина, мало тёмного): материал остаётся прежним
-function proofMaps(img, metal) {
-  const w = img.naturalWidth || img.width, h = img.naturalHeight || img.height; if (!w || !h || w * h > 1200 * 1200) return null;
-  const mk = () => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
-  const src = mk(), sx = src.getContext('2d', { willReadFrequently: true }); sx.drawImage(img, 0, 0);
-  const P = sx.getImageData(0, 0, w, h), p = P.data, N = w * h;
-  const ss = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
-  const L = new Float32Array(N), paint = new Float32Array(N), dark = new Float32Array(N), gold = /au|золот/i.test(metal);
-  const hist = new Uint32Array(256); let inside = 0;
-  for (let i = 0, k = 0; k < N; i += 4, k++) {
-    const r = p[i] / 255, g = p[i + 1] / 255, b = p[i + 2] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = .299 * r + .587 * g + .114 * b; L[k] = l;
-    const S = mx > .08 ? (mx - mn) / mx : 0; let hue = 0;
-    if (mx > mn) { hue = mx === r ? ((g - b) / (mx - mn)) % 6 : mx === g ? (b - r) / (mx - mn) + 2 : (r - g) / (mx - mn) + 4; hue = (hue * 60 + 360) % 360; }
-    const warm = hue > 18 && hue < 68;   // оттенок золота и меди — это металл, а не краска
-    paint[k] = ss(.30, .55, S) * (warm ? (gold ? 0 : mx < .35 ? .1 : .35) : 1) * ss(.12, .25, mx) * ss(.10, .20, mx - mn);   // коричневатый отблеск на чёрном поле — не краска
-    if (p[i + 3] > 128) { inside++; hist[Math.min(255, l * 256 | 0)]++; }
-  }
-  if (!inside) return null;
-  // «чёрный» у каждого фото свой: берём яркость самых тёмных 8 % монеты и отсчитываем пороги от неё
-  let blk = 0; for (let s = 0; blk < 255 && (s += hist[blk]) < inside * .08; blk++); blk /= 256;
-  if (blk > .2) return null; const lift = Math.max(0, blk - .05);
-  for (let k = 0; k < N; k++) if (p[k * 4 + 3] > 128) dark[k] = (1 - ss(.07 + lift, .22 + lift, L[k])) * (1 - paint[k]);
-  // Зеркало ищем заливкой: от чёрных участков по гладкой поверхности до границы рельефа. Так в поле попадают
-  // и серые отблески с фотографии, и узкие чёрные рамки, и чёрные буквы; мелкие тени рисунка остаются рельефом.
-  const Lb = boxBlur(Float32Array.from(L), w, h, 1), reg = new Uint8Array(N), stack = new Int32Array(N), r0 = Math.max(2, Math.round(w / 110));
-  const big = boxBlur(Float32Array.from(dark), w, h, r0), lim = 3.2 / Math.max(w, 256) * 5, minA = inside * .0012;
-  const ok = k => { if (p[k * 4 + 3] <= 128 || paint[k] > .4) return false; const l = Lb[k]; if (l < .15 + lift) return true; if (l > .46) return false;
-    const x = k % w; if (x < 2 || x > w - 3 || k < 2 * w || k >= N - 2 * w) return false;
-    return Math.abs(Lb[k + 2] - Lb[k - 2]) + Math.abs(Lb[k + 2 * w] - Lb[k - 2 * w]) < lim; };
-  for (let s = 0; s < N; s++) {
-    if (reg[s] || dark[s] < .55) continue;
-    let n = 0, a = 0, core = 0; stack[n++] = s; reg[s] = 1;
-    while (a < n) { const k = stack[a++], x = k % w; if (big[k] > .8) core++;
-      for (const q of [x > 0 ? k - 1 : -1, x < w - 1 ? k + 1 : -1, k - w, k + w]) if (q >= 0 && q < N && !reg[q] && ok(q)) { reg[q] = 1; stack[n++] = q; } }
-    if (n < minA || core < n * .04) for (let c = 0; c < n; c++) reg[stack[c]] = 2;   // мелкое пятно — тень, а не поле
-  }
-  // Та же заливка без предела яркости: если чёрное плавно продолжается в светлое, то поле на самом деле одинаковое,
-  // а чёрная часть — лишь свет на снимке. Половину поля зеркальной не делаем, материал остаётся прежним.
-  let area = 0, n = 0, lit = 0, nd = 0; const seen = Uint8Array.from(reg, v => v === 1 ? 1 : 0);
-  for (let k = 0; k < N; k++) { if (p[k * 4 + 3] > 128 && L[k] < .1) nd++; if (seen[k]) { area++; stack[n++] = k; } }
-  const smooth = k => { const x = k % w; if (x < 2 || x > w - 3 || k < 2 * w || k >= N - 2 * w || p[k * 4 + 3] <= 128 || paint[k] > .4) return false;
-    return Math.abs(Lb[k + 2] - Lb[k - 2]) + Math.abs(Lb[k + 2 * w] - Lb[k - 2 * w]) < lim * 4.2; };
-  for (let a = 0; a < n; a++) { const k = stack[a]; for (const q of [k - 1, k + 1, k - w, k + w]) if (q >= 0 && q < N && !seen[q] && smooth(q)) { seen[q] = 1; stack[n++] = q; } }
-  for (let a = area; a < n; a++) if (Lb[stack[a]] > .5) lit++;
-  if (area < inside * .1 || lit > area * (nd > inside * .16 ? .58 : .08)) return null;   // явно чёрному снимку верим больше
-  // небольшой засвеченный участок настоящего поля — тоже зеркало (только широкие места, не кромки рельефа)
-  if (n > area * 1.02 && n < area * 1.18 && lit < area * .2) {
-    const rw = Math.max(3, Math.round(w / 100)), core = new Float32Array(N); for (let k = 0; k < N; k++) core[k] = seen[k] ? 1 : 0;
-    boxBlur(core, w, h, rw); const wide = Float32Array.from(core, v => v > .97 ? 1 : 0); boxBlur(wide, w, h, rw);
-    for (let k = 0; k < N; k++) if (seen[k] && reg[k] !== 1 && wide[k] > 1e-3) reg[k] = 1;
-  }
-  // пылинки и шум внутри поля закрываем, чтобы зеркало было сплошным
-  const hole = Math.max(4, N * .00012);
-  for (let s = 0; s < N; s++) { if (reg[s] === 1 || reg[s] === 3) continue;
-    let m = 0, a = 0, open = false; stack[m++] = s; reg[s] = 3;
-    while (a < m) { const k = stack[a++], x = k % w; if (p[k * 4 + 3] <= 128 || paint[k] > .4 || Lb[k] > .5) open = true;
-      for (const q of [x > 0 ? k - 1 : -1, x < w - 1 ? k + 1 : -1, k - w, k + w]) if (q >= 0 && q < N && reg[q] !== 1 && reg[q] !== 3) { reg[q] = 3; stack[m++] = q; } }
-    if (!open && m < hole) for (let c = 0; c < m; c++) reg[stack[c]] = 1; }
-  // узкие щели между частями поля смыкаем: расширяем область и сужаем обратно
-  const bin = (f, r, thr) => { const a = new Float32Array(N); for (let k = 0; k < N; k++) a[k] = f(k) ? 1 : 0; boxBlur(a, w, h, r); return a.map(v => v > thr ? 1 : 0); };
-  const rc = Math.max(2, Math.round(w / 256)), grown = bin(k => reg[k] === 1, rc, 1e-3), shut = bin(k => grown[k], rc, .999);
-  const soft = new Float32Array(N); for (let k = 0; k < N; k++) soft[k] = reg[k] === 1 || shut[k] && Lb[k] < .42 && paint[k] < .4 && p[k * 4 + 3] > 128 ? 1 : 0;
-  boxBlur(soft, w, h, 1); boxBlur(soft, w, h, 1);
-  // Фото монеты сохраняем везде: зеркальность — отдельный прозрачный слой («лак») поверх него, поэтому ошибка в маске не стирает рисунок.
-  // flat — насколько место ровное: 1 на чистом поле, 0 на ткани, волосах, штриховке
-  const dev = new Float32Array(N); for (let k = 0; k < N; k++) dev[k] = Math.abs(L[k] - Lb[k]) + (k > 2 && k < N - 3 ? Math.abs(Lb[k + 2] - Lb[k - 2]) * .5 : 0);
-  boxBlur(dev, w, h, Math.max(2, Math.round(w / 170)));
-  const alb = sx.createImageData(w, h), orm = sx.createImageData(w, h), coat = sx.createImageData(w, h), hgt = new Float32Array(N); let nm = 0;
-  for (let i = 0, k = 0; k < N; i += 4, k++) {
-    const m = ss(.15, .85, soft[k]) * (1 - paint[k]), flat = 1 - ss(.012, .035, dev[k]), pt = paint[k]; if (m > .5) nm++;
-    // чёрное углубляем плавной кривой по яркости (одинаково на всей монете — без швов), ровное поле дополнительно выравниваем
-    const l = L[k], tone = 1 - .8 * (1 - ss(.05 + lift, .34 + lift, l)) * (1 - pt), even = 1 - .85 * m * flat, g = Math.min(tone, even);
-    for (let c = 0; c < 3; c++) alb.data[i + c] = p[i + c] * g; alb.data[i + 3] = p[i + 3];
-    orm.data[i] = 255; orm.data[i + 1] = (pt * .32 + (1 - pt) * (.62 - .22 * l)) * 255; orm.data[i + 2] = (1 - pt * .9) * .55 * 255; orm.data[i + 3] = 255;
-    const c = Math.max(m * (.35 + .65 * flat), dark[k] * .35); coat.data[i] = c * 255; coat.data[i + 1] = (.06 + .3 * (1 - flat)) * 255; coat.data[i + 3] = 255;
-    hgt[k] = .2 + .8 * l * (1 - m * flat);
-  }
-  if (nm / inside < .07) return null;
-  boxBlur(hgt, w, h, 1); const bmp = sx.createImageData(w, h);
-  for (let i = 0, k = 0; k < N; i += 4, k++) { bmp.data[i] = bmp.data[i + 1] = bmp.data[i + 2] = hgt[k] * 255; bmp.data[i + 3] = 255; }
-  const out = d => { const c = mk(); c.getContext('2d').putImageData(d, 0, 0); return c; };
-  return { albedo: out(alb), orm: out(orm), bump: out(bmp), coat: out(coat) };
-}
-// Казахстанские монеты: металл — однородный материал, а не фотография. Из снимка берём только рельеф и границы,
-// свет фотографа (тёмная и светлая половины поля, чёрное зеркало) отбрасываем. Серебро везде одного цвета и фактуры,
-// позолота — отдельный материал, эмаль и цветной тантал остаются с фото.
-// kind: 'gold' — вся монета золотая, 'mix' — есть латунь, иначе серебро; ta — танталовый центр
-function metalMaps(img, kind, ta) {
-  const w = img.naturalWidth || img.width, h = img.naturalHeight || img.height; if (!w || !h || w * h > 1200 * 1200) return null;
-  const mk = () => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; }, src = mk(), sx = src.getContext('2d', { willReadFrequently: true }); sx.drawImage(img, 0, 0);
-  const P = sx.getImageData(0, 0, w, h), p = P.data, N = w * h, F = () => new Float32Array(N), ss = (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t); }, R = f => Math.max(1, Math.round(w * f)), blur = (a, r) => boxBlur(Float32Array.from(a), w, h, r);
-  const L = F(), pt = F(), gi = F(), inn = F(), all = kind === 'gold'; let inside = 0;
-  for (let i = 0, k = 0; k < N; i += 4, k++) { if (p[i + 3] <= 128) continue; inn[k] = 1; inside++;
-    const r = p[i] / 255, g = p[i + 1] / 255, b = p[i + 2] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), S = mx > .06 ? (mx - mn) / mx : 0; L[k] = .299 * r + .587 * g + .114 * b;
-    if (all) { gi[k] = 1; continue; }
-    if (r >= g && g > b && (g - b) > (r - g) * .45) gi[k] = kind === 'mix' ? ss(.16, .28, S) * ss(.12, .25, mx) : ss(.28, .42, S) * ss(.18, .35, mx);
-    else pt[k] = ss(.13, .34, S) * ss(.10, .22, mx) * ss(.05, .13, mx - mn); }
-  if (!inside) return null;
-  // тёмные тени внутри позолоты и эмали относим к ним же, одиночные цветные точки на серебре — к серебру
-  if (!all) { const maj = (a, r) => { const m = blur(a, r), n = blur(inn, r); for (let k = 0; k < N; k++) { const v = m[k] / Math.max(n[k], .01); a[k] = inn[k] ? Math.max(ss(.42, .62, v), a[k] * ss(.12, .3, v)) : 0; } }; maj(gi, R(1 / 70)); maj(pt, R(1 / 90));
-    if (ta) { const near = boxBlur(blur(pt, R(1 / 12)), w, h, R(1 / 20)); for (let k = 0; k < N; k++) if (Math.hypot(k % w - w / 2, (k / w | 0) - h / 2) < w * .34) pt[k] = Math.max(pt[k], ss(.06, .2, near[k]) * (1 - ss(.3, .55, L[k]))); }
-    // светлые блики, со всех сторон окружённые позолотой, — тоже позолота
-    const vs = new Uint8Array(N), sk = new Int32Array(N); for (let s = 0; s < N; s++) { if (vs[s] || gi[s] > .5 || pt[s] > .3) continue; let n = 0, a = 0, rim = 0, out = 0; sk[n++] = s; vs[s] = 1;
-      while (a < n) { const k = sk[a++]; for (const q of [k - 1, k + 1, k - w, k + w]) { if (q < 0 || q >= N || !inn[q]) { out++; continue; } if (gi[q] > .5) rim++; else if (pt[q] > .3) out++; else if (!vs[q]) { vs[q] = 1; sk[n++] = q; } } }
-      if (n < N * .003 && rim > out * 12) for (let c = 0; c < n; c++) gi[sk[c]] = 1; }
-    for (let k = 0; k < N; k++) gi[k] *= 1 - pt[k]; }
-  // Поле: от чёрных участков по гладкой поверхности, в том числе туда, где на снимке оно засвечено
-  const Lb = blur(L, 1), fl = new Uint8Array(N), st = new Int32Array(N), lim = 16 / Math.max(w, 256) * 8, minA = inside * .002;
-  const dv = F(); for (let k = 0; k < N; k++) if (k > 3 * w && k < N - 3 * w) dv[k] = Math.abs(2 * Lb[k] - Lb[k + 3] - Lb[k - 3]) + Math.abs(2 * Lb[k] - Lb[k + 3 * w] - Lb[k - 3 * w]); boxBlur(dv, w, h, R(1 / 170));   // изгиб яркости: у рисунка он есть, у плавного света — нет
-  const same = (k, q) => Math.abs(gi[k] - gi[q]) < .3, smooth = k => { const X = k % w; if (X < 3 || X > w - 4 || k < 3 * w || k >= N - 3 * w || !inn[k] || pt[k] > .3 || Lb[k] > .2 && dv[k] > .05) return false;
-    return Math.abs(Lb[k + 2] - Lb[k - 2]) + Math.abs(Lb[k + 2 * w] - Lb[k - 2 * w]) < lim * 1.1; };
-  for (let s = 0; s < N; s++) { if (fl[s] || Lb[s] > .13 || !smooth(s)) continue; let n = 0, a = 0; st[n++] = s; fl[s] = 1;
-    while (a < n) { const k = st[a++]; for (const q of [k - 1, k + 1, k - w, k + w]) if (!fl[q] && same(k, q) && smooth(q)) { fl[q] = 1; st[n++] = q; } }
-    if (n < minA) for (let c = 0; c < n; c++) fl[st[c]] = 2; }
-  // узкие «протечки» внутрь рисунка убираем: поле — это широкие места и всё, что к ним вплотную
-  const f1 = F(); for (let k = 0; k < N; k++) f1[k] = fl[k] === 1 ? 1 : 0;
-  const core = blur(f1, R(1 / 170)); for (let k = 0; k < N; k++) core[k] = core[k] > .93 ? 1 : 0; boxBlur(core, w, h, R(1 / 120)); for (let k = 0; k < N; k++) if (core[k] < .02) f1[k] = 0;
-  const hole = Math.max(4, N * .00008), v = new Uint8Array(N); for (let s = 0; s < N; s++) { if (v[s] || f1[s] || !inn[s]) continue; let n = 0, a = 0; st[n++] = s; v[s] = 1;
-    while (a < n) { const k = st[a++]; for (const q of [k - 1, k + 1, k - w, k + w]) if (q >= 0 && q < N && !v[q] && !f1[q]) { v[q] = 1; st[n++] = q; } } if (n < hole) for (let c = 0; c < n; c++) f1[st[c]] = 1; }
-  boxBlur(f1, w, h, 1);
-  // Рельеф — только местные детали: яркость относительно соседей в двух масштабах. Ступеньки между полем и рисунком нет,
-  // поэтому граница найденного поля нигде не видна; маска поля лишь гасит на нём шум и отблески.
-  boxBlur(f1, w, h, 1); const mean = r => { const a = boxBlur(blur(L, r), w, h, r), b = boxBlur(blur(inn, r), w, h, r); for (let k = 0; k < N; k++) a[k] /= Math.max(b[k], .02); return a; }, mA = mean(R(1 / 34)), mB = mean(R(1 / 110)), H = F();
-  for (let k = 0; k < N; k++) { if (!inn[k]) { H[k] = .45; continue; } const n = .30 + .70 * mA[k], c = (v, m) => m * Math.tanh(v / m), d = c((L[k] - mA[k]) / n, .42) * .42 + c((L[k] - mB[k]) / n, .3) * .55, q = Math.abs(d); H[k] = .45 + (1 - .92 * f1[k]) * d * ss(.004, .03, q); }
-  boxBlur(H, w, h, 1); const occ = blur(H, R(1 / 130));
-  const cr = F(), cg = F(), cb = F(), cw = F(); let ar = 0, ag = 0, ab = 0, an = 0;
-  for (let i = 0, k = 0; k < N; i += 4, k++) if (gi[k] > .5 && L[k] > .25) { cr[k] = p[i]; cg[k] = p[i + 1]; cb[k] = p[i + 2]; cw[k] = 1; ar += p[i]; ag += p[i + 1]; ab += p[i + 2]; an++; }
-  if (an && !all) { const r = R(1 / 30); [cr, cg, cb, cw].forEach(a => boxBlur(a, w, h, r)); }
-  if (all) { const q = an ? 1 / ar : 0; ar = 236; ag = q ? Math.min(205, Math.max(186, ag * q * 236)) : 196; ab = q ? Math.min(132, Math.max(98, ab * q * 236)) : 112; } else if (an) { ar /= an; ag /= an; ab /= an; }
-  const alb = sx.createImageData(w, h), orm = sx.createImageData(w, h), bmp = sx.createImageData(w, h);
-  for (let i = 0, k = 0; k < N; i += 4, k++) { const g = gi[k], q = pt[k], ao = Math.max(.3, Math.min(1.06, 1 - 4.2 * Math.max(0, occ[k] - H[k]) + .5 * Math.max(0, H[k] - occ[k])));
-    let G = [ar, ag, ab]; if (!all && g > .02 && cw[k] > .01) { const c = 1 / cw[k], r = cr[k] * c, y = cg[k] * c, b = cb[k] * c, m = Math.max(r, y, b), up = (110 + .55 * m) / m; G = [r * up, y * up, b * up]; }
-    const Sv = [232, 233, 235]; for (let c = 0; c < 3; c++) alb.data[i + c] = Math.min(255, ((Sv[c] * (1 - g) + G[c] * g) * ao) * (1 - q) + p[i + c] * q); alb.data[i + 3] = p[i + 3];
-    orm.data[i] = 255; orm.data[i + 1] = (q * .36 + (1 - q) * (.13 + .07 * (1 - f1[k]))) * 255; orm.data[i + 2] = (1 - q * .75) * .96 * 255; orm.data[i + 3] = 255;
-    bmp.data[i] = bmp.data[i + 1] = bmp.data[i + 2] = H[k] * 255; bmp.data[i + 3] = 255; }
-  const out = d => { const c = mk(); c.getContext('2d').putImageData(d, 0, 0); return c; }; return { albedo: out(alb), orm: out(orm), bump: out(bmp) };
-}
 // Качество снимка (измерено по ширине краёв рисунка): 0 — чёткий, 1 — средний, 2 — мыльный. Чем хуже фото, тем скромнее показ:
 // объём и блеск подчёркивают дефекты. Числа — номера сторон (id * 2 + сторона), записаны разностями.
 const PHOTO_Q = new Map(); ['3f6.1.5f.4.18.1.2b.82.1.d3.36.8.4.38e.61a.1.3e.46.7.20.e.4.1.3.10.17ab.1c6.62.a7.1.68.3.1.1.1.3d.1.a.2.9.1.20.2.15.1.15.5.5.2.5.b.24.1.d.2.37.1d.10.1.17.1.1.1.59.15.1.1.2.4b.1.8.23.4.20.1.1.1.1.2.1.4.2.5.1.1.1.5.2.1.5.2.1.1.2.1.3.1.7.1.3.1.4.7.4.1.1.1.3.1.1.1.1.1.2.4.2.7.3.1.1.2.2.b.3.1.2.1.5.4.ce.4a.1.2.10.a.2.24.11.1.8.1.1.10.3.1.1.4.1.1.3.5.1.b.1.5.1a.1.1.1.2.d.1.3.f.2.3.1.7.a89.4.8.2.1ab.4.1.9.1.1.1.3.2.1.9.6.1.3.1a.5.b.2.1.7.1.5.3.f.1.3.1.1.1.1.1.1.1.1.1.1.1.5.1.d.1.1.18.1.1.2.1.1.1.1.2.1.1.2.1.1.1.1.1.1.1.1.2.1.1.2.1.1.2.2.a.2.1.1.8.1.1.1.1.6.1.1.1.1.1.1.1.3.1.1.1.3.2.a.1.1.1.11.2.1.3.1.1.1.1.1.3.2.2.1.1.2.1.1.1.1.1.1.1.1.1.3.1.1.1.1.1.1.1.1.1.1.1.3.1.1.1.3.1.1.1.1.1.1.1.1.1.1.1.1.2.1.1.1.1.1.1.1.1.1.1.a.1.5.6.1.7.2.2.1.1.1.1.1.1.1.4.1.1.1.1.3.1.3.2.2.1.1.1.1.2.2.1.1.1.1.1.1.2.1.1.1.1.1.1.1.5.1.1.1.1.2.1.1.1.1.2.1.1.1.3.1.2.2.2.a.7.1.1.1.1.1.1.1.2.3.1.1.1.1.7.25.1.1.1.2.3.1.5.1.1.1.1.1.3.1.1.1.1.1.1.2.1.1.1.1.1.f.1.3.8.1.7.1.1.1.10.4e.5.13.c.1f.1.1.1.8.4.89.1.3.4.1.3.1.3.1.3.4.1.3.1.3.1.1a.70.3.1.a.4.23.7.2.6.5e.1.5.2.6.7a.394.1.1.1.2.1.3.1.1.1.1.2.1.1.1.1.1.2.2.1.1.3.1.2.1.2.1.1.1.1.1.1.1.3.3.3.2.1.1.1.1.2.1.1.1.1.1.2.1.1.2.1.1.1.1.1.1.1.1.1.1.1.2.1.1.1.2.1.1.1.1.1.1.2.1.1.3.1.1.5.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1f1.1.1e.b.1.4.1.1.3.1.f.1.1.4.1.7.2.1ce',
   '8f5.2.2.2.3.1.1c.2271.1.a7.1.19d.42.1.6.3.1.1.2.2.1.1.1.5.1.1.1.2.3.1.1.1.2.4.3.1.3.1.1.1.1.1.3.1.3.1.1.2.1.1.1.1.4.1.5.1.7.2.1.1.2.2.1.1.1.1.1.2.1b.1.15b.2.4.e.1.1f.1.a.5.1.9.1.f.2.2.2.2.1a.1.1.1.1f.1.2.1.1.9f1.1.167.1.17.12.1.17.1.3.a1.14.7.1.38.48.2.2a.4.4.2.2.a.4.22.2.21.1.c.4.19.1.5.1.2a.7.1.28.a.b.1.c.12.1e.48.89.e1.10.45.1.f1.88.3b4.3.9.1.2.1.2.1.2.6.18.d.9.3.200.1']
   .forEach((s, q) => { let n = 0; s.split('.').forEach(d => { n += parseInt(d, 16); PHOTO_Q.set(n, q + 1); }); });
 const sideQ = (id, side) => PHOTO_Q.get(id * 2 + (side === 'obv' ? 0 : 1)) || 0, coinQ = id => Math.max(sideQ(id, 'obv'), sideQ(id, 'rev'));
-const NO_MIRROR = /антик|antique|патин|оксид|oxid/i;
-// K — полуразмер монеты: рельеф не должен зависеть от того, крупная она или мелкая
-function faceMat(coin, side, K) {
-  let bumpScale = 1.36 * K; const mat = new THREE.MeshPhysicalMaterial({ bumpScale, metalness: .66, roughness: isGold(coin.metal) ? .3 : .36, envMapIntensity: 1.25 }), an = renderer.capabilities.getMaxAnisotropy();
-  if (!(coin.photo && fullCache[coin.id])) { const t = faceTexture(coin, side); t.anisotropy = an; mat.map = mat.bumpMap = t; return mat; }
-  const q = sideQ(coin.id, side); bumpScale *= [1, .45, .15][q]; mat.bumpScale = bumpScale; if (q === 2) { mat.metalness = .3; mat.roughness = .6; mat.envMapIntensity = .8; }
-  const t = texLoader.load(fullCache[coin.id][side === 'obv' ? 0 : 1], tt => {
-    if (isGold(coin.metal)) try {   // бледное на снимке золото чуть теплеет, насыщенное не трогаем
-      const c = document.createElement('canvas'); c.width = c.height = 24; const g = c.getContext('2d'); g.drawImage(tt.image, 0, 0, 24, 24); const d = g.getImageData(0, 0, 24, 24).data; let R = 0, B = 0;
-      for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200 && d[i] > 70) { R += d[i]; B += d[i + 2]; }
-      const k = Math.min(1, Math.max(0, (.55 - (R ? 1 - B / R : 1)) / .2)); mat.color.setRGB(1, 1 - .07 * k, 1 - .24 * k); } catch (e) {}
-    if (coin.country === 'kz') try {
-      const M = coin.metal || '', m = metalMaps(tt.image, /^(au|золото)/i.test(M) ? 'gold' : /латун|нибрасс|бронз|северное/i.test(M) ? 'mix' : 'silver', /\bTa\b|тантал/i.test(M)); if (!m || !mat.map) return;
-      const ct = (c, srgb) => { const x = new THREE.CanvasTexture(c); if (srgb) x.colorSpace = THREE.SRGBColorSpace; x.anisotropy = an; return x; }, old = mat.map, o = ct(m.orm);
-      mat.map = ct(m.albedo, 1); mat.bumpMap = ct(m.bump); mat.roughnessMap = mat.metalnessMap = o; mat.metalness = mat.roughness = 1; mat.envMap = studioEnv(true); mat.envMapIntensity = 1; mat.bumpScale = bumpScale * 1.7; mat.color.setRGB(1, 1, 1); mat.needsUpdate = true; old.dispose(); return;
-    } catch (e) {}
-    if (q === 2) return;   // мыльный снимок: спокойный матовый вид без зеркала
-    if (NO_MIRROR.test((coin.quality || '') + ' ' + (coin.metal || ''))) return;
-    try {
-      const m = proofMaps(tt.image, coin.metal); if (!m || !mat.map) return;
-      const ct = (c, srgb) => { const x = new THREE.CanvasTexture(c); if (srgb) x.colorSpace = THREE.SRGBColorSpace; x.anisotropy = an; return x; };
-      const old = mat.map, o = ct(m.orm);
-      mat.map = ct(m.albedo, 1); mat.bumpMap = ct(m.bump); mat.bumpScale = bumpScale * 1.2; mat.roughnessMap = o; mat.metalnessMap = o;
-      const cc = ct(m.coat); mat.clearcoat = 1; mat.clearcoatRoughness = 1; mat.clearcoatMap = cc; mat.clearcoatRoughnessMap = cc;
-      // отражение лака как у полированного металла, а не как у пластика (4 %)
-      const f0 = /au|золот/i.test(coin.metal) ? '.5, .36, .14' : '.42';
-      mat.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace('#include <lights_physical_fragment>', '#include <lights_physical_fragment>\nmaterial.clearcoatF0 = vec3(' + f0 + '); material.clearcoatF90 = .6;'); }; mat.customProgramCacheKey = () => 'coat' + f0;
-      mat.metalness = 1; mat.roughness = 1; mat.needsUpdate = true; old.dispose();
-    } catch (e) {}
-  });
-  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = an; mat.map = mat.bumpMap = t; return mat;
-}
+// Монета показывается фотографией как есть: без зеркала, бликов и рельефа. Свет — только лёгкое затемнение при повороте,
+// чтобы читались наклон, ободок и ребро. dark — насколько темнеет то, что отвёрнуто от света
+function plainMat(o, dark) { const m = new THREE.MeshBasicMaterial(o); if (!o.map) m.color.multiplyScalar(.58);   // ребро не ярче самой монеты
+  m.onBeforeCompile = s => { s.vertexShader = 'varying vec3 vNo;\n' + s.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\nvNo = normalize(normalMatrix * normal);');
+    s.fragmentShader = 'varying vec3 vNo;\n' + s.fragmentShader.replace('#include <opaque_fragment>', `outgoingLight *= min(1., ${(1 - dark).toFixed(2)} + ${(dark * 1.25).toFixed(3)} * max(0., dot(normalize(vNo), vec3(-.31, .43, .848))));\n#include <opaque_fragment>`); };
+  m.customProgramCacheKey = () => 'plain' + dark; return m; }
+function faceMat(coin, side) { const t = faceTexture(coin, side); t.anisotropy = renderer.capabilities.getMaxAnisotropy(); return plainMat({ map: t }, .3); }
 const fullCache = {};
 function dispose(o) { o.traverse(m => { if (m.geometry) m.geometry.dispose(); if (m.material) [].concat(m.material).forEach(mt => { ['map', 'bumpMap', 'roughnessMap', 'clearcoatMap'].forEach(k => { if (mt[k]) mt[k].dispose(); }); mt.map = null; mt.dispose(); }); }); }
 // стенка гурта по контуру: плавные нормали на скруглениях, острые — на углах (поворот > 20°)
@@ -2526,13 +2340,13 @@ function buildShaped(coin, sh) {
   area = Math.abs(area) / 2;
   const T = EDGE_K * Math.max(W, H); // единая толщина гурта: доля от размера монеты
   const faceGeo = shape => { const g = new THREE.ShapeGeometry(shape, oval ? 96 : 12); const p = g.attributes.position, uv = g.attributes.uv; for (let k = 0; k < p.count; k++) uv.setXY(k, p.getX(k) / W + .5, p.getY(k) / H + .5); uv.needsUpdate = true; return g; };
-  const K = Math.min(W, H) / 2, mat = side => faceMat(coin, side, Math.max(W, H) / 2);
+  const K = Math.min(W, H) / 2, mat = side => faceMat(coin, side);
   const pts = (c, s) => oval ? Array.from({ length: 256 }, (_, k) => [Math.cos(k * Math.PI / 128) * W / 2, Math.sin(k * Math.PI / 128) * H / 2]) : Array.from({ length: c.length / 2 }, (_, k) => [(c[2*k] - .5) * W, (.5 - c[2*k+1]) * H]);
   let gf = rimShaped(pts(sh.b), K, W, H, sf.holes), gb = gf && rimShaped(pts(sh.f), K, W, H, sb.holes); const rim = !!(gf && gb); if (!rim) { gf = faceGeo(sf); gb = faceGeo(sb); }
   const f = new THREE.Mesh(gf, mat('obv')); f.position.z = T / 2 + 0.001;
   const b = new THREE.Mesh(gb, mat('rev')); b.rotation.y = Math.PI; b.position.z = -T / 2 - 0.001;
   const TW = rim ? T - .048 * K : T;
-  const edgeMat = new THREE.MeshStandardMaterial({ color: /позолот/i.test(coin.metal) ? 0xe2b95c : EDGE(coin.metal), metalness: 1, roughness: .27, envMapIntensity: 1.2 });
+  const edgeMat = plainMat({ color: /позолот/i.test(coin.metal) ? 0xe2b95c : EDGE(coin.metal) }, .75);
   let eg;
   if (oval) { eg = new THREE.CylinderGeometry(1, 1, TW, 256, 1, true); eg.rotateX(Math.PI / 2); eg.scale(W / 2, H / 2, 1); } // гладкий овальный гурт
   else eg = wallGeo(Array.from({ length: sh.b.length / 2 }, (_, k) => [(sh.b[2*k] - .5) * W, (.5 - sh.b[2*k+1]) * H]), TW, false);
@@ -2546,8 +2360,8 @@ function buildObject(coin, o) {
   const V = s => ({ '+x': [1,0,0], '-x': [-1,0,0], '+y': [0,1,0], '-y': [0,-1,0], '+z': [0,0,1], '-z': [0,0,-1] })[s];
   const cross = (a, b) => [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]];
   const tex = [0, 1].map(k => { const t = texLoader.load(fullCache[coin.id][k]); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = renderer.capabilities.getMaxAnisotropy(); return t; });
-  const mats = tex.map(t => new THREE.MeshStandardMaterial({ map: t, bumpMap: t, bumpScale: 1.6, metalness: .66, roughness: .36, envMapIntensity: 1.25 }));
-  const plain = new THREE.MeshStandardMaterial({ color: o.col === 'gold' ? 0xe6c46a : EDGE(coin.metal), metalness: 1, roughness: .3 });
+  const mats = tex.map(t => plainMat({ map: t }, .3));
+  const plain = plainMat({ color: o.col === 'gold' ? 0xe6c46a : EDGE(coin.metal) }, .75);
   // сетка-патч: P(s, t) → [точка, нормаль]; s — слева направо, t — сверху вниз по текстуре
   const patch = (P, uv, ns, nt) => { const pos = [], nor = [], uvs = [], idx = [];
     for (let j = 0; j <= nt; j++) for (let i = 0; i <= ns; i++) { const s = i / ns, t = j / nt, [p, n] = P(s, t); pos.push(...p); nor.push(...n); uvs.push(uv[0] + s * (uv[2] - uv[0]), 1 - (uv[1] + t * (uv[3] - uv[1]))); }
@@ -2583,10 +2397,10 @@ function buildCoin(coin) {
   if (SHAPES[coin.id] && SHAPES[coin.id].f && coin.photo && fullCache[coin.id]) { buildShaped(coin, SHAPES[coin.id]); return; }
   const R = coin.diam > 0 ? coin.diam / 20 : coin.weight > 0 ? Math.sqrt(coin.weight / (DENS(coin.metal) * Math.PI * 0.25)) : 1.65,   // размеры неизвестны — условные 33 мм
     T = EDGE_K * 2 * R; // единая толщина гурта для всех монет
-  const f = new THREE.Mesh(discGeo(R), faceMat(coin, 'obv', R)); f.position.z = T / 2;
-  const b = new THREE.Mesh(f.geometry.clone(), faceMat(coin, 'rev', R)); b.rotation.y = Math.PI; b.position.z = -T / 2;
+  const f = new THREE.Mesh(discGeo(R), faceMat(coin, 'obv')); f.position.z = T / 2;
+  const b = new THREE.Mesh(f.geometry.clone(), faceMat(coin, 'rev')); b.rotation.y = Math.PI; b.position.z = -T / 2;
   // насечка условная: какое ребро у монеты на самом деле, в каталоге не указано
-  const e = new THREE.Mesh(reedGeo(R, T / 2 - .024 * R), new THREE.MeshStandardMaterial({ color: EDGE(coin.metal), metalness: 1, roughness: .27, envMapIntensity: 1.2 }));
+  const e = new THREE.Mesh(reedGeo(R, T / 2 - .024 * R), plainMat({ color: EDGE(coin.metal) }, .75));
   coinGroup.add(f, b, e); baseZ = camZ = R * 4.3;
 }
 let rotY = -.5, rotX = .12, velY = 0, velX = 0, auto = true, dragging = false, lx = 0, ly = 0, anim = null, flip = null, running = false;
@@ -2669,14 +2483,14 @@ window.openCoin = async (id, fromHistory) => {
   document.querySelectorAll('.cur-l').forEach(l => { l.textContent = l.dataset.l + ', ' + COUNTRIES[coin.pcur].sym; });
   renderSpecs(id);
   fillForm(id); showPhoto(null);
-  $('mNote').textContent = PHOTO_NOTE[id] ? PHOTO_NOTE[id] : coin.photo && (PHOTO_CREDIT[id] || '').startsWith('SHOP#') ? `3D собрано из фотографий магазинов и аукционов монет (фото: ${PHOTO_CREDIT[id].slice(5)}); рельеф имитируется по яркости изображения.` : coin.photo && (PHOTO_CREDIT[id] || '').startsWith('CIT#') ? `3D собрано из фотографий производителя монеты — CIT Coin Invest (cit.li, № ${PHOTO_CREDIT[id].slice(4)}); рельеф имитируется по яркости изображения.` : coin.photo && PHOTO_CREDIT[id] ? `3D собрано из фотографий коллекционеров с сайта Numista (фото: ${PHOTO_CREDIT[id]}); рельеф имитируется по яркости изображения.` : coin.photo ? `3D собрано из официальных фотографий аверса и реверса (${MOF_JP(id) ? 'Минфин Японии' : C.short}); рельеф имитируется по яркости изображения.`
+  $('mNote').textContent = PHOTO_NOTE[id] ? PHOTO_NOTE[id] : coin.photo && (PHOTO_CREDIT[id] || '').startsWith('SHOP#') ? `3D собрано из фотографий магазинов и аукционов монет (фото: ${PHOTO_CREDIT[id].slice(5)}).` : coin.photo && (PHOTO_CREDIT[id] || '').startsWith('CIT#') ? `3D собрано из фотографий производителя монеты — CIT Coin Invest (cit.li, № ${PHOTO_CREDIT[id].slice(4)}).` : coin.photo && PHOTO_CREDIT[id] ? `3D собрано из фотографий коллекционеров с сайта Numista (фото: ${PHOTO_CREDIT[id]}).` : coin.photo ? `3D собрано из официальных фотографий аверса и реверса (${MOF_JP(id) ? 'Минфин Японии' : C.short}).`
     : (NO_PHOTO_NOTE[id] || 'На сайте Нацбанка нет фото этой монеты: показан условный макет с реальным номиналом, диаметром и металлом.');
-  if (coin.photo && coinQ(id) === 2) { const s = document.createElement('span'); s.textContent = 'Снимок этой монеты нечёткий, поэтому она показана без рельефа. Ищем фото лучше.'; $('mNote').append(document.createElement('br'), s); }
+  if (coin.photo && coinQ(id) === 2) { const s = document.createElement('span'); s.textContent = 'Снимок этой монеты нечёткий. Ищем фото лучше.'; $('mNote').append(document.createElement('br'), s); }
   // карточку открываем сразу, а 3D собираем, когда догрузятся текстуры (обычно доли секунды)
   modal.classList.add('open'); document.body.style.overflow = 'hidden'; ev('open3d');
   if (SHAPES[id] && !SHAPES[id].f && !SHAPES[id].obj) { await loadShapes(); if (current !== id) return; }
   if (coin.photo && !fullCache[id]) { clearCoin(); renderer.render(scene, camera); try { fullCache[id] = await getFull(id); } catch (e) {} if (current !== id) return; }
-  ensureEnv(); buildCoin(coin); zoomMin = coin.photo ? [.6, .8, .95][coinQ(id)] : .6; if (coin.photo && coinQ(id) === 2) camZ = baseZ * 1.12; rotY = -.5; rotX = .12; setAuto(true); anim = null; flip = null;
+  buildCoin(coin); zoomMin = coin.photo ? [.6, .8, .95][coinQ(id)] : .6; if (coin.photo && coinQ(id) === 2) camZ = baseZ * 1.12; rotY = -.5; rotX = .12; setAuto(true); anim = null; flip = null;
   // соседние монеты в списке грузим заранее — стрелки ← → листают без ожидания
   const vi = view.findIndex(c => c.id === id);
   [view[vi - 1], view[vi + 1]].forEach(c => { if (c && c.photo && !fullCache[c.id]) getFull(c.id).then(u => { fullCache[c.id] = u; }).catch(() => {}); });
