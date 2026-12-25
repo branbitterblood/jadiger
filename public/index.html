@@ -545,7 +545,7 @@ textarea{resize:vertical;min-height:52px}
   </div>
 </div>
 
-<script src="/i/d/ab236bd31238.js"></script>
+<script src="/i/d/b576c71d2aa1.js"></script>
 <script src="/auto/coins.js?v=2c3b7a4222"></script>
 <!--i18n:65371177-->
 <script>
@@ -2335,6 +2335,21 @@ function roundCorners(flat, ar, frac = .12, N = 6) {
   }
   return out;
 }
+// гурт под цвет монеты: берём цвет с ободка на фото (обе стороны), по металлу — только если фото нет
+const edgeCache = {};
+function tintEdge(coin, mat, ptsA, ptsB) {
+  const put = c => { if (c) mat.color.setRGB(c[0], c[1], c[2], THREE.SRGBColorSpace).multiplyScalar(.72); };
+  if (!coin.photo || !fullCache[coin.id]) return; if (coin.id in edgeCache) return put(edgeCache[coin.id]);
+  Promise.all([ptsA, ptsB].map((pts, k) => new Promise(ok => { const im = new Image(); im.crossOrigin = 'anonymous'; im.onerror = () => ok([]);
+    im.onload = () => { try { const N = 256, cv = document.createElement('canvas'); cv.width = cv.height = N; const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0, N, N); const d = g.getImageData(0, 0, N, N).data, r = [];
+      for (const [u, v] of pts) for (const s of [.95, .965, .98]) { const q = (Math.min(N - 1, (.5 + (v - .5) * s) * N | 0) * N + Math.min(N - 1, (.5 + (u - .5) * s) * N | 0)) * 4; if (d[q + 3] > 200) r.push([d[q] / 255, d[q + 1] / 255, d[q + 2] / 255]); }
+      ok(r); } catch (e) { ok([]); } }; im.src = fullCache[coin.id][k]; }))).then(a => {
+    const Y = c => .3 * c[0] + .59 * c[1] + .11 * c[2], all = a.flat().sort((p, q) => Y(p) - Y(q)); let c = null;
+    if (all.length > 60) { const w = all.slice(all.length * .5 | 0, all.length * .85 | 0); c = [0, 1, 2].map(j => w.reduce((s, q) => s + q[j], 0) / w.length);
+      const mx = Math.max(...c), mn = Math.min(...c), warm = c[0] >= c[1] && c[1] >= c[2] * .97;
+      if (mx < .12) c = null; else { const cap = warm ? .62 : .1, sat = (mx - mn) / mx, k = sat > cap ? cap / sat : 1, t = Math.min(.92, Math.max(mx, .5)) / mx; c = c.map(q => (mx - (mx - q) * k) * t); } }
+    edgeCache[coin.id] = c; put(c); });
+}
 function buildShaped(coin, sh) {
   if (!sh._sm && !sh.p && (sh.k === 'прямоугольная' || sh.k === 'квадратная')) { sh = Object.assign({}, sh, { f: roundRectFlat(sh.f, sh.ar), b: roundRectFlat(sh.b, sh.ar), _sm: 1 }); SHAPES[coin.id] = sh; }
   // многоугольники с небольшим числом вершин (12-угольник, ромб): углы скругляем чуть-чуть, грани остаются прямыми;
@@ -2365,6 +2380,7 @@ function buildShaped(coin, sh) {
   const b = new THREE.Mesh(gb, mat('rev')); b.rotation.y = Math.PI; b.position.z = -T / 2 - 0.001;
   const TW = rim ? T - .048 * K : T;
   const edgeMat = plainMat({ color: /позолот/i.test(coin.metal) ? 0xe2b95c : EDGE(coin.metal) }, .75);
+  { const uv = c => oval ? Array.from({ length: 180 }, (_, k) => [.5 + .5 * Math.cos(k * Math.PI / 90), .5 + .5 * Math.sin(k * Math.PI / 90)]) : Array.from({ length: c.length / 2 }, (_, k) => [c[2*k], c[2*k+1]]); tintEdge(coin, edgeMat, uv(sh.b), uv(sh.f)); }
   let eg;
   if (oval) { eg = new THREE.CylinderGeometry(1, 1, TW, 256, 1, true); eg.rotateX(Math.PI / 2); eg.scale(W / 2, H / 2, 1); } // гладкий овальный гурт
   else eg = wallGeo(Array.from({ length: sh.b.length / 2 }, (_, k) => [(sh.b[2*k] - .5) * W, (.5 - sh.b[2*k+1]) * H]), TW, false);
@@ -2418,7 +2434,8 @@ function buildCoin(coin) {
   const f = new THREE.Mesh(discGeo(R), faceMat(coin, 'obv', R)); f.position.z = T / 2;
   const b = new THREE.Mesh(f.geometry.clone(), faceMat(coin, 'rev', R)); b.rotation.y = Math.PI; b.position.z = -T / 2;
   // насечка условная: какое ребро у монеты на самом деле, в каталоге не указано
-  const e = new THREE.Mesh(reedGeo(R, T / 2 - .024 * R), plainMat({ color: EDGE(coin.metal) }, .75));
+  const em = plainMat({ color: EDGE(coin.metal) }, .75), ring = Array.from({ length: 180 }, (_, k) => [.5 + .5 * Math.cos(k * Math.PI / 90), .5 + .5 * Math.sin(k * Math.PI / 90)]); tintEdge(coin, em, ring, ring);
+  const e = new THREE.Mesh(reedGeo(R, T / 2 - .024 * R), em);
   coinGroup.add(f, b, e); baseZ = camZ = R * 4.3;
 }
 let rotY = -.5, rotX = .12, velY = 0, velX = 0, auto = true, dragging = false, lx = 0, ly = 0, anim = null, flip = null, running = false;
