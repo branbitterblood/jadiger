@@ -490,11 +490,11 @@ textarea{resize:vertical;min-height:52px}
   <div class="sheet">
     <section class="stage" id="stage">
       <button class="close" id="mClose" aria-label="Закрыть">✕</button>
-      <div class="hint">Тяните — вращать · колесо — масштаб</div>
+      <div class="hint">Тяните — вращать · колесо — ближе · свет идёт за курсором</div>
       <canvas id="c"></canvas>
       <div class="controls">
         <button id="bObv">Аверс</button><button id="bRev">Реверс</button>
-        <button id="bFlip">Подбросить</button><button id="bAuto" class="on">Авто</button>
+        <button id="bFlip">Подбросить</button><button id="bAuto" class="on">Авто</button><button id="bTilt" hidden>Свет от наклона</button>
       </div>
     </section>
     <aside class="info">
@@ -597,7 +597,8 @@ const I18N_DATA = window.JADIGER_I18N || { t: {}, s: {}, o: {} }, KK_EXACT = {
 "Убрать одну": "Біреуін алып тастау",
 "В вишлист": "Тілектер тізіміне",
 "Убрать из вишлиста": "Тілектер тізімінен алып тастау",
-"Тяните — вращать · колесо — масштаб": "Сүйреңіз — айналдыру · дөңгелек — масштаб",
+"Тяните — вращать · колесо — ближе · свет идёт за курсором": "Сүйреңіз — айналдыру · дөңгелек — жақындату · жарық меңзерге ілеседі",
+"Свет от наклона": "Еңкейту жарығы",
 "Аверс": "Аверс",
 "Реверс": "Реверс",
 "Подбросить": "Лақтыру",
@@ -1004,7 +1005,7 @@ const I18N_EN = {
     'Недрагоценные': 'Base metal', 'Серебро': 'Silver', 'Золото': 'Gold', 'Платина и палладий': 'Platinum & palladium', 'Источники данных': 'Data sources', 'база Банка России': 'Bank of Russia database', 'медно-никелевый сплав': 'copper-nickel', 'золото + серебро': 'gold + silver', 'сталь': 'steel', 'платина': 'platinum', 'палладий': 'palladium', 'золото': 'gold', 'новость о выпуске': 'issue announcement', 'сталь с мельхиоровым покрытием': 'cupronickel-clad steel', 'алюминиевая бронза': 'aluminium bronze', 'латунь': 'brass', 'мельхиор, позолота': 'cupronickel, gold-plated', 'мельхиор, посеребрение': 'cupronickel, silver-plated', 'сталь с никелевым покрытием': 'nickel-clad steel', 'СССР': 'USSR', 'биметалл': 'bimetallic', 'Каталог Википедии': 'Wikipedia catalog', 'серебро': 'silver', 'золото': 'gold', 'недрагоценные': 'base metal',
     'Выпуск': 'Issued', 'Номинал': 'Denomination', 'Металл': 'Metal', 'Вес / ⌀': 'Weight / ⌀', 'Вес / форма': 'Weight / shape', 'Тираж': 'Mintage', 'фото': 'photo', 'макет': 'mock-up', 'фото аналога': 'similar coin photo',
     'Добавить ещё': 'Add one more', 'Убрать одну': 'Remove one', 'В вишлист': 'Add to wishlist', 'Убрать из вишлиста': 'Remove from wishlist',
-    'Тяните — вращать · колесо — масштаб': 'Drag to rotate · scroll to zoom', 'Аверс': 'Obverse', 'Реверс': 'Reverse', 'Подбросить': 'Flip', 'Снимок этой монеты нечёткий. Ищем фото лучше.': 'The photo of this coin is blurry. We are looking for a better one.', 'Авто': 'Auto', 'Свет': 'Light',
+    'Тяните — вращать · колесо — ближе · свет идёт за курсором': 'Drag to rotate · scroll to zoom in · light follows the cursor', 'Свет от наклона': 'Tilt for light', 'Аверс': 'Obverse', 'Реверс': 'Reverse', 'Подбросить': 'Flip', 'Снимок этой монеты нечёткий. Ищем фото лучше.': 'The photo of this coin is blurry. We are looking for a better one.', 'Авто': 'Auto', 'Свет': 'Light',
     'Поделиться ссылкой на монету': 'Share a link to this coin', 'Поделиться': 'Share', 'Ссылка скопирована': 'Link copied', 'Мой экземпляр': 'My copy', 'Состояние': 'Condition', 'Количество': 'Quantity',
     'Где приобретена': 'Where bought', 'магазин Нацбанка, обмен…': 'central bank shop, trade…', 'Дата покупки': 'Purchase date', 'Заметка': 'Note', 'В капсуле, коробка и сертификат есть…': 'In capsule, with box and certificate…',
     'нет фото': 'no photo', 'Фото моего экземпляра': 'Photo of my copy', 'Загрузить': 'Upload', 'Удалить': 'Delete', 'Предыдущая': 'Previous', 'Следующая': 'Next', 'Сохранено': 'Saved',
@@ -2216,7 +2217,7 @@ const DENS = m => /au/i.test(m) ? 19.3 : /ag/i.test(m) ? 10.4 : /тантал/i.
 const isGold = m => /au|золото/i.test(m) && !/ag|серебр|северное/i.test(m);
 const EDGE = m => isGold(m) || /au/i.test(m) ? 0xe2b95c : /^(северное золото|латунь|алюминиевая бронза)/i.test(m) ? 0xd8bf7a : /^медь$/i.test(m) ? 0xc98a5e : /ag/i.test(m) ? 0xdfe1e4 : /тантал/i.test(m) ? 0x8a909a : /нибрасс/i.test(m) ? 0xd8bf7a : 0xcfd0d2;
 const coinGroup = new THREE.Group(); scene.add(coinGroup);
-let camZ = 7, baseZ = 7, zoomMin = .6; const texLoader = new THREE.TextureLoader();
+let baseZ = 7; const texLoader = new THREE.TextureLoader();
 function faceTexture(coin, side) {
   if (coin.photo && fullCache[coin.id]) { const t = texLoader.load(fullCache[coin.id][side === 'obv' ? 0 : 1]); t.colorSpace = THREE.SRGBColorSpace; return t; }
   const cv = document.createElement('canvas'); cv.width = cv.height = 1024; drawFace(cv, coin, side); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t;
@@ -2260,26 +2261,43 @@ const PHOTO_Q = new Map(); ['3f6.1.5f.4.18.1.2b.82.1.d3.36.8.4.38e.2c7.1.1.2.2.3
   .forEach((s, q) => { let n = 0; s.split('.').forEach(d => { n += parseInt(d, 16); PHOTO_Q.set(n, q + 1); }); });
 const sideQ = (id, side) => PHOTO_Q.get(id * 2 + (side === 'obv' ? 0 : 1)) || 0, coinQ = id => Math.max(sideQ(id, 'obv'), sideQ(id, 'rev'));
 // Монета — фотография как есть, поверх неё свет: рельеф имитируется по яркости снимка, по поверхности скользят блики.
+// Источники света поворачиваются вместе с LIGHT: за наклоном телефона или за курсором (см. lightTick).
 // Цвета снимка не меняем: зеркала и замены чёрного поля нет. dark — затемнение при повороте, bump — сила рельефа, gl — сила бликов
+// LIGHT — поворот света, CENTER — где монета относительно камеры (xyz) и её полуразмер (w)
+const LIGHT = { value: new THREE.Matrix3() }, CENTER = { value: new THREE.Vector4(0, 0, -7, 1) };
 function plainMat(o, dark, bump = 0, gl = .75) { const m = new THREE.MeshBasicMaterial(o); if (!o.map) m.color.multiplyScalar(.58);   // ребро не ярче самой монеты
-  m.onBeforeCompile = s => { s.uniforms.uB = { value: bump }; s.uniforms.uG = { value: gl };
+  m.onBeforeCompile = s => { s.uniforms.uB = { value: bump }; s.uniforms.uG = { value: gl }; s.uniforms.uR = LIGHT; s.uniforms.uC = CENTER;
     s.vertexShader = 'varying vec3 vNo, vPo;\n' + s.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\nvNo = normalize(normalMatrix * normal); vPo = mvPosition.xyz;');
-    s.fragmentShader = `varying vec3 vNo, vPo; uniform float uB, uG;
+    s.fragmentShader = `varying vec3 vNo, vPo; uniform float uB, uG; uniform mat3 uR; uniform vec4 uC;
       float lum(vec3 c) { return sqrt(dot(c, vec3(.299, .587, .114))); }
-      float lamp(vec3 n, vec3 v, vec3 l, float p) { return pow(max(0., dot(n, normalize(normalize(l) + v))), p); }
-      ` + s.fragmentShader.replace('#include <opaque_fragment>', `vec3 n0 = normalize(vNo), n = n0, v = normalize(-vPo), L = vec3(-.31, .43, .848);
+      float glow(vec3 n, vec3 v, vec3 l, float p) { return pow(max(0., dot(n, normalize(l + v))), p); }
+      float lamp(vec3 n, vec3 v, vec3 l, float p) { return glow(n, v, uR * normalize(l), p); }
+      ` + s.fragmentShader.replace('#include <opaque_fragment>', `vec3 n0 = normalize(vNo), n = n0, v = normalize(-vPo), L = uR * vec3(-.31, .43, .848);
       float lm = lum(diffuseColor.rgb);
       #ifdef USE_MAP
         vec2 ux = dFdx(vMapUv), uy = dFdy(vMapUv); float h0 = lum(texture2D(map, vMapUv).rgb);
-        vec2 dH = uB * mix(.3, 1., smoothstep(.2, .6, h0)) * vec2(lum(texture2D(map, vMapUv + ux).rgb) - h0, lum(texture2D(map, vMapUv + uy).rgb) - h0);
+        // наклон поверхности — по соседним точкам фото (Собель), а не по пикселям экрана: вблизи нет ступенек
+        #if __VERSION__ >= 300
+          vec2 e = 1.5 / vec2(textureSize(map, 0));
+        #else
+          vec2 e = vec2(1.5 / 512.);
+        #endif
+        e = max(e, abs(ux) + abs(uy));
+        #define HT(x, y) lum(texture2D(map, vMapUv + vec2(x, y)).rgb)
+        float a = HT(-e.x, e.y), b = HT(0., e.y), c = HT(e.x, e.y), d = HT(-e.x, 0.), f = HT(e.x, 0.), p = HT(-e.x, -e.y), q = HT(0., -e.y), w = HT(e.x, -e.y);
+        vec2 G = vec2(c + 2. * f + w - a - 2. * d - p, a + 2. * b + c - p - 2. * q - w) / (8. * e);
+        vec2 dH = uB * mix(.3, 1., smoothstep(.2, .6, h0)) * vec2(dot(G, ux), dot(G, uy));
         vec3 sx = dFdx(vPo), sy = dFdy(vPo), r1 = cross(sy, n0), r2 = cross(n0, sx); float det = dot(sx, r1);
         n = normalize(abs(det) * n0 - sign(det) * (dH.x * r1 + dH.y * r2));
       #endif
       float sh = min(1., ${(1 - dark).toFixed(2)} + ${(dark * 1.25).toFixed(3)} * max(0., dot(n0, L)));
-      float rel = clamp(1. + 1.1 * (dot(n, L) - dot(n0, L)), .45, 1.5);
+      float rel = clamp(1. + 1.55 * (dot(n, L) - dot(n0, L)), .38, 1.6);
       // три мягкие лампы: сверху слева, тёплая полоса слева, холодная справа
       vec3 g = vec3(1., .98, .94) * (lamp(n, v, vec3(-.35, .75, .75), 38.) + .35 * lamp(n, v, vec3(-.35, .75, .75), 220.)) + vec3(1., .94, .85) * .7 * lamp(n, v, vec3(-1., .1, .45), 46.) + vec3(.88, .94, 1.) * .7 * lamp(n, v, vec3(1., .25, .55), 46.);
-      outgoingLight = outgoingLight * sh * rel + uG * g * (.14 + .86 * lm) * mix(vec3(1.), diffuseColor.rgb / max(max(diffuseColor.r, max(diffuseColor.g, diffuseColor.b)), .05), .7);
+      // «окно» рядом с монетой: его отблеск едет по поверхности, когда меняется наклон
+      vec3 M = normalize(uR * vec3(-.17, .22, .96) * 3.2 - (vPo - uC.xyz) / uC.w);
+      g = g * .75 + vec3(1., .985, .955) * (.3 * glow(n, v, M, 60.) + 1.2 * glow(n, v, M, 300.));
+      outgoingLight = outgoingLight * .9 * sh * rel + uG * g * (.17 + .86 * lm) * mix(vec3(1.), diffuseColor.rgb / max(max(diffuseColor.r, max(diffuseColor.g, diffuseColor.b)), .05), .7);
       #include <opaque_fragment>`); };
   m.customProgramCacheKey = () => 'plain' + dark; return m; }
 // K — полуразмер монеты: рельеф не зависит от того, крупная она или мелкая; у нечётких снимков он слабее
@@ -2387,7 +2405,7 @@ function buildShaped(coin, sh) {
   coinGroup.add(f, b, new THREE.Mesh(eg, edgeMat));
   (sh.h || []).forEach(([cx, cy, r]) => coinGroup.add(new THREE.Mesh(wallGeo(Array.from({ length: 64 }, (_, k) => [(cx - .5) * W + r * W * Math.cos(k * Math.PI / 32), (.5 - cy) * H + r * W * Math.sin(k * Math.PI / 32)]), T, true), edgeMat))); // стенки отверстий
   const asp = Math.min(1, (canvas.clientWidth / canvas.clientHeight) || 1); // узкий экран телефона: широкая монета должна влезть по ширине
-  baseZ = camZ = Math.max(H, W / asp) / 2 * 4.3; // камера по размеру этой монеты (раньше оставалась от предыдущей)
+  baseZ = Math.max(H, W / asp) / 2 * 4.3; // камера по размеру этой монеты (раньше оставалась от предыдущей)
 }
 // объёмные монеты (слиток, куб, цилиндр): настоящие грани; текстуры a/b — атласы развёрток граней, uv = [u0, v0, u1, v1] от левого верхнего угла
 function buildObject(coin, o) {
@@ -2423,7 +2441,7 @@ function buildObject(coin, o) {
       coinGroup.add(new THREE.Mesh(patch((s, t) => { const a = c + dir * (s - .5) * Math.PI, x = Math.cos(a), y = Math.sin(a); return [[R * x, R * y, up[2] * (.5 - t) * L], [x, y, 0]]; }, w.uv, 64, 1), mats[w.t])); });
   }
   const asp = Math.min(1, (canvas.clientWidth / canvas.clientHeight) || 1);
-  baseZ = camZ = Math.max(span[1], span[0] / asp, span[2] * .8) / 2 * 4.9;
+  baseZ = Math.max(span[1], span[0] / asp, span[2] * .8) / 2 * 4.9;
 }
 function buildCoin(coin) {
   clearCoin();
@@ -2436,31 +2454,111 @@ function buildCoin(coin) {
   // насечка условная: какое ребро у монеты на самом деле, в каталоге не указано
   const em = plainMat({ color: EDGE(coin.metal) }, .75), ring = Array.from({ length: 180 }, (_, k) => [.5 + .5 * Math.cos(k * Math.PI / 90), .5 + .5 * Math.sin(k * Math.PI / 90)]); tintEdge(coin, em, ring, ring);
   const e = new THREE.Mesh(reedGeo(R, T / 2 - .024 * R), em);
-  coinGroup.add(f, b, e); baseZ = camZ = R * 4.3;
+  coinGroup.add(f, b, e); baseZ = R * 4.3;
 }
-let rotY = -.5, rotX = .12, velY = 0, velX = 0, auto = true, dragging = false, lx = 0, ly = 0, anim = null, flip = null, running = false;
-canvas.addEventListener('pointerdown', e => { dragging = true; anim = null; lx = e.clientX; ly = e.clientY; canvas.setPointerCapture(e.pointerId); });
-canvas.addEventListener('pointermove', e => { if (!dragging) return; velY = (e.clientX - lx) * .01; velX = (e.clientY - ly) * .01; lx = e.clientX; ly = e.clientY; rotY += velY; rotX = THREE.MathUtils.clamp(rotX + velX, -1.2, 1.2); });
-const up = () => dragging = false; canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
-canvas.addEventListener('wheel', e => { e.preventDefault(); camZ = THREE.MathUtils.clamp(camZ + e.deltaY * .003 * baseZ / 7, baseZ * zoomMin, baseZ * 1.8); }, { passive: false });
-function animateTo(ty, tx = 0, dur = 900) { const n = ty + Math.round((rotY - ty) / (Math.PI * 2)) * Math.PI * 2; anim = { y0: rotY, x0: rotX, y1: n, x1: tx, t0: performance.now(), dur }; velX = velY = 0; }
-const setAuto = v => { auto = v; $('bAuto').classList.toggle('on', v); };
-$('bObv').onclick = () => { setAuto(false); animateTo(0); }; $('bRev').onclick = () => { setAuto(false); animateTo(Math.PI); };
-$('bAuto').onclick = () => setAuto(!auto);
-$('bFlip').onclick = () => { setAuto(false); flip = { t0: performance.now(), dur: 1500, turns: 4 + Math.floor(Math.random() * 3) }; animateTo(Math.random() < .5 ? 0 : Math.PI, 0, 1500); };
-const ease = t => 1 - Math.pow(1 - t, 3);
+/* ================= движение: монета с весом, свет от наклона телефона или курсора, приближение к точке ================= */
+const V3 = THREE.Vector3, Q4 = THREE.Quaternion, AX = new V3(1, 0, 0), AY = new V3(0, 1, 0), AZ = new V3(0, 0, 1), clamp = THREE.MathUtils.clamp;
+const qa = (ax, a) => new Q4().setFromAxisAngle(ax, a), CALM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const angVec = q => { const s = q.w < 0 ? -1 : 1, v = new V3(q.x * s, q.y * s, q.z * s), l = v.length(); return l < 1e-7 ? v.multiplyScalar(2) : v.multiplyScalar(2 * Math.atan2(l, q.w * s) / l); };
+const fromVec = v => { const a = v.length(); return a < 1e-9 ? new Q4() : qa(v.clone().divideScalar(a), a); };
+let auto = !CALM, running = false, prev = performance.now(), R0 = 1, mass = 1, far = 1, zoomMax = 3;   // R0 — полуразмер монеты, mass — «тяжесть» относительно 15 г
+const canvasH = () => canvas.clientHeight || 1, camDist = () => { const w = canvas.clientWidth, h = canvasH(); return baseZ * far * (w < h ? 1.35 * h / w : 1) * (w < 700 ? 1.3 : 1); };
+const pxPerUnit = () => canvasH() / (2 * camera.position.z * Math.tan(camera.fov * Math.PI / 360)) * camera.zoom;
+const N = { q: qa(AY, -.5), qT: qa(AY, -.5), w: new V3(), hold: false, spring: 0, th: -.5, L: null, toss: null, zoom: 1, zoomT: 1, pan: [0, 0], panT: [0, 0] };
+const INV = [1, 1, .5];                                      // диск: вокруг оси раскрутить вдвое тяжелее, чем опрокинуть
+const body = (v, inv) => { const b = v.clone().applyQuaternion(N.q.clone().invert()); b.set(b.x, b.y, inv ? b.z * INV[2] : b.z / INV[2]); return b.applyQuaternion(N.q); };
+function step3(h) {
+  if (N.hold || N.spring > 0 || auto) {                      // рука держит монету: тянет её к нужному положению, тяжёлая отстаёт сильнее
+    const wn = N.hold ? 30 / mass : N.spring > 0 ? 7.5 / Math.sqrt(mass) : 5, z = N.hold ? 1 : .82;
+    const e = angVec(N.qT.clone().multiply(N.q.clone().invert()));
+    N.w.addScaledVector(e, wn * wn * h).multiplyScalar(Math.max(0, 1 - 2 * z * wn * h)); N.L = null;
+    if (N.spring > 0) { N.spring -= h; if (e.length() < .002 && N.w.length() < .01) N.spring = 0; }
+  } else {                                                   // отпустили: летит сама, трение гасит вращение
+    if (!N.L) { if (N.w.length() > 16) N.w.setLength(16); N.L = body(N.w, false); }
+    N.L.multiplyScalar(Math.exp(-h / (.95 * mass))); if (N.L.length() < .03) N.L.set(0, 0, 0);
+    N.w.copy(body(N.L, true));
+  }
+  N.q.premultiply(fromVec(N.w.clone().multiplyScalar(h))).normalize();
+}
+function toss() {
+  setAuto(false); const face = Math.random() < .5 ? new Q4() : qa(AY, Math.PI), a0 = .4, ph0 = Math.random() * 6.283, roll = (Math.random() - .5) * .3;
+  const ax = new V3(1, (Math.random() - .5) * .7, 0).normalize(), TH = Math.PI * 2 * (3 + (Math.random() * 2 | 0));
+  const land = qa(AZ, ph0).multiply(qa(AX, a0)).multiply(qa(AZ, roll - ph0)).multiply(face);
+  N.toss = { t: 0, Tf: .95 + .12 * mass, Tw: 1.25 + .45 * mass, a0, ph: ph0, roll, face, ax, TH, land, C: qa(ax, TH).multiply(N.q).multiply(land.clone().invert()), I: new Q4(), H: clamp(camera.position.z / R0 - 3.6, .45, 1.05) };
+  N.zoomT = 1; N.panT = [0, 0]; N.w.set(0, 0, 0); N.L = null; N.spring = 0;
+}
+function tossTick(dt) {                                      // полёт к зрителю, падение плашмя, качание на ребре с учащением
+  const s = N.toss; s.t += dt; let z;
+  if (s.t < s.Tf) { const u = s.t / s.Tf, k = u * u * (3 - 2 * u);
+    N.q.copy(qa(s.ax, -s.TH * (1 - u))).multiply(s.C.clone().slerp(s.I, k)).multiply(s.land); z = 4 * s.H * R0 * u * (1 - u) + R0 * Math.sin(s.a0) * u; }
+  else { const u = Math.min(1, (s.t - s.Tf) / s.Tw), a = s.a0 * Math.pow(1 - u, .75), b = (s.t - s.Tf) / .17;
+    s.ph += dt * Math.min(46, 10 * Math.sqrt(s.a0 / Math.max(a, .004)));
+    N.q.copy(qa(AZ, s.ph)).multiply(qa(AX, a)).multiply(qa(AZ, s.roll - s.ph)).multiply(s.face); z = R0 * Math.sin(a) + (b < 1 ? .32 * R0 * b * (1 - b) : 0);
+    if (u >= 1) { N.toss = null; N.qT.copy(N.q); } }
+  return z;
+}
+// ---- свет: наклон телефона, иначе курсор, иначе медленное покачивание ----
+const tilt = { on: false, no: false, q: new Q4(), base: null, last: 0 }, mouse = { on: false, x: 0, y: 0 }, rig = new Q4(), M0 = new V3(-.17, .22, .96).normalize();
+function onTilt(e) {
+  if (e.beta == null || e.gamma == null) return; const d = Math.PI / 180, so = (screen.orientation && screen.orientation.angle || window.orientation || 0) * d;
+  tilt.q.setFromEuler(new THREE.Euler(e.beta * d, (e.alpha || 0) * d, -e.gamma * d, 'YXZ')).multiply(new Q4(-Math.SQRT1_2, 0, 0, Math.SQRT1_2)).multiply(qa(AZ, -so));
+  if (!tilt.on) { tilt.on = true; tilt.base = tilt.q.clone(); tiltBtn(); } tilt.last = performance.now();
+}
+function lightTick(now, dt) {
+  let T, k = .12, par = null;
+  if (tilt.on && now - tilt.last < 3000) { tilt.base.slerp(tilt.q, 1 - Math.exp(-dt / 9));   // привычное положение руки постепенно становится «нулём»
+    const v = angVec(tilt.q.clone().invert().multiply(tilt.base)); if (v.length() > .6) v.setLength(.6); par = fromVec(v.clone().multiplyScalar(.4)); T = fromVec(v.multiplyScalar(2.3)); k = .05; }
+  else if (mouse.on) { const u = pxPerUnit() * R0, p = new V3((mouse.x * canvas.clientWidth / 2) / u - N.pan[0] / R0, (mouse.y * canvasH() / 2) / u - N.pan[1] / R0, 0); p.multiplyScalar(1 + 3.07 * R0 / camera.position.z); if (p.length() > 2.6) p.setLength(2.6); p.z = 3.07; T = new Q4().setFromUnitVectors(M0, p.normalize()); }   // отблеск под курсором
+  else { const t = now / 1000; T = qa(AY, .38 * Math.sin(t * .7)).multiply(qa(AX, .22 * Math.sin(t * .53))); k = .3; }
+  rig.slerp(T, 1 - Math.exp(-dt / k)); LIGHT.value.setFromMatrix4(new THREE.Matrix4().makeRotationFromQuaternion(rig)); return par;
+}
+let parQ = new Q4();
+function zoomAt(px, py, k, dx = 0, dy = 0) {                 // точка монеты под пальцами остаётся под пальцами
+  const r = canvas.getBoundingClientRect(), x = px - r.left - r.width / 2, y = r.height / 2 - (py - r.top), u0 = pxPerUnit() / camera.zoom * N.zoomT, z = clamp(N.zoomT * k, .75, zoomMax), u1 = u0 / N.zoomT * z;
+  const wx = (x - dx) / u0 - N.panT[0], wy = (y + dy) / u0 - N.panT[1]; N.zoomT = z; const lim = R0 * 1.05 * Math.max(0, 1 - 1 / z);
+  N.panT = [clamp(x / u1 - wx, -lim, lim), clamp(y / u1 - wy, -lim, lim)];
+}
+const zoomOut = () => { N.zoomT = 1; N.panT = [0, 0]; };
+/* пальцы и мышь: один палец крутит, два — приближают, сдвигают и поворачивают; двойное касание — сразу крупно */
+const P = new Map(); let pinch = null, tapT = 0, tapXY = [0, 0], moved = 0;
+const pinchNow = () => { const [a, b] = [...P.values()]; return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, d: Math.hypot(a.x - b.x, a.y - b.y) || 1, a: Math.atan2(b.y - a.y, b.x - a.x) }; };
+canvas.addEventListener('pointerdown', e => { canvas.setPointerCapture(e.pointerId); P.set(e.pointerId, { x: e.clientX, y: e.clientY }); moved = 0; N.toss = null; setAuto(false); N.spring = 0; if (P.size === 1) { N.hold = true; N.qT.copy(N.q); } pinch = P.size === 2 ? pinchNow() : null; });
+canvas.addEventListener('pointermove', e => {
+  if (e.pointerType === 'mouse') { const r = canvas.getBoundingClientRect(); mouse.on = true; mouse.x = clamp((e.clientX - r.left) / r.width * 2 - 1, -1, 1); mouse.y = clamp(1 - (e.clientY - r.top) / r.height * 2, -1, 1); }
+  const p = P.get(e.pointerId); if (!p) return; const dx = e.clientX - p.x, dy = e.clientY - p.y; p.x = e.clientX; p.y = e.clientY; moved += Math.abs(dx) + Math.abs(dy);
+  if (P.size === 1) { const rpx = Math.max(60, R0 * pxPerUnit()); N.qT.premultiply(fromVec(new V3(dy / rpx, dx / rpx, 0).multiplyScalar(1.15))); }
+  else if (pinch) { const n = pinchNow(); zoomAt(n.x, n.y, n.d / pinch.d, n.x - pinch.x, n.y - pinch.y); N.qT.premultiply(qa(AZ, Math.atan2(Math.sin(pinch.a - n.a), Math.cos(pinch.a - n.a)))); pinch = n; } });
+const up = e => { if (!P.delete(e.pointerId)) return; pinch = null; if (P.size) return; N.hold = false; if (N.zoomT < 1) zoomOut(); if (e.type !== 'pointerup') return;
+  const t = e.timeStamp; if (moved >= 8) return; if (t - tapT < 320 && Math.hypot(e.clientX - tapXY[0], e.clientY - tapXY[1]) < 30) { N.zoomT > 1.2 ? zoomOut() : zoomAt(e.clientX, e.clientY, Math.min(2.6, zoomMax)); tapT = 0; } else { tapT = t; tapXY = [e.clientX, e.clientY]; } };
+canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up); canvas.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !P.size) mouse.on = false; });
+canvas.addEventListener('wheel', e => { e.preventDefault(); zoomAt(e.clientX, e.clientY, Math.exp(-clamp(e.deltaY, -120, 120) * (e.ctrlKey ? .01 : .0022))); if (N.zoomT < 1) zoomOut(); }, { passive: false });
+const setAuto = v => { if (v && !auto) { const n = AZ.clone().applyQuaternion(N.q); N.th = Math.atan2(n.x, n.z); N.L = null; } auto = v; $('bAuto').classList.toggle('on', v); };
+const showSide = back => { setAuto(false); N.toss = null; N.L = null; N.qT.copy(back ? qa(AY, Math.PI) : new Q4()); N.spring = 3; zoomOut(); };
+$('bObv').onclick = () => showSide(false); $('bRev').onclick = () => showSide(true);
+$('bAuto').onclick = () => { N.toss = null; N.spring = 0; setAuto(!auto); }; $('bFlip').onclick = toss;
+// датчик наклона слушаем только при открытой карточке; iPhone один раз спрашивает разрешение — для него отдельная кнопка
+const askTilt = matchMedia('(pointer: coarse)').matches && typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function';
+const tiltBtn = () => { $('bTilt').hidden = !askTilt || tilt.on || tilt.no; };
+const listenTilt = on => { if (on) { addEventListener('deviceorientation', onTilt); setTimeout(tiltBtn, 700); } else { removeEventListener('deviceorientation', onTilt); tilt.on = false; } };
+$('bTilt').onclick = () => DeviceOrientationEvent.requestPermission().then(r => { if (r !== 'granted') tilt.no = true; tiltBtn(); }).catch(() => { tilt.no = true; tiltBtn(); });
+function placeCoin(coin) {                                    // новая монета в просмотре: размер, вес, исходное положение
+  coinGroup.position.set(0, 0, 0); coinGroup.quaternion.identity(); coinGroup.updateMatrixWorld(true); const s = new THREE.Box3().setFromObject(coinGroup).getSize(new V3());
+  R0 = Math.max(s.x, s.y) / 2 || 1; mass = coin.weight > 0 ? clamp(Math.pow(coin.weight / 15, .4), .75, 1.9) : 1; const q = coin.photo ? coinQ(coin.id) : 0;
+  far = q === 2 ? 1.12 : 1; zoomMax = [HAS_HI.has(coin.id) ? 4 : 2.6, 1.6, 1.15][q];   // чем хуже снимок, тем меньше даём приблизить
+  N.th = CALM ? 0 : -.5; N.q.copy(qa(AX, .14)).multiply(qa(AY, N.th)); N.qT.copy(N.q); N.w.set(0, 0, 0); N.L = N.toss = null; N.hold = false; N.spring = 0; N.zoom = 1; N.pan = [0, 0]; zoomOut(); P.clear(); pinch = null; setAuto(!CALM);
+}
 function resize() { const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 new ResizeObserver(resize).observe(stage);
-let prev = performance.now();
 function tick(now) {
-  if (!running) return; const dt = Math.min((now - prev) / 1000, .05); prev = now;
-  if (anim) { const p = Math.min((now - anim.t0) / anim.dur, 1), k = ease(p); rotY = anim.y0 + (anim.y1 - anim.y0) * k; rotX = anim.x0 + (anim.x1 - anim.x0) * k; if (p >= 1) anim = null; }
-  else if (!dragging) { if (auto) rotY += dt * .6; rotY += velY; rotX = THREE.MathUtils.clamp(rotX + velX, -1.2, 1.2); velY *= .92; velX *= .92; if (!auto) rotX += -rotX * .02; }
-  let fx = 0, lift = 0;
-  if (flip) { const p = Math.min((now - flip.t0) / flip.dur, 1); fx = ease(p) * flip.turns * Math.PI * 2; lift = Math.sin(p * Math.PI) * baseZ * .15; if (p >= 1) { flip = null; fx = 0; lift = 0; } }
-  coinGroup.rotation.set(rotX + fx, rotY, 0, 'YXZ'); coinGroup.position.y = lift;
-  const w = canvas.clientWidth, h = canvas.clientHeight, fit = (w < h ? 1.35 * h / w : 1) * (w < 700 ? 1.3 : 1);
-  camera.position.z += (camZ * fit - camera.position.z) * .15; renderer.render(scene, camera); requestAnimationFrame(tick);
+  if (!running) return; const dt = clamp((now - prev) / 1000, 0, .05); prev = now; let z = 0;
+  if (N.toss) z = tossTick(dt);
+  else { if (auto && !N.hold && !(N.spring > 0)) { N.th += dt * (.28 + .85 * Math.sin(N.th) ** 2); N.qT.copy(qa(AX, .14 + .07 * Math.sin(now / 1700))).multiply(qa(AY, N.th)); }   // лицом к зрителю задерживается, ребром проходит быстрее
+    const n = Math.max(1, Math.ceil(dt / .006)); for (let i = 0; i < n; i++) step3(dt / n); }
+  camera.position.z = camDist(); CENTER.value.set(N.pan[0], N.pan[1], z - camera.position.z, R0);
+  parQ.slerp(lightTick(now, dt) || new Q4(), 1 - Math.exp(-dt / .07));
+  const k = 1 - Math.exp(-dt / .07); N.zoom += (N.zoomT - N.zoom) * k; for (const j of [0, 1]) N.pan[j] += (N.panT[j] - N.pan[j]) * k;
+  coinGroup.quaternion.copy(parQ).multiply(N.q); coinGroup.position.set(N.pan[0], N.pan[1], z); camera.zoom = N.zoom; camera.updateProjectionMatrix();
+  renderer.render(scene, camera); requestAnimationFrame(tick);
 }
 
 /* ================= coin modal & my copy ================= */
@@ -2526,17 +2624,17 @@ window.openCoin = async (id, fromHistory) => {
   modal.classList.add('open'); document.body.style.overflow = 'hidden'; ev('open3d');
   if (SHAPES[id] && !SHAPES[id].f && !SHAPES[id].obj) { await loadShapes(); if (current !== id) return; }
   if (coin.photo && !fullCache[id]) { clearCoin(); renderer.render(scene, camera); try { fullCache[id] = await getFull(id); } catch (e) {} if (current !== id) return; }
-  buildCoin(coin); zoomMin = coin.photo ? [.6, .8, .95][coinQ(id)] : .6; if (coin.photo && coinQ(id) === 2) camZ = baseZ * 1.12; rotY = -.5; rotX = .12; setAuto(true); anim = null; flip = null;
+  buildCoin(coin); placeCoin(coin);
   // соседние монеты в списке грузим заранее — стрелки ← → листают без ожидания
   const vi = view.findIndex(c => c.id === id);
   [view[vi - 1], view[vi + 1]].forEach(c => { if (c && c.photo && !fullCache[c.id]) getFull(c.id).then(u => { fullCache[c.id] = u; }).catch(() => {}); });
-  requestAnimationFrame(() => { resize(); camera.position.z = camZ; if (!running) { running = true; prev = performance.now(); requestAnimationFrame(tick); } });
+  requestAnimationFrame(() => { resize(); if (!running) { running = true; listenTilt(true); prev = performance.now(); requestAnimationFrame(tick); } });
   const src = await Store.getPhoto(id); if (current === id && !photoDirty) showPhoto(src);
 };
 window.onStoreChange = () => { if (current != null && modal.classList.contains('open')) { syncWishBtn(current); $('bRemove').hidden = !Store.owned(current); $('bSave').textContent = Store.owned(current) ? '★ Сохранить' : '★ В коллекцию'; if (!document.activeElement || !document.activeElement.closest('.form')) { const r = Store.items[current]; if (r) $('fQty').value = r.qty ?? ''; } } };
 function closeModal(fromHistory) {
   if (!modal.classList.contains('open') && current == null) return;
-  modal.classList.remove('open'); document.body.style.overflow = ''; running = false; current = null; document.title = BASE_TITLE;
+  modal.classList.remove('open'); document.body.style.overflow = ''; running = false; listenTilt(false); current = null; document.title = BASE_TITLE;
   if (fromHistory === true || PATH2ID[location.pathname] == null) return;
   const st = history.state || {};
   if (st.pushed) history.back(); else history.replaceState(null, '', (st.base || PREFIX + '/') + location.hash);
