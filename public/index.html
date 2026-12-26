@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Проба 3D · Jadiger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--bg:#0e1116;--panel:#161a21;--line:#262c36;--text:#e9e6df;--muted:#9aa0aa;--gold:#c9a96a;--gold2:#e6cf9c}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overscroll-behavior:none}
+body{font:14px/1.45 Inter,system-ui,sans-serif;color:var(--text);background:var(--bg);display:flex;flex-direction:column;height:100dvh;overflow:hidden;-webkit-user-select:none;user-select:none}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(10px,env(safe-area-inset-top)) 16px 10px;border-bottom:1px solid var(--line)}
+h1{font:600 22px/1 "Cormorant Garamond",Georgia,serif;margin:0;color:var(--gold2)}
+button{font:500 14px/1 Inter,system-ui,sans-serif;color:var(--text);background:#232936;border:1px solid var(--line);border-radius:10px;padding:0 14px;min-height:44px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}[hidden]{display:none!important}
+.seg{display:flex;border:1px solid var(--line);border-radius:12px;padding:3px;background:var(--panel)}.seg button{background:none;border:0;min-height:38px;color:var(--muted)}.seg button[aria-pressed=true]{background:var(--gold);color:#17130a}
+.stage{flex:1;min-height:0;position:relative;background:radial-gradient(closest-side at 50% 48%,#2a3142 0%,#151922 78%)}
+.stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}.stage canvas:active{cursor:grabbing}
+#hint{position:absolute;top:12px;left:16px;right:16px;text-align:center;font-size:13px;color:#b4bac4;pointer-events:none;margin:0;text-wrap:balance}
+#bTilt{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:var(--gold);color:#17130a;border-color:var(--gold);white-space:nowrap}
+.ctl{display:flex;justify-content:center;gap:8px;padding:10px 12px;flex-wrap:wrap;border-top:1px solid var(--line)}.ctl button{padding:0 12px}.ctl button[aria-pressed=true]{border-color:var(--gold);color:var(--gold2)}
+#coins{display:flex;justify-content:safe center;gap:6px;padding:0 12px max(12px,env(safe-area-inset-bottom));overflow-x:auto}
+.coin{flex:0 0 auto;width:70px;padding:6px 2px;background:none;border-color:transparent;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:12px;color:var(--muted)}.coin img{pointer-events:none}.coin[aria-pressed=true]{border-color:var(--gold);color:var(--text)}
+#hint,#bTilt{transition:opacity .25s}.near #hint,.near #bTilt{opacity:0;pointer-events:none}
+</style><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script></head><body><header><h1>Проба 3D</h1><div class="seg" role="group" aria-label="Поведение монеты"><button data-mode="old">Как сейчас</button><button data-mode="new">Новое</button></div></header>
+<div class="stage" id="stage"><canvas id="c" aria-label="Монета в 3D"></canvas><p id="hint"></p><button id="bTilt" hidden>Включить свет от наклона</button></div>
+<div class="ctl"><button id="bObv">Аверс</button><button id="bRev">Реверс</button><button id="bFlip">Подбросить</button><button id="bAuto">Авто</button></div>
+<div id="coins"></div>
+
+<script type="module">
+import * as THREE from 'three';
+const $ = id => document.getElementById(id), canvas = $('c'), stage = $('stage');
+const COINS = [{"id": 25, "name": "AIÝ", "metal": "мельхиор", "diam": 33, "weight": 15, "hi": 0, "photo": true}, {"id": 27, "name": "Улус Жошы", "metal": "мельхиор", "diam": 33, "weight": 15, "hi": 0, "photo": true}, {"id": 837, "name": "Беркут", "metal": "Ag 999", "diam": 38.61, "weight": 31.1, "hi": 1, "photo": true}, {"id": 644, "name": "30 лет", "metal": "Au 999", "diam": 22.6, "weight": 7.78, "hi": 1, "photo": true}, {"id": 8559, "name": "Неясыть", "metal": "Ag 999", "diam": 0, "weight": 62.2, "hi": 1, "photo": true}], SHAPES = {"8559":{"ar":0.5586,"k":"фигурная","f":[0.44,0.0035,0.341,0.0132,0.2976,0.0266,0.2629,0.0402,0.2214,0.0619,0.1873,0.0843,0.163,0.1155,0.1385,0.1613,0.1267,0.1925,0.1212,0.2178,0.1247,0.2403,0.1223,0.2568,0.0771,0.3307,0.0687,0.3607,0.065,0.3908,0.0691,0.4451,0.0889,0.5331,0.0961,0.5514,0.1215,0.5852,0.1324,0.6113,0.1358,0.6297,0.1292,0.6403,0.1137,0.6494,0.0456,0.6665,0.0215,0.6756,0.0076,0.6891,0.0054,0.7047,0.0165,0.7367,0.0336,0.7649,0.0765,0.8164,0.1097,0.8436,0.1279,0.8504,0.1505,0.8511,0.1835,0.8459,0.2686,0.824,0.2843,0.823,0.2944,0.8246,0.3003,0.8288,0.3042,0.8375,0.3179,0.9136,0.335,0.9361,0.3537,0.9507,0.3741,0.9608,0.4435,0.9898,0.4713,0.9953,0.4956,0.9909,0.5268,0.9773,0.5373,0.9752,0.5581,0.9762,0.6032,0.9871,0.6414,0.9881,0.6744,0.9809,0.7005,0.9674,0.7104,0.9576,0.7187,0.941,0.7311,0.8786,0.7329,0.8278,0.7258,0.7898,0.7292,0.7693,0.7415,0.7603,0.7637,0.7547,0.7863,0.753,0.894,0.7525,0.92,0.7479,0.9391,0.7395,0.9583,0.7202,0.9767,0.6814,0.9903,0.629,0.9923,0.597,0.9883,0.5815,0.9764,0.5711,0.9573,0.5651,0.9102,0.5573,0.8989,0.5523,0.8938,0.5466,0.8928,0.5147,0.9012,0.4867,0.9017,0.4461,0.9051,0.4315,0.9051,0.4054,0.9007,0.385,0.887,0.353,0.8577,0.3055,0.8228,0.2666,0.8072,0.1594,0.795,0.135,0.7667,0.099,0.7386,0.0736,0.7196,0.0611,0.6241,0.0247,0.5963,0.0185,0.5442,0.0119,0.4904,0.009],"b":[0.5147,0.0034,0.4112,0.0137,0.3612,0.0213,0.3319,0.0288,0.244,0.0658,0.2252,0.0785,0.1991,0.1038,0.1773,0.134,0.1623,0.1662,0.154,0.2714,0.1086,0.3346,0.0838,0.3937,0.0805,0.4276,0.0872,0.4586,0.0863,0.478,0.101,0.5321,0.1003,0.5553,0.0952,0.5611,0.084,0.5665,0.0372,0.5753,0.0217,0.5807,0.0097,0.5912,0.0059,0.6048,0.0114,0.6435,0.0239,0.6843,0.0449,0.726,0.0641,0.7464,0.088,0.7566,0.1138,0.7608,0.1294,0.7616,0.2122,0.7587,0.2431,0.7605,0.2638,0.7652,0.2775,0.7742,0.2841,0.7927,0.2774,0.8395,0.281,0.8746,0.299,0.9449,0.3069,0.9605,0.3193,0.9722,0.344,0.9843,0.375,0.9912,0.394,0.9915,0.4181,0.989,0.4647,0.977,0.4785,0.9753,0.4888,0.9769,0.5198,0.9897,0.5474,0.9947,0.5733,0.9897,0.6558,0.9517,0.6761,0.9361,0.6936,0.9117,0.7044,0.8327,0.7073,0.8249,0.7128,0.8209,0.7245,0.8191,0.7417,0.8206,0.8142,0.838,0.8539,0.8443,0.8763,0.8442,0.8962,0.8368,0.9287,0.8077,0.9625,0.764,0.9819,0.7299,0.9925,0.694,0.9874,0.6785,0.9752,0.668,0.9511,0.6584,0.92,0.653,0.8801,0.6426,0.8633,0.6326,0.8572,0.6219,0.8567,0.6132,0.8692,0.5775,0.8925,0.5437,0.8981,0.5273,0.9126,0.4325,0.9129,0.3821,0.9063,0.3501,0.8949,0.319,0.8532,0.2607,0.8457,0.2452,0.845,0.2091,0.8369,0.1799,0.7925,0.1019,0.7779,0.0843,0.766,0.0746,0.7199,0.0475,0.6751,0.0288,0.6113,0.0101,0.5423,0.0037]}}, RIG = { value: new THREE.Matrix3() }, NEW = { value: 1 }, CEN = { value: new THREE.Vector4(0, 0, 0, 1) };
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(32, 1, 0.1, 2000);
+const EDGE_K = 0.065; // толщина = 6,5% диаметра (медиана по каталогу)
+const DENS = m => /au/i.test(m) ? 19.3 : /ag/i.test(m) ? 10.4 : /тантал/i.test(m) ? 16.6 : /нибрасс/i.test(m) ? 8.5 : 8.8;
+const isGold = m => /au|золото/i.test(m) && !/ag|серебр|северное/i.test(m);
+const EDGE = m => isGold(m) || /au/i.test(m) ? 0xe2b95c : /^(северное золото|латунь|алюминиевая бронза)/i.test(m) ? 0xd8bf7a : /^медь$/i.test(m) ? 0xc98a5e : /ag/i.test(m) ? 0xdfe1e4 : /тантал/i.test(m) ? 0x8a909a : /нибрасс/i.test(m) ? 0xd8bf7a : 0xcfd0d2;
+const coinGroup = new THREE.Group(); scene.add(coinGroup);
+let camZ = 7, baseZ = 7, zoomMin = .6; const texLoader = new THREE.TextureLoader();
+function faceTexture(coin, side) {
+  if (coin.photo && fullCache[coin.id]) { const t = texLoader.load(fullCache[coin.id][side === 'obv' ? 0 : 1]); t.colorSpace = THREE.SRGBColorSpace; return t; }
+  const cv = document.createElement('canvas'); cv.width = cv.height = 1024; drawFace(cv, coin, side); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+function clearCoin() { coinGroup.children.slice().forEach(ch => { dispose(ch); coinGroup.remove(ch); }); }
+// ---- край монеты: приподнятый ободок со скруглением к ребру. [доля радиуса, высота] ----
+const RIM = [[0, 0], [.3, 0], [.6, 0], [.8, 0], [.9, 0], [.935, 0], [.945, .002], [.954, .008], [.962, .013], [.97, .0155], [.978, .0155], [.985, .012], [.9905, .005], [.995, -.004], [.998, -.013], [1, -.024]];
+const rimSl = j => { const a = RIM[Math.max(0, j - 1)], b = RIM[Math.min(RIM.length - 1, j + 1)]; return (b[1] - a[1]) / (b[0] - a[0]); };
+function meshGeo(p, no, uv, ix) { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(no, 3)); if (uv) g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(ix); return g; }
+function discGeo(R, n = 256) { const p = [], no = [], uv = [], ix = [];
+  RIM.forEach(([f, h], j) => { const s = rimSl(j), l = Math.hypot(1, s), t = .498 * Math.min(f, .994);
+    for (let i = 0; i <= n; i++) { const a = i / n * Math.PI * 2, c = Math.cos(a), d = Math.sin(a); p.push(c * f * R, d * f * R, h * R); no.push(-s * c / l, -s * d / l, 1 / l); uv.push(c * t + .5, d * t + .5);
+      if (j && i < n) { const k = j * (n + 1) + i, u = k - n - 1; ix.push(u, k, k + 1, u, k + 1, u + 1); } } });
+  return meshGeo(p, no, uv, ix); }
+// ребро с насечкой: канавки настоящие, поэтому видны и на силуэте
+function reedGeo(R, h, reeds = 150) { const per = 8, n = reeds * per, D = .011 * R, prof = [0, .15, .85, 1, 1, .85, .15, 0], rows = [[-h, 0], [-h + .008 * R, 1], [h - .008 * R, 1], [h, 0]], p = [], no = [], ix = [];
+  const rad = (i, k) => R - D * k * (1 - prof[(i + per) % per]);
+  rows.forEach(([z, k]) => { for (let i = 0; i <= n; i++) { const a = i / n * Math.PI * 2, r = rad(i, k), s = (rad(i + 1, k) - rad(i - 1, k)) / (4 * Math.PI / n) / r, l = Math.hypot(1, s), c = Math.cos(a), d = Math.sin(a); p.push(c * r, d * r, z); no.push((c + d * s) / l, (d - c * s) / l, 0); } });
+  for (let j = 0; j < 3; j++) for (let i = 0; i < n; i++) { const k = j * (n + 1) + i, u = k + n + 1; ix.push(k, k + 1, u + 1, k, u + 1, u); }
+  return meshGeo(p, no, null, ix); }
+// ободок по контуру фигурной монеты: контур сдвигается внутрь. null — форма слишком изрезана, тогда сторона остаётся плоской
+function rimShaped(P, K, W, H, holes) {
+  P = P.filter((a, i) => { const b = P[(i + 1) % P.length]; return Math.hypot(a[0] - b[0], a[1] - b[1]) > K * 1e-4; });
+  let A = 0; const n = P.length; for (let i = 0; i < n; i++) { const a = P[i], c = P[(i + 1) % n]; A += a[0] * c[1] - c[0] * a[1]; } if (A < 0) P.reverse();
+  const nr = P.map((a, i) => { const c = P[(i + 1) % n], x = c[0] - a[0], y = c[1] - a[1], L = Math.hypot(x, y); return [y / L, -x / L]; });
+  const mi = P.map((_, i) => { const a = nr[(i - 1 + n) % n], b = nr[i], q = Math.max(.35, 1 + a[0] * b[0] + a[1] * b[1]); return [(a[0] + b[0]) / q, (a[1] + b[1]) / q]; });
+  const J = RIM.map((_, j) => j).filter(j => RIM[j][0] >= .935), at = (i, j) => { const d = (1 - RIM[j][0]) * K; return [P[i][0] - mi[i][0] * d, P[i][1] - mi[i][1] * d]; };
+  let bad = 0; for (let i = 0; i < n; i++) { const a = at(i, J[0]), c = at((i + 1) % n, J[0]), e = P[(i + 1) % n]; if ((c[0] - a[0]) * (e[0] - P[i][0]) + (c[1] - a[1]) * (e[1] - P[i][1]) < 0) bad++; }
+  if (bad > n * .04) return null;
+  const p = [], no = [], uv = [], ix = [], put = (x, y, z, v) => { p.push(x, y, z); no.push(...v); uv.push(x / W * .996 + .5, y / H * .996 + .5); };
+  const inner = P.map((_, i) => new THREE.Vector2(...at(i, J[0]))), hp = holes.map(h => h.getPoints(48)); [...inner, ...hp.flat()].forEach(v => put(v.x, v.y, 0, [0, 0, 1])); THREE.ShapeUtils.triangulateShape(inner, hp).forEach(t => ix.push(...t));
+  // на острых углах грани ободка не сглаживаем
+  for (let i = 0; i < n; i++) { const i2 = (i + 1) % n, N = (k, own) => { const a = nr[(k - 1 + n) % n], b = nr[k]; if (a[0] * b[0] + a[1] * b[1] < .5) return own; const x = a[0] + b[0], y = a[1] + b[1], L = Math.hypot(x, y); return [x / L, y / L]; }, na = N(i, nr[i]), nc = N(i2, nr[i]), o = p.length / 3;
+    J.forEach((j, m) => { const s = m ? rimSl(j) : 0, l = Math.hypot(1, s), z = RIM[j][1] * K, a = at(i, j), c = at(i2, j); put(a[0], a[1], z, [-s * na[0] / l, -s * na[1] / l, 1 / l]); put(c[0], c[1], z, [-s * nc[0] / l, -s * nc[1] / l, 1 / l]);
+      if (m) { const u = o + m * 2; ix.push(u - 2, u, u + 1, u - 2, u + 1, u - 1); } }); }
+  return meshGeo(p, no, uv, ix); }
+// Качество снимка (измерено по ширине краёв рисунка): 0 — чёткий, 1 — средний, 2 — мыльный. Чем хуже фото, тем скромнее показ:
+// объём и блеск подчёркивают дефекты. Числа — номера сторон (id * 2 + сторона), записаны разностями.
+const PHOTO_Q = new Map(); ['3f6.1.5f.4.18.1.2b.82.1.d3.36.8.4.38e.2c7.1.1.2.2.34d.1.3e.46.7.20.e.8.10.17ab.1c6.62.a7.1.68.3.1.1.1.3d.1.a.2.9.1.20.2.15.1.15.5.5.2.5.b.24.1.d.2.37.1d.10.1.17.1.1.1.59.15.1.1.2.4b.1.2b.4.20.1.1.1.3.1.b.1.1.1.7.1.7.1.3.1.3.1.7.1.3.1.b.4.1.1.1.3.1.1.1.1.1.12.1.1.2.2.b.3.1.2.1.5.4.ce.4a.1.2.10.a.2.35.1.8.1.1.10.3.1.1.4.1.4.5.1.b.1.5.1a.1.1.1.2.d.1.3.f.2.3.1.a90.4.8.2.1af.1.9.1.1.1.5.1.9.6.1.3.1a.5.d.1.7.1.5.3.f.1.3.1.1.1.1.1.1.1.1.1.1.1.5.1.d.1.1.18.1.1.2.1.1.1.1.2.1.1.2.1.1.1.1.1.1.1.3.1.3.1.11.1.1.8.1.1.1.1.6.1.1.1.1.1.1.1.3.1.1.1.f.1.1.1.11.2.1.3.1.1.1.1.1.3.4.1.3.1.1.1.1.1.1.1.1.1.3.1.1.1.1.1.1.1.1.1.1.1.3.1.1.1.3.1.1.1.1.1.1.1.1.1.1.1.1.2.1.1.1.1.1.1.1.1.1.1.a.1.b.1.7.2.2.1.1.1.1.1.1.1.4.1.1.1.1.3.1.3.2.2.1.1.1.3.2.1.1.1.1.1.1.2.1.1.1.1.1.1.1.5.1.1.1.1.2.1.1.1.1.2.1.1.1.3.1.2.2.2.a.7.1.1.1.1.1.1.1.2.3.1.1.1.8.25.1.1.1.2.3.1.5.1.1.1.1.1.3.1.1.1.1.1.3.1.1.1.1.1.f.1.3.8.1.7.1.1.1.10.4e.5.13.c.1f.1.1.1.8.4.89.1.3.4.1.3.1.3.1.3.4.1.3.1.3.1.1a.70.3.1.a.4.23.7.2.6.5e.1.5.2.6.40e.1.1.1.2.1.3.1.1.1.1.2.1.1.1.1.1.2.2.1.1.3.1.5.1.1.1.1.1.1.1.3.8.1.1.1.3.1.1.1.1.1.2.1.1.2.1.1.1.1.1.1.1.1.1.1.3.1.1.1.2.1.1.1.1.1.1.3.1.3.1.7.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1f1.1.1e.b.1.4.1.1.3.1.f.1.1.4.1.7.2.1ce',
+  '8f5.2.2.2.3.1.1c.2271.4a8.1.19.2.4.1c.1.2.23.1.f15.e1.10.45.1.f1.44b']
+  .forEach((s, q) => { let n = 0; s.split('.').forEach(d => { n += parseInt(d, 16); PHOTO_Q.set(n, q + 1); }); });
+const sideQ = (id, side) => PHOTO_Q.get(id * 2 + (side === 'obv' ? 0 : 1)) || 0, coinQ = id => Math.max(sideQ(id, 'obv'), sideQ(id, 'rev'));
+// Монета — фотография как есть, поверх неё свет: рельеф имитируется по яркости снимка, по поверхности скользят блики.
+// Цвета снимка не меняем: зеркала и замены чёрного поля нет. dark — затемнение при повороте, bump — сила рельефа, gl — сила бликов
+function plainMat(o, dark, bump = 0, gl = .75) { const m = new THREE.MeshBasicMaterial(o); if (!o.map) m.color.multiplyScalar(.58);   // ребро не ярче самой монеты
+  m.onBeforeCompile = s => { s.uniforms.uB = { value: bump }; s.uniforms.uG = { value: gl }; s.uniforms.uR = RIG; s.uniforms.uN = NEW; s.uniforms.uC = CEN;
+    s.vertexShader = 'varying vec3 vNo, vPo;\n' + s.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\nvNo = normalize(normalMatrix * normal); vPo = mvPosition.xyz;');
+    s.fragmentShader = `varying vec3 vNo, vPo; uniform float uB, uG; uniform mat3 uR; uniform float uN; uniform vec4 uC; float glow(vec3 n, vec3 v, vec3 l, float p) { return pow(max(0., dot(n, normalize(l + v))), p); }
+      float lum(vec3 c) { return sqrt(dot(c, vec3(.299, .587, .114))); }
+      float lamp(vec3 n, vec3 v, vec3 l, float p) { return pow(max(0., dot(n, normalize(normalize(uR * l) + v))), p); }
+      ` + s.fragmentShader.replace('#include <opaque_fragment>', `vec3 n0 = normalize(vNo), n = n0, v = normalize(-vPo), L = uR * vec3(-.31, .43, .848);
+      float lm = lum(diffuseColor.rgb);
+      #ifdef USE_MAP
+      #define H(x, y) lum(texture2D(map, vMapUv + vec2(x, y)).rgb)
+        vec2 ux = dFdx(vMapUv), uy = dFdy(vMapUv); float h0 = lum(texture2D(map, vMapUv).rgb);
+        vec2 dH = uB * mix(.3, 1., smoothstep(.2, .6, h0)) * vec2(lum(texture2D(map, vMapUv + ux).rgb) - h0, lum(texture2D(map, vMapUv + uy).rgb) - h0);
+        if (uN > .5) {   // новое: наклон поверхности по соседним точкам фото, а не по соседним пикселям экрана — без ступенек вблизи
+          vec2 e = max(1.5 / vec2(textureSize(map, 0)), abs(ux) + abs(uy)); float a = H(-e.x, e.y), b = H(0., e.y), c = H(e.x, e.y), d = H(-e.x, 0.), f = H(e.x, 0.), p = H(-e.x, -e.y), q = H(0., -e.y), w = H(e.x, -e.y);
+          vec2 G = vec2(c + 2. * f + w - a - 2. * d - p, a + 2. * b + c - p - 2. * q - w) / (8. * e); dH = uB * mix(.3, 1., smoothstep(.2, .6, h0)) * vec2(dot(G, ux), dot(G, uy)); }
+        vec3 sx = dFdx(vPo), sy = dFdy(vPo), r1 = cross(sy, n0), r2 = cross(n0, sx); float det = dot(sx, r1);
+        n = normalize(abs(det) * n0 - sign(det) * (dH.x * r1 + dH.y * r2));
+      #endif
+      float sh = min(1., ${(1 - dark).toFixed(2)} + ${(dark * 1.25).toFixed(3)} * max(0., dot(n0, L)));
+      float rel = clamp(1. + mix(1.1, 1.55, uN) * (dot(n, L) - dot(n0, L)), mix(.45, .38, uN), mix(1.5, 1.6, uN));
+      // три мягкие лампы: сверху слева, тёплая полоса слева, холодная справа
+      vec3 g = vec3(1., .98, .94) * (lamp(n, v, vec3(-.35, .75, .75), 38.) + .35 * lamp(n, v, vec3(-.35, .75, .75), 220.)) + vec3(1., .94, .85) * .7 * lamp(n, v, vec3(-1., .1, .45), 46.) + vec3(.88, .94, 1.) * .7 * lamp(n, v, vec3(1., .25, .55), 46.);
+      vec3 M = normalize(uR * vec3(-.17, .22, .96) * 3.2 - (vPo - uC.xyz) / uC.w); // новое: окно рядом с монетой, его отблеск едет по поверхности
+      g = g * mix(1., .75, uN) + uN * vec3(1., .985, .955) * (.3 * glow(n, v, M, 60.) + 1.2 * glow(n, v, M, 300.));
+      outgoingLight = outgoingLight * mix(1., .9, uN) * sh * rel + uG * g * (mix(.14, .17, uN) + .86 * lm) * mix(vec3(1.), diffuseColor.rgb / max(max(diffuseColor.r, max(diffuseColor.g, diffuseColor.b)), .05), .7);
+      #include <opaque_fragment>`); };
+  m.customProgramCacheKey = () => 'plain' + dark; return m; }
+// K — полуразмер монеты: рельеф не зависит от того, крупная она или мелкая; у нечётких снимков он слабее
+function faceMat(coin, side, K) { const t = faceTexture(coin, side); t.anisotropy = renderer.capabilities.getMaxAnisotropy(); return plainMat({ map: t }, .3, .055 * K * [1, .5, .15][coin.photo ? sideQ(coin.id, side) : 0]); }
+const fullCache = {};
+function dispose(o) { o.traverse(m => { if (m.geometry) m.geometry.dispose(); if (m.material) [].concat(m.material).forEach(mt => { ['map', 'bumpMap', 'roughnessMap', 'clearcoatMap'].forEach(k => { if (mt[k]) mt[k].dispose(); }); mt.map = null; mt.dispose(); }); }); }
+// стенка гурта по контуру: плавные нормали на скруглениях, острые — на углах (поворот > 20°)
+function wallGeo(P, T, hole) {
+  const n = P.length; let A = 0; for (let i = 0; i < n; i++) { const a = P[i], c = P[(i + 1) % n]; A += a[0] * c[1] - c[0] * a[1]; }
+  const ccw = A > 0, rev = ccw === hole, sg = (ccw ? 1 : -1) * (hole ? -1 : 1);
+  const sn = P.map((a, i) => { const c = P[(i + 1) % n], dx = c[0] - a[0], dy = c[1] - a[1], L = Math.hypot(dx, dy) || 1; return [sg * dy / L, -sg * dx / L]; });
+  // нормаль в вершине: среднее соседних граней, если угол не слишком острый (до 70°) — гурт выглядит гладким, а не гранёным
+  const vn = (i, own) => { const p = sn[(i - 1 + n) % n], q = sn[i % n]; if (p[0] * q[0] + p[1] * q[1] < Math.cos(Math.PI * 7 / 18)) return own; const x = p[0] + q[0], y = p[1] + q[1], L = Math.hypot(x, y) || 1; return [x / L, y / L]; };
+  // профиль гурта из 4 колец: у краёв нормаль наклонена к лицевым сторонам — визуально скруглённая кромка
+  const h = T / 2, RING = [[-h, -.55], [-h * .55, 0], [h * .55, 0], [h, .55]];
+  const pos = [], nor = [];
+  for (let i = 0; i < n; i++) {
+    const a = P[i], c = P[(i + 1) % n], na = vn(i, sn[i]), nc = vn((i + 1) % n, sn[i]);
+    for (let r = 0; r < 3; r++) {
+      const [z0, t0] = RING[r], [z1, t1] = RING[r + 1];
+      const N = (v, t) => { const k = Math.sqrt(1 - t * t); return [v[0] * k, v[1] * k, t]; };
+      const V = { am: [a[0], a[1], z0, N(na, t0)], ap: [a[0], a[1], z1, N(na, t1)], cm: [c[0], c[1], z0, N(nc, t0)], cp: [c[0], c[1], z1, N(nc, t1)] };
+      const tri = rev ? [V.cm, V.am, V.ap, V.cm, V.ap, V.cp] : [V.am, V.cm, V.cp, V.am, V.cp, V.ap];
+      tri.forEach(v => { pos.push(v[0], v[1], v[2]); nor.push(v[3][0], v[3][1], v[3][2]); });
+    }
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3)); return g;
+}
+function smoothFlat(flat, iters = 2) {
+  let P = []; for (let k = 0; k < flat.length; k += 2) P.push([flat[k], flat[k + 1]]);
+  for (let it = 0; it < iters; it++) { const Q = []; for (let i = 0; i < P.length; i++) { const a = P[i], c = P[(i + 1) % P.length];
+    Q.push([a[0] * .75 + c[0] * .25, a[1] * .75 + c[1] * .25], [a[0] * .25 + c[0] * .75, a[1] * .25 + c[1] * .75]); } P = Q; }
+  return P.flat();
+}
+// прямоугольник со скруглёнными углами вместо ступенчатого контура из маски: радиус — по тому, насколько срезаны углы на фото
+function roundRectFlat(flat, ar) {
+  const sx = Math.max(ar, 1), sy = Math.max(1 / ar, 1); let d = 1;   // единицы: доля меньшей стороны
+  for (const [cx, cy] of [[0, 0], [1, 0], [1, 1], [0, 1]]) { let m = 9; for (let k = 0; k < flat.length; k += 2) m = Math.min(m, Math.hypot((flat[k] - cx) * sx, (flat[k + 1] - cy) * sy)); d = Math.min(d, m); }
+  const r = Math.min(.22, Math.max(.035, d / .414)), P = [], N = 12;
+  for (const [cx, cy, a0] of [[1 - r / sx, 1 - r / sy, 0], [r / sx, 1 - r / sy, 90], [r / sx, r / sy, 180], [1 - r / sx, r / sy, 270]])
+    for (let i = 0; i <= N; i++) { const a = (a0 + 90 * i / N) * Math.PI / 180; P.push(cx + Math.cos(a) * r / sx, cy + Math.sin(a) * r / sy); }
+  return P;
+}
+function roundCorners(flat, ar, frac = .12, N = 6) {
+  const sx = Math.max(ar, 1), sy = Math.max(1 / ar, 1), P = [];
+  for (let k = 0; k < flat.length; k += 2) P.push([flat[k] * sx, flat[k + 1] * sy]);
+  const n = P.length, out = [];
+  for (let i = 0; i < n; i++) {
+    const a = P[(i - 1 + n) % n], b = P[i], c = P[(i + 1) % n];
+    const la = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, lc = Math.hypot(c[0] - b[0], c[1] - b[1]) || 1, d = Math.min(la, lc) * frac;
+    const p0 = [b[0] + (a[0] - b[0]) * d / la, b[1] + (a[1] - b[1]) * d / la], p2 = [b[0] + (c[0] - b[0]) * d / lc, b[1] + (c[1] - b[1]) * d / lc];
+    for (let j = 0; j <= N; j++) { const t = j / N, u = 1 - t; out.push((u * u * p0[0] + 2 * u * t * b[0] + t * t * p2[0]) / sx, (u * u * p0[1] + 2 * u * t * b[1] + t * t * p2[1]) / sy); }
+  }
+  return out;
+}
+// гурт под цвет монеты: берём цвет с ободка на фото (обе стороны), по металлу — только если фото нет
+const edgeCache = {};
+function tintEdge(coin, mat, ptsA, ptsB) {
+  const put = c => { if (c) mat.color.setRGB(c[0], c[1], c[2], THREE.SRGBColorSpace).multiplyScalar(.72); };
+  if (!coin.photo || !fullCache[coin.id]) return; if (coin.id in edgeCache) return put(edgeCache[coin.id]);
+  Promise.all([ptsA, ptsB].map((pts, k) => new Promise(ok => { const im = new Image(); im.crossOrigin = 'anonymous'; im.onerror = () => ok([]);
+    im.onload = () => { try { const N = 256, cv = document.createElement('canvas'); cv.width = cv.height = N; const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0, N, N); const d = g.getImageData(0, 0, N, N).data, r = [];
+      for (const [u, v] of pts) for (const s of [.95, .965, .98]) { const q = (Math.min(N - 1, (.5 + (v - .5) * s) * N | 0) * N + Math.min(N - 1, (.5 + (u - .5) * s) * N | 0)) * 4; if (d[q + 3] > 200) r.push([d[q] / 255, d[q + 1] / 255, d[q + 2] / 255]); }
+      ok(r); } catch (e) { ok([]); } }; im.src = fullCache[coin.id][k]; }))).then(a => {
+    const Y = c => .3 * c[0] + .59 * c[1] + .11 * c[2], all = a.flat().sort((p, q) => Y(p) - Y(q)); let c = null;
+    if (all.length > 60) { const w = all.slice(all.length * .5 | 0, all.length * .85 | 0); c = [0, 1, 2].map(j => w.reduce((s, q) => s + q[j], 0) / w.length);
+      const mx = Math.max(...c), mn = Math.min(...c), warm = c[0] >= c[1] && c[1] >= c[2] * .97;
+      if (mx < .12) c = null; else { const cap = warm ? .62 : .1, sat = (mx - mn) / mx, k = sat > cap ? cap / sat : 1, t = Math.min(.92, Math.max(mx, .5)) / mx; c = c.map(q => (mx - (mx - q) * k) * t); } }
+    edgeCache[coin.id] = c; put(c); });
+}
+function buildShaped(coin, sh) {
+  if (!sh._sm && !sh.p && (sh.k === 'прямоугольная' || sh.k === 'квадратная')) { sh = Object.assign({}, sh, { f: roundRectFlat(sh.f, sh.ar), b: roundRectFlat(sh.b, sh.ar), _sm: 1 }); SHAPES[coin.id] = sh; }
+  // многоугольники с небольшим числом вершин (12-угольник, ромб): углы скругляем чуть-чуть, грани остаются прямыми;
+  // сглаживание Чайкина превращало их почти в круг
+  else if (!sh._sm && !sh.p && sh.f.length <= 80 && sh.k !== 'фигурная') { sh = Object.assign({}, sh, { f: roundCorners(sh.f, sh.ar), b: roundCorners(sh.b, sh.ar), _sm: 1 }); SHAPES[coin.id] = sh; }
+  else if (!sh._sm && !sh.p && !/квадрат|прямоуг/.test(sh.k)) { sh = Object.assign({}, sh, { f: smoothFlat(sh.f), b: smoothFlat(sh.b), _sm: 1 }); SHAPES[coin.id] = sh; }
+  // нормированная площадь контура (доля от W×H)
+  let an = 0; for (let k = 0, n = sh.f.length / 2; k < n; k++) { const j = (k + 1) % n; an += sh.f[2*k] * sh.f[2*j+1] - sh.f[2*j] * sh.f[2*k+1]; } an = Math.abs(an) / 2 || .8;
+  let W, H;
+  if (coin.diam > 0) { const L = coin.diam / 10; W = sh.ar >= 1 ? L : L * sh.ar; H = sh.ar >= 1 ? L / sh.ar : L; }
+  else { const target = coin.weight / (DENS(coin.metal) * 0.3); H = Math.sqrt(target / (an * sh.ar)); W = H * sh.ar; } // размер неизвестен: подбираем по массе при толщине ~3 мм
+  const mk = flat => { const s = new THREE.Shape(); for (let k = 0; k < flat.length; k += 2) { const x = (flat[k] - .5) * W, y = (.5 - flat[k + 1]) * H; k ? s.lineTo(x, y) : s.moveTo(x, y); } s.closePath(); return s; };
+  const oval = sh.k === 'овальная' || sh.k.startsWith('круглая');
+  const ell = () => { const s = new THREE.Shape(); s.absellipse(0, 0, W / 2, H / 2, 0, Math.PI * 2, false, 0); return s; };
+  // лицевая сторона (z+) показывает герб = контур b; тыльная — сюжет = контур f
+  const sf = oval ? ell() : mk(sh.b), sb = oval ? ell() : mk(sh.f);
+  // сквозные отверстия: h = [[cx, cy, r]] в координатах лицевой стороны; на тыльной — зеркально
+  const hole = ([cx, cy, r], mir) => { const p = new THREE.Path(); p.absarc(((mir ? 1 - cx : cx) - .5) * W, (.5 - cy) * H, r * W, 0, Math.PI * 2, true); return p; };
+  (sh.h || []).forEach(h => { sf.holes.push(hole(h, false)); sb.holes.push(hole(h, true)); });
+  let area = 0; for (let k = 0, n = sh.f.length / 2; k < n; k++) { const j = (k + 1) % n; area += ((sh.f[2*k] - .5) * W) * ((.5 - sh.f[2*j+1]) * H) - ((sh.f[2*j] - .5) * W) * ((.5 - sh.f[2*k+1]) * H); }
+  area = Math.abs(area) / 2;
+  const T = EDGE_K * Math.max(W, H); // единая толщина гурта: доля от размера монеты
+  const faceGeo = shape => { const g = new THREE.ShapeGeometry(shape, oval ? 96 : 12); const p = g.attributes.position, uv = g.attributes.uv; for (let k = 0; k < p.count; k++) uv.setXY(k, p.getX(k) / W + .5, p.getY(k) / H + .5); uv.needsUpdate = true; return g; };
+  const K = Math.min(W, H) / 2, mat = side => faceMat(coin, side, Math.max(W, H) / 2);
+  const pts = (c, s) => oval ? Array.from({ length: 256 }, (_, k) => [Math.cos(k * Math.PI / 128) * W / 2, Math.sin(k * Math.PI / 128) * H / 2]) : Array.from({ length: c.length / 2 }, (_, k) => [(c[2*k] - .5) * W, (.5 - c[2*k+1]) * H]);
+  let gf = rimShaped(pts(sh.b), K, W, H, sf.holes), gb = gf && rimShaped(pts(sh.f), K, W, H, sb.holes); const rim = !!(gf && gb); if (!rim) { gf = faceGeo(sf); gb = faceGeo(sb); }
+  const f = new THREE.Mesh(gf, mat('obv')); f.position.z = T / 2 + 0.001;
+  const b = new THREE.Mesh(gb, mat('rev')); b.rotation.y = Math.PI; b.position.z = -T / 2 - 0.001;
+  const TW = rim ? T - .048 * K : T;
+  const edgeMat = plainMat({ color: /позолот/i.test(coin.metal) ? 0xe2b95c : EDGE(coin.metal) }, .75);
+  { const uv = c => oval ? Array.from({ length: 180 }, (_, k) => [.5 + .5 * Math.cos(k * Math.PI / 90), .5 + .5 * Math.sin(k * Math.PI / 90)]) : Array.from({ length: c.length / 2 }, (_, k) => [c[2*k], c[2*k+1]]); tintEdge(coin, edgeMat, uv(sh.b), uv(sh.f)); }
+  let eg;
+  if (oval) { eg = new THREE.CylinderGeometry(1, 1, TW, 256, 1, true); eg.rotateX(Math.PI / 2); eg.scale(W / 2, H / 2, 1); } // гладкий овальный гурт
+  else eg = wallGeo(Array.from({ length: sh.b.length / 2 }, (_, k) => [(sh.b[2*k] - .5) * W, (.5 - sh.b[2*k+1]) * H]), TW, false);
+  coinGroup.add(f, b, new THREE.Mesh(eg, edgeMat));
+  (sh.h || []).forEach(([cx, cy, r]) => coinGroup.add(new THREE.Mesh(wallGeo(Array.from({ length: 64 }, (_, k) => [(cx - .5) * W + r * W * Math.cos(k * Math.PI / 32), (.5 - cy) * H + r * W * Math.sin(k * Math.PI / 32)]), T, true), edgeMat))); // стенки отверстий
+  const asp = Math.min(1, (canvas.clientWidth / canvas.clientHeight) || 1); // узкий экран телефона: широкая монета должна влезть по ширине
+  baseZ = camZ = Math.max(H, W / asp) / 2 * 4.3; // камера по размеру этой монеты (раньше оставалась от предыдущей)
+}
+// объёмные монеты (слиток, куб, цилиндр): настоящие грани; текстуры a/b — атласы развёрток граней, uv = [u0, v0, u1, v1] от левого верхнего угла
+function buildObject(coin, o) {
+  const V = s => ({ '+x': [1,0,0], '-x': [-1,0,0], '+y': [0,1,0], '-y': [0,-1,0], '+z': [0,0,1], '-z': [0,0,-1] })[s];
+  const cross = (a, b) => [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]];
+  const tex = [0, 1].map(k => { const t = texLoader.load(fullCache[coin.id][k]); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = renderer.capabilities.getMaxAnisotropy(); return t; });
+  const mats = tex.map(t => plainMat({ map: t }, .3, .055 * Math.max(...o.d) / 20));
+  const plain = plainMat({ color: o.col === 'gold' ? 0xe6c46a : EDGE(coin.metal) }, .75);
+  // сетка-патч: P(s, t) → [точка, нормаль]; s — слева направо, t — сверху вниз по текстуре
+  const patch = (P, uv, ns, nt) => { const pos = [], nor = [], uvs = [], idx = [];
+    for (let j = 0; j <= nt; j++) for (let i = 0; i <= ns; i++) { const s = i / ns, t = j / nt, [p, n] = P(s, t); pos.push(...p); nor.push(...n); uvs.push(uv[0] + s * (uv[2] - uv[0]), 1 - (uv[1] + t * (uv[3] - uv[1]))); }
+    for (let j = 0; j < nt; j++) for (let i = 0; i < ns; i++) { const a = j * (ns + 1) + i, b = a + ns + 1; idx.push(a, b, b + 1, a, b + 1, a + 1); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2)); g.setIndex(idx); return g; };
+  let span;
+  if (o.t === 'box') {
+    const D = o.d.map(x => x / 10), half = [D[0] / 2, D[1] / 2, D[2] / 2]; span = [D[0], D[1], D[2]];
+    const ax = v => v.findIndex(x => x !== 0);
+    ['+x', '-x', '+y', '-y', '+z', '-z'].forEach(ns => {
+      const f = (o.faces || []).find(q => q.n === ns), n = V(ns), up = V(f ? f.up : (ns[1] === 'z' ? '+y' : '+z')), r = cross(n.map(x => -x), up);
+      const c = n.map((x, k) => x * half[k]), w = D[ax(r)], h = D[ax(up)];
+      const g = patch((s, t) => [c.map((x, k) => x + r[k] * (s - .5) * w + up[k] * (.5 - t) * h), n], f ? f.uv : [0, 0, 1, 1], 1, 1);
+      coinGroup.add(new THREE.Mesh(g, f ? mats[f.t] : plain));
+    });
+  } else {
+    const R = o.d[0] / 20, L = o.d[1] / 10; span = [2 * R, 2 * R, L];
+    o.ends.forEach(e => { const z = e.n === '+z' ? 1 : -1, N = 96, pos = [0, 0, z * L / 2], nor = [0, 0, z], uvs = [], idx = [];
+      const U = (x, y) => [e.uv[0] + (x * z / R * .5 + .5) * (e.uv[2] - e.uv[0]), 1 - (e.uv[1] + (.5 - y / R * .5) * (e.uv[3] - e.uv[1]))];
+      uvs.push(...U(0, 0));
+      for (let k = 0; k <= N; k++) { const a = k / N * Math.PI * 2, x = R * Math.cos(a), y = R * Math.sin(a); pos.push(x, y, z * L / 2); nor.push(0, 0, z); uvs.push(...U(x, y)); if (k) idx.push(0, z > 0 ? k : k + 1, z > 0 ? k + 1 : k); }
+      const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2)); g.setIndex(idx);
+      coinGroup.add(new THREE.Mesh(g, mats[e.t])); });
+    o.walls.forEach(w => { const c = w.c * Math.PI / 180, n = [Math.cos(c), Math.sin(c), 0], up = V(w.up), r = cross(n.map(x => -x), up), dir = Math.sign(r[0] * -Math.sin(c) + r[1] * Math.cos(c)) || 1;
+      coinGroup.add(new THREE.Mesh(patch((s, t) => { const a = c + dir * (s - .5) * Math.PI, x = Math.cos(a), y = Math.sin(a); return [[R * x, R * y, up[2] * (.5 - t) * L], [x, y, 0]]; }, w.uv, 64, 1), mats[w.t])); });
+  }
+  const asp = Math.min(1, (canvas.clientWidth / canvas.clientHeight) || 1);
+  baseZ = camZ = Math.max(span[1], span[0] / asp, span[2] * .8) / 2 * 4.9;
+}
+function buildCoin(coin) {
+  clearCoin();
+  if (SHAPES[coin.id] && SHAPES[coin.id].obj && coin.photo && fullCache[coin.id]) { buildObject(coin, SHAPES[coin.id].obj); return; }
+  if (SHAPES[coin.id] && SHAPES[coin.id].f && coin.photo && fullCache[coin.id]) { buildShaped(coin, SHAPES[coin.id]); return; }
+  const R = coin.diam > 0 ? coin.diam / 20 : coin.weight > 0 ? Math.sqrt(coin.weight / (DENS(coin.metal) * Math.PI * 0.25)) : 1.65,   // размеры неизвестны — условные 33 мм
+    T = EDGE_K * 2 * R; // единая толщина гурта для всех монет
+  const f = new THREE.Mesh(discGeo(R), faceMat(coin, 'obv', R)); f.position.z = T / 2;
+  const b = new THREE.Mesh(f.geometry.clone(), faceMat(coin, 'rev', R)); b.rotation.y = Math.PI; b.position.z = -T / 2;
+  // насечка условная: какое ребро у монеты на самом деле, в каталоге не указано
+  const em = plainMat({ color: EDGE(coin.metal) }, .75), ring = Array.from({ length: 180 }, (_, k) => [.5 + .5 * Math.cos(k * Math.PI / 90), .5 + .5 * Math.sin(k * Math.PI / 90)]); tintEdge(coin, em, ring, ring);
+  const e = new THREE.Mesh(reedGeo(R, T / 2 - .024 * R), em);
+  coinGroup.add(f, b, e); baseZ = camZ = R * 4.3;
+}
+
+/* ===== пробная страница: два поведения одной и той же монеты ===== */
+const V3 = THREE.Vector3, Q4 = THREE.Quaternion, AX = new V3(1, 0, 0), AY = new V3(0, 1, 0), AZ = new V3(0, 0, 1);
+const qa = (ax, a) => new Q4().setFromAxisAngle(ax, a), clamp = THREE.MathUtils.clamp, ease = t => 1 - Math.pow(1 - t, 3);
+const angVec = q => { const s = q.w < 0 ? -1 : 1, v = new V3(q.x * s, q.y * s, q.z * s), l = v.length(); return l < 1e-7 ? v.multiplyScalar(2) : v.multiplyScalar(2 * Math.atan2(l, q.w * s) / l); };
+const fromVec = v => { const a = v.length(); return a < 1e-9 ? new Q4() : qa(v.clone().divideScalar(a), a); };
+let mode = 'new', cur = 0, R0 = 1, mass = 1, auto = !matchMedia('(prefers-reduced-motion: reduce)').matches, prev = performance.now();
+const canvasH = () => canvas.clientHeight || 1, fitK = () => { const w = canvas.clientWidth, h = canvasH(); return (w < h ? 1.35 * h / w : 1) * (w < 700 ? 1.3 : 1) * (w < h ? .86 : 1); };
+const pxPerUnit = () => canvasH() / (2 * camera.position.z * Math.tan(camera.fov * Math.PI / 360)) * camera.zoom;
+
+/* ---- как сейчас: код с сайта без изменений ---- */
+const O = { rotY: -.5, rotX: .12, velY: 0, velX: 0, drag: false, lx: 0, ly: 0, anim: null, flip: null };
+function oldAnim(ty, tx = 0, dur = 900) { const n = ty + Math.round((O.rotY - ty) / (Math.PI * 2)) * Math.PI * 2; O.anim = { y0: O.rotY, x0: O.rotX, y1: n, x1: tx, t0: performance.now(), dur }; O.velX = O.velY = 0; }
+function oldTick(now, dt) {
+  const o = O;
+  if (o.anim) { const a = o.anim, p = Math.min((now - a.t0) / a.dur, 1), k = ease(p); o.rotY = a.y0 + (a.y1 - a.y0) * k; o.rotX = a.x0 + (a.x1 - a.x0) * k; if (p >= 1) o.anim = null; }
+  else if (!o.drag) { if (auto) o.rotY += dt * .6; o.rotY += o.velY; o.rotX = clamp(o.rotX + o.velX, -1.2, 1.2); o.velY *= .92; o.velX *= .92; if (!auto) o.rotX += -o.rotX * .02; }
+  let fx = 0, lift = 0;
+  if (o.flip) { const p = Math.min((now - o.flip.t0) / o.flip.dur, 1); fx = ease(p) * o.flip.turns * Math.PI * 2; lift = Math.sin(p * Math.PI) * baseZ * .15; if (p >= 1) { o.flip = null; fx = 0; lift = 0; } }
+  coinGroup.rotation.set(o.rotX + fx, o.rotY, 0, 'YXZ'); coinGroup.position.set(0, lift, 0);
+  camera.zoom = 1; camera.updateProjectionMatrix(); camera.position.z += (camZ * fitK() - camera.position.z) * .15; RIG.value.identity();
+}
+
+/* ---- новое: вес, инерция, свет от наклона, приближение к точке ---- */
+const N = { q: qa(AY, -.5), qT: qa(AY, -.5), w: new V3(), hold: false, spring: 0, th: -.5, L: null, toss: null, zoom: 1, zoomT: 1, pan: [0, 0], panT: [0, 0] };
+const INV = [1, 1, .5];                                      // диск: вокруг оси раскрутить вдвое тяжелее, чем опрокинуть
+const body = (v, inv) => { const b = v.clone().applyQuaternion(N.q.clone().invert()); b.set(b.x, b.y, inv ? b.z * INV[2] : b.z / INV[2]); return b.applyQuaternion(N.q); };
+function step(h) {
+  if (N.hold || N.spring > 0 || auto) {                      // рука держит монету: тянет её к нужному положению, тяжёлая отстаёт сильнее
+    const wn = N.hold ? 30 / mass : N.spring > 0 ? 7.5 / Math.sqrt(mass) : 5, z = N.hold ? 1 : .82;
+    const e = angVec(N.qT.clone().multiply(N.q.clone().invert()));
+    N.w.addScaledVector(e, wn * wn * h).multiplyScalar(Math.max(0, 1 - 2 * z * wn * h)); N.L = null;
+    if (N.spring > 0) { N.spring -= h; if (e.length() < .002 && N.w.length() < .01) N.spring = 0; }
+  } else {                                                   // отпустили: летит сама, трение гасит вращение
+    if (!N.L) { if (N.w.length() > 16) N.w.setLength(16); N.L = body(N.w, false); }
+    N.L.multiplyScalar(Math.exp(-h / (.95 * mass))); if (N.L.length() < .03) N.L.set(0, 0, 0);
+    N.w.copy(body(N.L, true));
+  }
+  N.q.premultiply(fromVec(N.w.clone().multiplyScalar(h))).normalize();
+}
+function toss() {
+  setAuto(false); const face = Math.random() < .5 ? new Q4() : qa(AY, Math.PI), a0 = .4, ph0 = Math.random() * 6.283, roll = (Math.random() - .5) * .3;
+  const ax = new V3(1, (Math.random() - .5) * .7, 0).normalize(), TH = Math.PI * 2 * (3 + (Math.random() * 2 | 0));
+  const land = qa(AZ, ph0).multiply(qa(AX, a0)).multiply(qa(AZ, roll - ph0)).multiply(face);
+  N.toss = { t: 0, Tf: .95 + .12 * mass, Tw: 1.25 + .45 * mass, a0, ph: ph0, roll, face, ax, TH, land, C: qa(ax, TH).multiply(N.q).multiply(land.clone().invert()), I: new Q4() };
+  N.zoomT = 1; N.panT = [0, 0]; N.w.set(0, 0, 0); N.L = null; N.spring = 0;
+}
+function tossTick(dt) {                                      // полёт к зрителю, падение плашмя, качание на ребре с учащением
+  const s = N.toss; s.t += dt; let z;
+  if (s.t < s.Tf) { const u = s.t / s.Tf, k = u * u * (3 - 2 * u);
+    N.q.copy(qa(s.ax, -s.TH * (1 - u))).multiply(s.C.clone().slerp(s.I, k)).multiply(s.land); z = 4 * 1.05 * R0 * u * (1 - u) + R0 * Math.sin(s.a0) * u; }
+  else { const u = Math.min(1, (s.t - s.Tf) / s.Tw), a = s.a0 * Math.pow(1 - u, .75), b = (s.t - s.Tf) / .17;
+    s.ph += dt * Math.min(46, 10 * Math.sqrt(s.a0 / Math.max(a, .004)));
+    N.q.copy(qa(AZ, s.ph)).multiply(qa(AX, a)).multiply(qa(AZ, s.roll - s.ph)).multiply(s.face); z = R0 * Math.sin(a) + (b < 1 ? .32 * R0 * b * (1 - b) : 0);
+    if (u >= 1) { N.toss = null; N.qT.copy(N.q); } }
+  return z;
+}
+// ---- свет: наклон телефона, иначе курсор, иначе медленное покачивание ----
+const tilt = { on: false, q: new Q4(), base: null, last: 0 }, mouse = { on: false, x: 0, y: 0 }, rig = new Q4(), M0 = new V3(-.17, .22, .96).normalize();
+function onTilt(e) {
+  if (e.beta == null || e.gamma == null) return; const d = Math.PI / 180, so = (screen.orientation && screen.orientation.angle || window.orientation || 0) * d;
+  tilt.q.setFromEuler(new THREE.Euler(e.beta * d, (e.alpha || 0) * d, -e.gamma * d, 'YXZ')).multiply(new Q4(-Math.SQRT1_2, 0, 0, Math.SQRT1_2)).multiply(qa(AZ, -so));
+  if (!tilt.on) { tilt.on = true; tilt.base = tilt.q.clone(); $('bTilt').hidden = true; setHint(); } tilt.last = performance.now();
+}
+function lightTick(now, dt) {
+  let T, k = .12, par = null;
+  if (tilt.on && now - tilt.last < 3000) { tilt.base.slerp(tilt.q, 1 - Math.exp(-dt / 9));   // привычное положение руки постепенно становится «нулём»
+    const v = angVec(tilt.q.clone().invert().multiply(tilt.base)); if (v.length() > .6) v.setLength(.6); par = fromVec(v.clone().multiplyScalar(.4)); T = fromVec(v.multiplyScalar(2.3)); k = .05; }
+  else if (mouse.on) { const u = pxPerUnit() * R0, p = new V3((mouse.x * canvas.clientWidth / 2) / u - N.pan[0] / R0, (mouse.y * canvasH() / 2) / u - N.pan[1] / R0, 0); p.multiplyScalar(1 + 3.07 * R0 / camera.position.z); if (p.length() > 2.6) p.setLength(2.6); p.z = 3.07; T = new Q4().setFromUnitVectors(M0, p.normalize()); }   // отблеск под курсором
+  else { const t = now / 1000; T = qa(AY, .38 * Math.sin(t * .7)).multiply(qa(AX, .22 * Math.sin(t * .53))); k = .3; }
+  rig.slerp(T, 1 - Math.exp(-dt / k)); RIG.value.setFromMatrix4(new THREE.Matrix4().makeRotationFromQuaternion(rig)); return par;
+}
+let parQ = new Q4();
+function newTick(now, dt) {
+  let z = 0;
+  if (N.toss) z = tossTick(dt);
+  else { if (auto && !N.hold && !(N.spring > 0)) { N.th += dt * (.28 + .85 * Math.sin(N.th) ** 2); N.qT.copy(qa(AX, .14 + .07 * Math.sin(now / 1700))).multiply(qa(AY, N.th)); }
+    const n = Math.max(1, Math.ceil(dt / .006)); for (let i = 0; i < n; i++) step(dt / n); }
+  CEN.value.set(N.pan[0], N.pan[1], z - baseZ * fitK(), R0); const par = lightTick(now, dt); parQ.slerp(par || new Q4(), 1 - Math.exp(-dt / .07));
+  const k = 1 - Math.exp(-dt / .07); N.zoom += (N.zoomT - N.zoom) * k; N.pan[0] += (N.panT[0] - N.pan[0]) * k; N.pan[1] += (N.panT[1] - N.pan[1]) * k;
+  coinGroup.quaternion.copy(parQ).multiply(N.q); coinGroup.position.set(N.pan[0], N.pan[1], z);
+  camera.position.z = baseZ * fitK(); camera.zoom = N.zoom; camera.updateProjectionMatrix(); stage.classList.toggle('near', N.zoomT > 1.25);
+}
+const zMax = () => COINS[cur].hi ? 4 : 2.6;
+function zoomAt(px, py, k, dx = 0, dy = 0) {                 // точка монеты под пальцами остаётся под пальцами
+  const r = canvas.getBoundingClientRect(), x = px - r.left - r.width / 2, y = r.height / 2 - (py - r.top), u0 = pxPerUnit() / camera.zoom * N.zoomT, z = clamp(N.zoomT * k, .75, zMax()), u1 = u0 / N.zoomT * z;
+  const wx = (x - dx) / u0 - N.panT[0], wy = (y + dy) / u0 - N.panT[1]; N.zoomT = z; const lim = R0 * 1.05 * Math.max(0, 1 - 1 / z);
+  N.panT = [clamp(x / u1 - wx, -lim, lim), clamp(y / u1 - wy, -lim, lim)];
+}
+/* ---- пальцы и мышь ---- */
+const P = new Map(); let pinch = null, tapT = 0, tapXY = [0, 0], moved = 0;
+const pinchNow = () => { const [a, b] = [...P.values()]; return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, d: Math.hypot(a.x - b.x, a.y - b.y) || 1, a: Math.atan2(b.y - a.y, b.x - a.x) }; };
+canvas.addEventListener('pointerdown', e => { canvas.setPointerCapture(e.pointerId); P.set(e.pointerId, { x: e.clientX, y: e.clientY }); moved = 0;
+  if (mode === 'old') { O.drag = true; O.anim = null; O.lx = e.clientX; O.ly = e.clientY; return; }
+  if (N.toss) { N.toss = null; } setAuto(false); N.spring = 0; if (P.size === 1) { N.hold = true; N.qT.copy(N.q); } if (P.size === 2) pinch = pinchNow(); });
+canvas.addEventListener('pointermove', e => {
+  const r = canvas.getBoundingClientRect(); if (e.pointerType === 'mouse') { mouse.on = true; mouse.x = clamp((e.clientX - r.left) / r.width * 2 - 1, -1, 1); mouse.y = clamp(1 - (e.clientY - r.top) / r.height * 2, -1, 1); }
+  const p = P.get(e.pointerId); if (!p) return; const dx = e.clientX - p.x, dy = e.clientY - p.y; p.x = e.clientX; p.y = e.clientY; moved += Math.abs(dx) + Math.abs(dy);
+  if (mode === 'old') { if (!O.drag) return; O.velY = (e.clientX - O.lx) * .01; O.velX = (e.clientY - O.ly) * .01; O.lx = e.clientX; O.ly = e.clientY; O.rotY += O.velY; O.rotX = clamp(O.rotX + O.velX, -1.2, 1.2); return; }
+  if (P.size === 1) { const rpx = Math.max(60, R0 * pxPerUnit()); N.qT.premultiply(fromVec(new V3(dy / rpx, dx / rpx, 0).multiplyScalar(1.15))); }
+  else if (P.size === 2 && pinch) { const n = pinchNow(); zoomAt(n.x, n.y, n.d / pinch.d, n.x - pinch.x, n.y - pinch.y); let a = n.a - pinch.a; a = Math.atan2(Math.sin(a), Math.cos(a)); N.qT.premultiply(qa(AZ, -a)); pinch = n; } });
+const up = e => { if (!P.delete(e.pointerId)) return; O.drag = P.size > 0; pinch = null; if (!P.size) N.hold = false; if (mode === 'old' || e.type !== 'pointerup') return;
+  if (N.zoomT < 1) { N.zoomT = 1; N.panT = [0, 0]; }
+  const t = performance.now(); if (moved < 8 && !P.size) { if (t - tapT < 320 && Math.hypot(e.clientX - tapXY[0], e.clientY - tapXY[1]) < 30) { if (N.zoomT > 1.2) { N.zoomT = 1; N.panT = [0, 0]; } else zoomAt(e.clientX, e.clientY, 2.6); tapT = 0; } else { tapT = t; tapXY = [e.clientX, e.clientY]; } } };
+['pointerup', 'pointercancel'].forEach(n => canvas.addEventListener(n, up)); canvas.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !P.size) mouse.on = false; });
+canvas.addEventListener('wheel', e => { e.preventDefault(); if (mode === 'old') camZ = clamp(camZ + e.deltaY * .003 * baseZ / 7, baseZ * .6, baseZ * 1.8); else zoomAt(e.clientX, e.clientY, Math.exp(-clamp(e.deltaY, -120, 120) * .0022)); }, { passive: false });
+/* ---- кнопки ---- */
+const setAuto = v => { if (v && !auto) { const n = AZ.clone().applyQuaternion(N.q); N.th = Math.atan2(n.x, n.z); N.L = null; } auto = v; $('bAuto').setAttribute('aria-pressed', v); };
+const show = back => { setAuto(false); if (mode === 'old') return oldAnim(back ? Math.PI : 0); N.toss = null; N.L = null; N.qT.copy(back ? qa(AY, Math.PI) : new Q4()); N.spring = 3; N.zoomT = 1; N.panT = [0, 0]; };
+$('bObv').onclick = () => show(false); $('bRev').onclick = () => show(true); $('bAuto').onclick = () => { N.toss = null; N.spring = 0; setAuto(!auto); };
+$('bFlip').onclick = () => { if (mode === 'new') return toss(); setAuto(false); O.flip = { t0: performance.now(), dur: 1500, turns: 4 + Math.floor(Math.random() * 3) }; oldAnim(Math.random() < .5 ? 0 : Math.PI, 0, 1500); };
+const touch = matchMedia('(pointer: coarse)').matches, askTilt = typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function';
+function setHint(t) { $('hint').textContent = t || (mode === 'old' ? 'Так монета ведёт себя на сайте сейчас' : touch ? (tilt.on ? 'Наклоняйте телефон — блик скользит по рельефу. Двумя пальцами — ближе' : 'Крутите пальцем, двумя — ближе. Два касания — сразу крупно') : 'Свет идёт за курсором. Тяните — крутить, колесо — ближе к точке под курсором'); }
+const tiltBtn = () => $('bTilt').hidden = !(touch && askTilt && mode === 'new' && !tilt.on && !tilt.no);
+addEventListener('deviceorientation', onTilt); setTimeout(() => tiltBtn(), 900);
+$('bTilt').onclick = () => DeviceOrientationEvent.requestPermission().then(r => { if (r !== 'granted') { tilt.no = true; setHint('Без датчика наклона свет двигается сам'); } tiltBtn(); }).catch(() => { tilt.no = true; tiltBtn(); setHint('Телефон не дал доступ к датчику наклона'); });
+function setMode(m) { mode = m; NEW.value = m === 'new' ? 1 : 0; document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === m)); tiltBtn(); stage.classList.remove('near');
+  O.rotY = -.5; O.rotX = .12; O.velX = O.velY = 0; O.anim = O.flip = null; O.drag = false; camZ = baseZ; N.q.copy(qa(AX, .14)).multiply(qa(AY, -.5)); N.qT.copy(N.q); N.w.set(0, 0, 0); N.L = N.toss = null; N.hold = false; N.spring = 0; N.th = -.5; N.zoom = N.zoomT = 1; N.pan = [0, 0]; N.panT = [0, 0]; P.clear();
+  setAuto(!matchMedia('(prefers-reduced-motion: reduce)').matches); setHint(); }
+document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => setMode(b.dataset.mode));
+COINS.forEach((c, i) => { const b = document.createElement('button'); b.className = 'coin'; b.innerHTML = `<img src="i/${c.id}t.webp" alt="" width="52" height="52"><span>${c.name}</span>`; b.onclick = () => pick(i); $('coins').append(b); });
+const ready = {}, load = c => ready[c.id] || (ready[c.id] = Promise.all(['a', 'b'].map(s => { const m = new Image(); m.src = `i/${c.id}${s}.webp`; return m.decode().catch(() => {}); })));
+let want = 0;
+async function pick(i) { want = i; const c = COINS[i]; await load(c); if (want !== i) return; cur = i; THREE.Cache.enabled = true; [...$('coins').children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); fullCache[c.id] = [`i/${c.id}a.webp`, `i/${c.id}b.webp`]; mass = clamp(Math.pow(c.weight / 15, .4), .75, 1.9);
+  coinGroup.position.set(0, 0, 0); coinGroup.quaternion.identity(); buildCoin(c); coinGroup.updateMatrixWorld(true); const s = new THREE.Box3().setFromObject(coinGroup).getSize(new V3()); R0 = Math.max(s.x, s.y) / 2; setMode(mode); camera.position.z = baseZ * fitK(); }
+function resize() { const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+new ResizeObserver(resize).observe(stage); resize(); pick(0).then(() => COINS.forEach(load));
+renderer.setAnimationLoop(() => { const now = performance.now(), dt = Math.min((now - prev) / 1000, .05); prev = now; (mode === 'old' ? oldTick : newTick)(now, dt); renderer.render(scene, camera); });
+let vt = 0; window.__t = { N, O, tilt, mouse, rig, camera, coinGroup, toss, setMode, pick, onTilt, zoomAt, run(n, dt = 1 / 60) { renderer.setAnimationLoop(null); vt = vt || performance.now(); for (let i = 0; i < n; i++) { vt += dt * 1000; (mode === "old" ? oldTick : newTick)(vt, dt); } renderer.render(scene, camera); } };
+
+</script></body></html>
