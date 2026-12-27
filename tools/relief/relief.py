@@ -3,7 +3,17 @@ from scipy import ndimage as ni
 from scipy.fft import dctn,idctn
 from depth import depth,load
 G=lambda x,s:cv2.GaussianBlur(x,(0,0),s)
-yy,xx=np.mgrid[0:512,0:512];RR=np.hypot(xx-255.5,yy-255.5)/256
+yy,xx=np.mgrid[0:512,0:512];RR0=np.hypot(xx-255.5,yy-255.5)/256
+import json,re
+_x=open('../../public/index.html',encoding='utf-8').read();SH={int(k):json.loads(v) for k,v in re.findall(r'"(\d+)":(\{"ar"[^{}]*\})',_x[_x.index('const SHAPES = '):_x.index('const loadShapes')])}
+def loads(i,s,bg=128):   # фигурная монета: настоящие пропорции, поля до квадрата 512
+    m=cv2.imread(f'../../img/i/f/{i}{s}.webp',-1);ar=SH[i]['ar'];w,h=(512,round(512/ar)) if ar>=1 else (round(512*ar),512)
+    m=cv2.resize(m,(w,h),interpolation=cv2.INTER_AREA if m.shape[1]>=w and m.shape[0]>=h else cv2.INTER_CUBIC);o=np.zeros((512,512,4),np.uint8);y,x=(512-h)//2,(512-w)//2;o[y:y+h,x:x+w]=m
+    a=o[...,3:]/255.;return (o[...,:3]*a+bg*(1-a)).astype(np.uint8),o[...,3]
+def ld(i,s,bg=128): return loads(i,s,bg) if i in SH else load(i,s,bg=bg)
+def ring(i,al):   # «радиус» точки: 1 на краю, меньше к середине — по расстоянию до края самой формы
+    if i not in SH: return RR0
+    a=cv2.copyMakeBorder((al>128).astype(np.uint8),1,1,1,1,cv2.BORDER_CONSTANT);d=cv2.distanceTransform(a,cv2.DIST_L2,5)[1:-1,1:-1];ar=SH[i]['ar'];return 1-d/(256*min(ar,1/ar))
 def poisson(gx,gy):
     f=np.zeros_like(gx);f[:,:-1]+=gx[:,:-1];f[:,1:]-=gx[:,:-1];f[:-1]+=gy[:-1];f[1:]-=gy[:-1]
     F=dctn(f,norm='ortho');h,w=f.shape;L=2*np.cos(np.pi*np.arange(w)/w)[None]+2*np.cos(np.pi*np.arange(h)/h)[:,None]-4;L[0,0]=1;F/=L;F[0,0]=0;return idctn(F,norm='ortho')
@@ -13,15 +23,17 @@ def dep(im):   # среднее по цвету, серому и зеркалу 
         for f in (0,1):
             d=depth(np.ascontiguousarray(a[:,::-1]) if f else a);d=d[:,::-1] if f else d;r.append((d-np.median(d))/(d.std()+1e-6))
     return np.mean(r,0).astype(np.float32)
-NOF=set('30b 58b 53b 131b 7b 9b 256b 277b 269b 199b 2a 43a 106a 107a 109a 108a 111a 33a 146a 123a 137a 173a 32a 74a 292a 282a 240a 221a 218a 249a 293a 549a 569a 507a 563a'.split())   # здесь лицо того же тона, что фон: фон не выделяем
+NOF=set('30b 58b 53b 131b 7b 9b 256b 277b 269b 199b 2a 43a 106a 107a 109a 108a 111a 33a 146a 123a 137a 173a 32a 74a 292a 282a 240a 221a 218a 249a 293a 549a 569a 507a 563a 303b 405b 423b 423a 354a 303a 278a 217a 224b 224a'.split())   # здесь лицо того же тона, что фон: фон не выделяем
+PRINT=set('278b 287a 302b 319b 325b 329b 337b 248b 31b 257b'.split())   # картина напечатана на ровной поверхности: рельефа почти нет
+NOF|=PRINT
 def build(i,s,dbg=False):
-    im,al=load(i,s);mk=(al>128)&(RR<.985);inn=RR<.93;L=cv2.cvtColor(im,6).astype(np.float32)/255
+    im,al=ld(i,s);RR=ring(i,al);mk=(al>128)&(RR<.985);inn=RR<.93;L=cv2.cvtColor(im,6).astype(np.float32)/255
     lab=cv2.cvtColor(im.astype(np.float32)/255,cv2.COLOR_BGR2LAB);ch=G(np.hypot(lab[...,1],lab[...,2]),1.2)
     # ---- фон: гладкий, большой, на глубине не выше окружения ----
     c=f'cache/{i}{s}.npy';D=np.load(c).astype(np.float32) if os.path.exists(c) else dep(im);np.save(c,D)
     lo,hi=np.percentile(D[inn],[2,98]);D=(D-lo)/(hi-lo)
     # ложная «чаша»: глубина растёт к краю одинаково со всех сторон — у плоской монеты так не бывает
-    ri=np.clip((RR*64).astype(int),0,63);pr=np.array([np.percentile(D[(ri==k)],35) for k in range(63)]+[0]);pr[63]=pr[62];pr[:12]=np.median(pr[:12]);pr=ni.gaussian_filter1d(pr,2.5);rise=pr-np.minimum.accumulate(pr);D=D-np.interp(RR*64-.5,np.arange(64),rise).astype(np.float32)
+    ri=np.clip((RR*64).astype(int),0,63);pr=[np.percentile(D[ri==k],35) if (ri==k).sum()>8 else None for k in range(63)];f0=next(v for v in pr if v is not None);q=f0;pr=[(q:=v if v is not None else q) for v in pr];pr=np.array(pr+[0]);pr[63]=pr[62];pr[:12]=np.median(pr[:12]);pr=ni.gaussian_filter1d(pr,2.5);rise=pr-np.minimum.accumulate(pr);D=D-np.interp(RR*64-.5,np.arange(64),rise).astype(np.float32)
     m=G(L,2.2);sd=np.sqrt(np.maximum(G(L*L,2.2)-m*m,0));gr=np.hypot(cv2.Sobel(G(L,1),5,1,0),cv2.Sobel(G(L,1),5,0,1))/8
     sm=(sd<.032)&(gr<.012)&inn;lb,n=ni.label(ni.binary_opening(sm,iterations=2));F=np.zeros_like(sm)
     ar=np.bincount(lb.ravel());Dl=G(D,1);Dlow=ni.percentile_filter(cv2.resize(Dl,(128,128)),20,size=45);Dlow=cv2.resize(Dlow.astype(np.float32),(512,512))
@@ -66,7 +78,7 @@ def build(i,s,dbg=False):
     W=(1-Ff)*mk+1e-3;nb=lambda x,q:G(x*W,q)/G(W,q);l=np.log(L+.06);t=nb(l,.7)-nb(l,7);t=t/(np.sqrt(nb(t*t,22))+.10)
     cg=np.hypot(cv2.Sobel(ch,5,1,0),cv2.Sobel(ch,5,0,1))/8;
     t=np.tanh(t*.8)*(1-Ff)*np.exp(-(cg/7)**2)*(1-.75*paint)
-    fade=np.clip((.945-RR)/.02,0,1);A=np.clip((.62*B+.20*E)*fade,0,1.02);T=(.105 if F.any() else .17)*t*fade;H=fin(A+T)
+    fade=np.clip((.945-RR)/.02,0,1);A=np.clip((.62*B+.20*E)*fade,0,1.02);T=(.05 if f'{i}{s}' in PRINT else .105 if F.any() else .17)*t*fade;A=A*0 if f'{i}{s}' in PRINT else A;H=fin(A+T)
     if dbg: return im,D,F,B,E,t,H
     return H,F,A,T
 def fin(H): H=G(H.astype(np.float32),.6);return np.where(H<0,H*.4,H)
