@@ -7,7 +7,7 @@ yy,xx=np.mgrid[0:512,0:512];RR0=np.hypot(xx-255.5,yy-255.5)/256
 import json,re
 _x=open('../../public/index.html',encoding='utf-8').read();SH={int(k):json.loads(v) for k,v in re.findall(r'"(\d+)":(\{"ar"[^{}]*\})',_x[_x.index('const SHAPES = '):_x.index('const loadShapes')])}
 def loads(i,s,bg=128):   # фигурная монета: настоящие пропорции, поля до квадрата 512
-    m=cv2.imread(f'../../img/i/f/{i}{s}.webp',-1);ar=SH[i]['ar'];w,h=(512,round(512/ar)) if ar>=1 else (round(512*ar),512)
+    m=cv2.imread(f'../../img/i/f/{i}{s}.webp',-1);m=np.dstack([m,np.full(m.shape[:2],255,np.uint8)]) if m.shape[2]==3 else m;ar=SH[i]['ar'];w,h=(512,round(512/ar)) if ar>=1 else (round(512*ar),512)
     m=cv2.resize(m,(w,h),interpolation=cv2.INTER_AREA if m.shape[1]>=w and m.shape[0]>=h else cv2.INTER_CUBIC);o=np.zeros((512,512,4),np.uint8);y,x=(512-h)//2,(512-w)//2;o[y:y+h,x:x+w]=m
     a=o[...,3:]/255.;return (o[...,:3]*a+bg*(1-a)).astype(np.uint8),o[...,3]
 def ld(i,s,bg=128): return loads(i,s,bg) if i in SH else load(i,s,bg=bg)
@@ -27,13 +27,22 @@ NOF=set('30b 58b 53b 131b 7b 9b 256b 277b 269b 199b 2a 43a 106a 107a 109a 108a 1
 PRINT=set('278b 287a 302b 319b 325b 329b 337b 248b 31b 257b'.split())   # картина напечатана на ровной поверхности: рельефа почти нет
 NOF|=PRINT
 NOF|=set('10021a 10015b 10016b 10014b 10074a 10075a 10076a 10079a 10080a 10081a 10082a 10083a 10051b 10096a 10094a 10095a 10007b 10008b'.split())
+NOF|={k+'b' for k in '821 827 843 846 866 871 912 891 1254 1257 1288 1304 1296 1297 1418 1272 1401 1444 1456 1457 1468 1482 1484 1492 1512 1513 1527 1544 1562 1580 1582 1583 1594 1595 1596 8458 8491 8498 8533 8576 8578 8593 837 840 1477 1378'.split()};PRINT|={'8605a','8605b'};NOF|=set('''799a 804a 806a 807a 808a 810a 812a 813a 814a 815a 816a 817a 818a 819a 820a 825a 826a 827a 828a 829a 832a 842a 845a 846a 851a 853a 856a 858a 860a 861a 870a 872a 875a 878a 881a 891a 893a 894a 913a 917a 1259a 1260a 1261a 1265a 1288a 1289a 1296a 1297a 1301a 1303a 1304a 1309a 1310a 1311a 1320a 1329a 1341a 1343a 1344a 1345a 1347a 1350a 1363a 1364a 1365a 1366a 1370a 1372a 1378a 1383a 1391a 1392a 1393a 1394a 1396a 1397a 1401a 1402a 1403a 1407a 1411a 1412a 1414a 1415a 1416a 1418a 1420a 1429a 1435a 1444a 1446a 1457a 1458a 1465a 1468a 1472a 1480a 1484a 1492a 1495a 1499a 1504a 1509a 1510a 1512a 1513a 1514a 1519a 1529a 1530a 1532a 1537a 1541a 1542a 1545a 1559a 1562a 1580a 1583a 1586a 1587a 1591a 1593a 1594a 1595a 1596a 1597a 1598a 8461a 8473a 8505a 8507a 8509a 8515a 8517a 8519a 8524a 8527a 8538a 8543a 8544a 8545a 8548a 8549a 8550a 8555a 8561a 8567a 8570a 8572a 8589a 8590a 8591a 10003a 10004a'''.split())
+NOF|=PRINT
 FO={}   # тот же рисунок, но снимок хуже: границы фона берём с хорошего снимка, совмещая картинки
-for q,l in {'10082b':'10079b 10080b 10083b 10078b','10086b':'10085b 10087b','10091b':'10093b','10054b':'10055b 10057b 10061b 10063b 10067b 10070b 10059b 10065b 10071b 10073b'}.items():
+for q,l in {'10082b':'10079b 10080b 10083b 10078b','10086b':'10085b 10087b','10091b':'10093b','10054b':'10055b 10057b 10061b 10063b 10067b 10070b 10059b 10065b 10071b 10073b',
+  '1359b':'1341b','1357b+1371b':'1343b 1357b 1371b','1373b':'1345b 1364b','1372b+1587b':'1344b 1358b 1363b 1372b','1279b':'1278b 1282b','1284b':'1285b','1307b':'1301b 1303b 1310b','1298b':'1309b','1308b':'1312b','1349b':'1361b','1387b':'1391b 1395b','1385b':'1392b 1393b 1394b','1352b':'1366b 1370b','1431b':'1430b 1432b','1438b':'1439b','1443b':'1441b','1337b':'1336b','1406b':'1403b','1376b':'1365b','1314b':'1313b','1508b':'1511b 1524b','1528b':'1530b','1518b':'1519b 1520b 1532b','1533b':'1543b','8440b':'1590b 1591b','1553b':'1541b','1494b':'1495b'}.items():
     for k in l.split(): FO[k]=q
-def warpF(i,s,im):
-    src=FO[f'{i}{s}'];j,z=int(src[:-1]),src[-1];o=ld(j,z)[0];e=lambda m:(lambda g:G(np.hypot(cv2.Sobel(g,5,1,0),cv2.Sobel(g,5,0,1)),3))(G(cv2.cvtColor(m,6).astype(np.float32)/255,1.5));A,B=e(im),e(o);A/=A.std();B/=B.std()
-    M=np.eye(2,3,dtype=np.float32);c,M=cv2.findTransformECC(A,B,M,cv2.MOTION_AFFINE,(3,200,1e-6),(RR0<.93).astype(np.uint8),5);print(i,s,'<-',src,'совпадение',round(c,3),np.round(M,3).tolist(),flush=True)
-    F=build(j,z)[1].astype(np.float32);return cv2.warpAffine(F,M,(512,512),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP)>.5
+CL={'1373b':(90,0,338,78),'1372b':(290,444,382,486)}
+def warpF(i,s,im):   # источников может быть несколько («+»): фон — объединение, так пропадают чужие блики
+    e=lambda m:(lambda g:G(np.hypot(cv2.Sobel(g,5,1,0),cv2.Sobel(g,5,0,1)),3))(G(cv2.cvtColor(m,6).astype(np.float32)/255,1.5));A=e(im);A/=A.std();U=np.zeros((512,512),bool);key=f'{i}{s}'
+    for src in FO[key].split('+'):
+        j,z=int(src[:-1]),src[-1];q=FO.pop(src,None);F=build(j,z)[1].astype(np.float32)
+        if q: FO[src]=q
+        if src!=key:
+            B=e(ld(j,z)[0]);B/=B.std();c,M=cv2.findTransformECC(A,B,np.eye(2,3,dtype=np.float32),cv2.MOTION_AFFINE,(3,200,1e-6),(RR0<.93).astype(np.uint8),5);print(key,'<-',src,'совпадение',round(c,3),flush=True);F=cv2.warpAffine(F,M,(512,512),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP)
+        U|=F>.5
+    return U
 def build(i,s,dbg=False):
     im,al=ld(i,s);RR=ring(i,al);mk=(al>128)&(RR<.985);inn=RR<.93;L=cv2.cvtColor(im,6).astype(np.float32)/255
     lab=cv2.cvtColor(im.astype(np.float32)/255,cv2.COLOR_BGR2LAB);ch=G(np.hypot(lab[...,1],lab[...,2]),1.2)
@@ -69,6 +78,7 @@ def build(i,s,dbg=False):
     dk=(G(L,1)<.15)&inn
     if f'{i}{s}' not in NOF and dk.sum()>.13*inn.sum():   # чёрное зеркало пруфа — это всегда фон
         q=ni.binary_opening(dk,iterations=1);l3,_=ni.label(q);F=q&(np.bincount(l3.ravel())[l3]>30);pl=0;v0=.03;lv=[v0]
+    if f'{i}{s}' in CL: x0,y0,x1,y1=CL[f'{i}{s}'];F[(xx>=x0)&(xx<x1)&(yy>=y0)&(yy<y1)&inn]=True   # надпись фотографа на поле — не рельеф
     if f'{i}{s}' in FO: F=warpF(i,s,im)&inn;lv=[float(np.median(L[F]))]
     # ---- крупная форма: сжимаем перепады глубины, как в чеканке ----
     gx=np.diff(D,axis=1,append=D[:,-1:]);gy=np.diff(D,axis=0,append=D[-1:]);g=np.hypot(gx,gy)+1e-9
