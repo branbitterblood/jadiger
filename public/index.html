@@ -2234,6 +2234,17 @@ function discGeo(R, dense = false) { const n = dense ? 336 : 256, p = [], no = [
     for (let i = 0; i <= n; i++) { const a = i / n * Math.PI * 2, c = Math.cos(a), d = Math.sin(a); p.push(c * f * R, d * f * R, h * R); no.push(-s * c / l, -s * d / l, 1 / l); uv.push(c * t + .5, d * t + .5);
       if (j && i < n) { const k = j * (n + 1) + i, u = k - n - 1; ix.push(u, k, k + 1, u, k + 1, u + 1); } } });
   return meshGeo(p, no, uv, ix); }
+// делит длинные рёбра пополам, пока все не станут короче e: рельефу нужна частая сетка, а контур дан редкими точками
+function refine(g, e) {
+  const p = [...g.attributes.position.array], no = [...g.attributes.normal.array], uv = [...g.attributes.uv.array]; let ix = [...g.index.array];
+  for (let pass = 0; pass < 9; pass++) { const mid = new Map(), out = [];
+    const M = (a, b) => { if (Math.hypot(p[a * 3] - p[b * 3], p[a * 3 + 1] - p[b * 3 + 1], p[a * 3 + 2] - p[b * 3 + 2]) <= e) return -1; const k = Math.min(a, b) * 1048576 + Math.max(a, b); let m = mid.get(k); if (m === undefined) { m = p.length / 3; mid.set(k, m); for (const [A, n] of [[p, 3], [no, 3], [uv, 2]]) for (let j = 0; j < n; j++) A.push((A[a * n + j] + A[b * n + j]) / 2); } return m; };
+    for (let t = 0; t < ix.length; t += 3) { let a = ix[t], b = ix[t + 1], c = ix[t + 2], x = M(a, b), y = M(b, c), z = M(c, a); const n = (x >= 0) + (y >= 0) + (z >= 0);
+      if (!n) { out.push(a, b, c); continue; } if (n === 3) { out.push(a, x, z, x, b, y, z, y, c, x, y, z); continue; }
+      while (n === 1 ? x < 0 : z >= 0) { [a, b, c] = [b, c, a]; [x, y, z] = [y, z, x]; }   // поворачиваем: делится ab (и bc)
+      if (n === 1) out.push(a, x, c, x, b, c); else out.push(x, b, y, a, x, y, a, y, c); }
+    ix = out; if (!mid.size) break; }
+  g.dispose(); return meshGeo(p, no, uv, ix); }
 // ребро с насечкой: канавки настоящие, поэтому видны и на силуэте
 function reedGeo(R, h, reeds = 150) { const per = 8, n = reeds * per, D = .011 * R, prof = [0, .15, .85, 1, 1, .85, .15, 0], rows = [[-h, 0], [-h + .008 * R, 1], [h - .008 * R, 1], [h, 0]], p = [], no = [], ix = [];
   const rad = (i, k) => R - D * k * (1 - prof[(i + per) % per]);
@@ -2241,16 +2252,19 @@ function reedGeo(R, h, reeds = 150) { const per = 8, n = reeds * per, D = .011 *
   for (let j = 0; j < 3; j++) for (let i = 0; i < n; i++) { const k = j * (n + 1) + i, u = k + n + 1; ix.push(k, k + 1, u + 1, k, u + 1, u); }
   return meshGeo(p, no, null, ix); }
 // ободок по контуру фигурной монеты: контур сдвигается внутрь. null — форма слишком изрезана, тогда сторона остаётся плоской
-function rimShaped(P, K, W, H, holes) {
+function rimShaped(P, K, W, H, holes, rw = 1) {
   P = P.filter((a, i) => { const b = P[(i + 1) % P.length]; return Math.hypot(a[0] - b[0], a[1] - b[1]) > K * 1e-4; });
   let A = 0; const n = P.length; for (let i = 0; i < n; i++) { const a = P[i], c = P[(i + 1) % n]; A += a[0] * c[1] - c[0] * a[1]; } if (A < 0) P.reverse();
   const nr = P.map((a, i) => { const c = P[(i + 1) % n], x = c[0] - a[0], y = c[1] - a[1], L = Math.hypot(x, y); return [y / L, -x / L]; });
   const mi = P.map((_, i) => { const a = nr[(i - 1 + n) % n], b = nr[i], q = Math.max(.35, 1 + a[0] * b[0] + a[1] * b[1]); return [(a[0] + b[0]) / q, (a[1] + b[1]) / q]; });
-  const J = RIM.map((_, j) => j).filter(j => RIM[j][0] >= .935), at = (i, j) => { const d = (1 - RIM[j][0]) * K; return [P[i][0] - mi[i][0] * d, P[i][1] - mi[i][1] * d]; };
+  const J = RIM.map((_, j) => j).filter(j => RIM[j][0] >= .935), at = (i, j) => { const d = (1 - RIM[j][0]) * K * rw; return [P[i][0] - mi[i][0] * d, P[i][1] - mi[i][1] * d]; };
   let bad = 0; for (let i = 0; i < n; i++) { const a = at(i, J[0]), c = at((i + 1) % n, J[0]), e = P[(i + 1) % n]; if ((c[0] - a[0]) * (e[0] - P[i][0]) + (c[1] - a[1]) * (e[1] - P[i][1]) < 0) bad++; }
-  if (bad > n * .04) return null;
+  if (bad > n * .04) return rw > .3 ? rimShaped(P, K, W, H, holes, rw * .75) : null;
   const p = [], no = [], uv = [], ix = [], put = (x, y, z, v) => { p.push(x, y, z); no.push(...v); uv.push(x / W * .996 + .5, y / H * .996 + .5); };
-  const inner = P.map((_, i) => new THREE.Vector2(...at(i, J[0]))), hp = holes.map(h => h.getPoints(48)); [...inner, ...hp.flat()].forEach(v => put(v.x, v.y, 0, [0, 0, 1])); THREE.ShapeUtils.triangulateShape(inner, hp).forEach(t => ix.push(...t));
+  const inner = P.map((_, i) => new THREE.Vector2(...at(i, J[0]))), hp = holes.map(h => h.getPoints(48)); [...inner, ...hp.flat()].forEach(v => put(v.x, v.y, 0, [0, 0, 1])); const tr = THREE.ShapeUtils.triangulateShape(inner, hp), all = [...inner, ...hp.flat()], ar3 = t => Math.abs((all[t[1]].x - all[t[0]].x) * (all[t[2]].y - all[t[0]].y) - (all[t[2]].x - all[t[0]].x) * (all[t[1]].y - all[t[0]].y)) / 2;
+  // в узких впадинах сдвинутый контур завязывается петлёй и заливка выходит с дырой: тогда ободок делаем уже
+  { const want = Math.abs(THREE.ShapeUtils.area(inner)) - hp.reduce((s, h) => s + Math.abs(THREE.ShapeUtils.area(h)), 0), got = tr.reduce((s, t) => s + ar3(t), 0); if (Math.abs(got / want - 1) > .004 && rw > .3) return rimShaped(P, K, W, H, holes, rw * .75); }
+  tr.forEach(t => ix.push(...t));
   // на острых углах грани ободка не сглаживаем
   for (let i = 0; i < n; i++) { const i2 = (i + 1) % n, N = (k, own) => { const a = nr[(k - 1 + n) % n], b = nr[k]; if (a[0] * b[0] + a[1] * b[1] < .5) return own; const x = a[0] + b[0], y = a[1] + b[1], L = Math.hypot(x, y); return [x / L, y / L]; }, na = N(i, nr[i]), nc = N(i2, nr[i]), o = p.length / 3;
     J.forEach((j, m) => { const s = m ? rimSl(j) : 0, l = Math.hypot(1, s), z = RIM[j][1] * K, a = at(i, j), c = at(i2, j); put(a[0], a[1], z, [-s * na[0] / l, -s * na[1] / l, 1 / l]); put(c[0], c[1], z, [-s * nc[0] / l, -s * nc[1] / l, 1 / l]);
@@ -2265,9 +2279,9 @@ const sideQ = (id, side) => PHOTO_Q.get(id * 2 + (side === 'obv' ? 0 : 1)) || 0,
 /* ---- карта высот: форма фигуры рассчитана нейросетью глубины, детали — по светотени, фон плоский (tools/relief/README.md) ----
    Файл i/n/ID{a,b}.webp — 512×1024: сверху крупная форма, снизу мелкие детали; наклоны поверхности считаются здесь.
    RELIEF: id → [аверс, реверс]; 0 — карты нет (рельеф по яркости), 1 — карта без ровного поля, 2 — с ровным полем. */
-const RELIEF = new Map(); { let n = 0; '0o1n1l1k1k1k1o1n1o1n1o1o1o1o1o1o1o1o1o1n1o1o1k1k1n1l1l1l1n1o1n1k1l1l1l1l1l1l1o1o1o1n1l1l1l1n1n1n1n1n1l1l1o1k1l1l1l1l1n1n1o1o1l1l1o1o1l1l1o1o1o1l1l1o1l1o1o1o1o1o1l1l1k1k1k1k1k1l1l1o1l1k1l1l1l1l1l1l1l1o1o1n1o1o1o1l1k1l1k1k1n1k1l1l1k1k1l1o1l1l1o1l1k1k1l1o1o1o1o1l1o1n1l1l1k1k1o1l1o1o1o1o1o1o1l1l1l1l1n1o1l1o1o1o1o1n1l1k1n1k1o1o1o1o1o1o1l1o1o1l1o1o1o1k1l1o1l1o1l1l1o1l1o1l1l1l1o1o1o1l1l1l1o1o1l1l1l1l1l1k1l1l1l1l1l1k1l1k1l1l1l1l1o1o1l1o1l2k2n1k2n2o1o1k2k1o1l1o1k2k1k1k1k1l1l1k2k1n1l1l1l2k1l1l1o1l1l1l1k1k1k1k1o1l1k1k1o1o1o2o1n1o1o1l1l1l1o1l1n2l1l1l1k3l1l3l1o1n1k1k1o1k1k2o1k1n1k3o1nfk1o3o3o1o2o1o3o2o3o1o2n2n2o4o1o1o1o3o3o1o1o1o1o2o1o1o2o1o4o1o1n1o1o1o2o2l1l1o1n1o1o1o1n3o1o5o1o2o1o1o2o3o2o2o1o1o2o1o2o1o1o3o1o1o1o1o1o1o1o1o2o1o1o1o1o1n1o1o2o1o1o1o2o1o1o2o1o1o1o1o1o1o1o1o1o1o1o1o2o1o1o1o1o1o1o1o1o1o1o2o1o1o2o1o1o1o1o1o2o1o1o1o1o1o1o1o1n1o1n1o1o1o1o1o1o1l1o1o1o1n1o1o1o1n1o2k4o2n3o2o2o1o2o1o1o1o1o2o1o1o1o2o1o1o1o1l1o1o1o1o1o1o1o1o1o1o1o1o1o1l1o1o1o1o1o1l'.replace(/([0-9a-f]+)([g-o])/g, (_, d, c) => { const k = c.charCodeAt(0) - 103; RELIEF.set(n += parseInt(d, 16), [k / 3 | 0, k % 3]); }); }
+const RELIEF = new Map(); { let n = 0; '0o1n1l1k1k1k1o1n1o1n1o1o1o1o1o1o1o1o1o1n1o1o1k1k1n1l1l1l1n1o1n1k1l1l1l1l1l1l1o1o1o1n1l1l1l1n1n1n1n1n1l1l1o1k1l1l1l1l1n1n1o1o1l1l1o1o1l1l1o1o1o1l1l1o1l1o1o1o1o1o1l1l1k1k1k1k1k1l1l1o1l1k1l1l1l1l1l1l1l1o1o1n1o1o1o1l1k1l1k1k1n1k1l1l1k1k1l1o1l1l1o1l1k1k1l1o1o1o1o1l1o1n1l1l1k1k1o1l1o1o1o1o1o1o1l1l1l1l1n1o1l1o1o1o1o1n1l1k1n1k1o1o1o1o1o1o1l1o1o1l1o1o1o1k1l1o1l1o1l1l1o1l1o1l1l1l1o1o1o1l1l1l1o1o1l1l1l1l1l1k1l1l1l1l1l1k1l1k1l1l1l1l1o1o1l1o1l1k1k1k1n1k1l1n1k1o1o1k1l1k1o1l1o1k1k1k1k1k1k1l1l1k1k1k1n1l1l1l1n1k1l1l1o1l1l1l1k1k1k1k1o1l1k1k1o1o1o1k1o1n1o1o1l1l1l1o1l1n1k1l1l1l1k1l1l1l1l1k1l1l1o1n1k1k1o1k1k1o1o1k1n1k1n1k1o1n1o1o1o1o1o1o1o1o1o1o1o1o1o1n1k1o1o1o1o1n1n1o1o1n1o1o1o1o1o1o1o1n1o1o1o1n1n1o1n1o1o1o1o1o1o1o1o1o1l1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1n1o1o1o1o1o1o1l1l1o1n1o1o1o1n1o1o1o1o1l1k1o1o1o1o1o1o1o1o1n1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1k1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1n1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1n1o1n1o1o1o1o1o1o1l1o1o1o1n1o1o1o1n1o1o1k1o1o1o1o1o1n1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1o1l1o1o1o1o1o1o1o1o1o1o1o1o1o1l1o1o1o1o1o1l'.replace(/([0-9a-f]+)([g-o])/g, (_, d, c) => { const k = c.charCodeAt(0) - 103; RELIEF.set(n += parseInt(d, 16), [k / 3 | 0, k % 3]); }); }
 const HMS = 512, RELIEF_H = .058, reliefTex = new Map();   // RELIEF_H — высота рельефа в долях полуразмера монеты
-const reliefUrls = id => imgUrls('n', id).map((u, k) => RELIEF.get(id)[k] ? u + '-1' : null);
+const reliefUrls = id => imgUrls('n', id).map((u, k) => RELIEF.get(id)[k] ? u + '-2' : null);
 function reliefBuild(im) {
   const n = HMS, cv = document.createElement('canvas'); cv.width = n; cv.height = 2 * n; const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0, n, 2 * n); const d = g.getImageData(0, 0, n, 2 * n).data;
   let A = new Float32Array(n * n), B = new Float32Array(n * n); const blur = (k0, k1, k2) => { for (const s of [1, n]) { for (let i = 0; i < n * n; i++) { const p = i - s, q = i + s; B[i] = p < s || q >= n * n - s ? A[i] : k0 * A[i] + k1 * (A[p] + A[q]) + k2 * (A[p - s] + A[q + s]); } [A, B] = [B, A]; } };
@@ -2290,11 +2304,11 @@ const loadRelief = id => !RELIEF.has(id) || reliefTex.has(id) || !COINS[id].phot
 const LIGHT = { value: new THREE.Matrix3() }, CENTER = { value: new THREE.Vector4(0, 0, -7, 1) };
 // hm — карта высот: { t — текстура, f — есть ровное поле, k — сила наклонов, h — высота }
 function plainMat(o, dark, bump = 0, gl = .75, hm = null) { const m = new THREE.MeshBasicMaterial(o); if (hm) m.defines = { HM: 1 }; if (!o.map) m.color.multiplyScalar(.58);   // ребро не ярче самой монеты
-  m.onBeforeCompile = s => { s.uniforms.uB = { value: bump }; s.uniforms.uG = { value: gl }; s.uniforms.uR = LIGHT; if (hm) { s.uniforms.uH = { value: hm.t }; s.uniforms.uF = { value: hm.f }; s.uniforms.uK = { value: hm.k }; s.uniforms.uA = { value: hm.h }; } s.uniforms.uC = CENTER;
-    s.vertexShader = 'varying vec3 vNo, vPo;\n#ifdef HM\nvarying vec3 vTx, vTy; uniform sampler2D uH; uniform float uA;\n#endif\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n#ifdef HM\nvTx = normalMatrix * vec3(1., 0., 0.); vTy = normalMatrix * vec3(0., 1., 0.); transformed.z += uA * max(0., texture2D(uH, uv).b - .04) * 1.05;\n#endif').replace('#include <project_vertex>', '#include <project_vertex>\nvNo = normalize(normalMatrix * normal); vPo = mvPosition.xyz;');
+  m.onBeforeCompile = s => { s.uniforms.uB = { value: bump }; s.uniforms.uG = { value: gl }; s.uniforms.uR = LIGHT; if (hm) { s.uniforms.uH = { value: hm.t }; s.uniforms.uF = { value: hm.f }; s.uniforms.uK = { value: hm.k }; s.uniforms.uA = { value: hm.h }; s.uniforms.uQ = { value: hm.q }; } s.uniforms.uC = CENTER;
+    s.vertexShader = 'varying vec3 vNo, vPo;\n#ifdef HM\nvarying vec3 vTx, vTy; uniform sampler2D uH; uniform float uA; uniform vec2 uQ;\n#endif\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n#ifdef HM\nvTx = normalMatrix * vec3(1., 0., 0.); vTy = normalMatrix * vec3(0., 1., 0.); transformed.z += uA * max(0., texture2D(uH, (uv - .5) * uQ + .5).b - .04) * 1.05;\n#endif').replace('#include <project_vertex>', '#include <project_vertex>\nvNo = normalize(normalMatrix * normal); vPo = mvPosition.xyz;');
     s.fragmentShader = `varying vec3 vNo, vPo; uniform float uB, uG; uniform mat3 uR; uniform vec4 uC;
       #ifdef HM
-        varying vec3 vTx, vTy; uniform sampler2D uH; uniform float uF, uK;
+        varying vec3 vTx, vTy; uniform sampler2D uH; uniform float uF, uK; uniform vec2 uQ;
         float HH(vec2 p) { return max(0., texture2D(uH, p).b - .04) * 1.05; }
       #endif
       float lum(vec3 c) { return sqrt(dot(c, vec3(.299, .587, .114))); }
@@ -2304,11 +2318,11 @@ function plainMat(o, dark, bump = 0, gl = .75, hm = null) { const m = new THREE.
       float lm = lum(diffuseColor.rgb);
       float fl = 0., shd = 1.;
       #ifdef HM
-        vec3 hm = texture2D(uH, vMapUv).rgb; vec2 e2 = (hm.rg * 255. - 128.) / 127., sl = sign(e2) * e2 * e2 * 2.4; float hh = max(0., hm.b - .04) * 1.05;
+        vec2 hu = (vMapUv - .5) * uQ + .5; vec3 hm = texture2D(uH, hu).rgb; vec2 e2 = (hm.rg * 255. - 128.) / 127., sl = sign(e2) * e2 * e2 * 2.4; float hh = max(0., hm.b - .04) * 1.05;
         vec3 tx = normalize(vTx), ty = normalize(vTy); n = normalize(n0 - uK * (sl.x * tx + sl.y * ty));
         fl = uF * (1. - smoothstep(.012, .05, hh));   // ровное поле: отблеск на нём резче, чем на рельефе
         vec3 Ls = uR * normalize(vec3(-.42, .5, .62)); vec2 dl = vec2(dot(Ls, tx), dot(Ls, ty)); float up = max(.25, dot(Ls, n0)), oc = 0.;
-        for (int k = 1; k <= 7; k++) { float q = float(k) * .0085; oc = max(oc, (HH(vMapUv + dl * q) - hh) * .085 - up * q * 1.15); }   // соседний рельеф заслоняет свет
+        for (int k = 1; k <= 7; k++) { float q = float(k) * .0085; oc = max(oc, (HH(hu + dl * q) - hh) * .085 - up * q * 1.15); }   // соседний рельеф заслоняет свет
         shd = 1. - .5 * smoothstep(0., .016, oc);
       #elif defined(USE_MAP)
         vec2 ux = dFdx(vMapUv), uy = dFdy(vMapUv); float h0 = lum(texture2D(map, vMapUv).rgb);
@@ -2347,7 +2361,9 @@ function plainMat(o, dark, bump = 0, gl = .75, hm = null) { const m = new THREE.
   m.customProgramCacheKey = () => 'plain' + dark + (hm ? 'h' : ''); return m; }
 // K — полуразмер монеты: рельеф не зависит от того, крупная она или мелкая; у нечётких снимков он слабее
 function faceMat(coin, side, K) { const t = faceTexture(coin, side); t.anisotropy = renderer.capabilities.getMaxAnisotropy(); const q = coin.photo ? sideQ(coin.id, side) : 0, h = reliefOf(coin, side);
-  return plainMat({ map: t }, .3, .055 * K * [1, .5, .15][q], .75, h && { t: h, f: RELIEF.get(coin.id)[side === 'obv' ? 0 : 1] === 2 ? 1 : 0, k: [1.25, 1, .6][q], h: RELIEF_H * K }); }
+  return plainMat({ map: t }, .3, .055 * K * [1, .5, .15][q], .75, h && { t: h, f: RELIEF.get(coin.id)[side === 'obv' ? 0 : 1] === 2 ? 1 : 0, k: [1.25, 1, .6][q], h: RELIEF_H * K, q: reliefBox(coin) }); }
+// карта квадратная: у вытянутых монет занята её средняя часть
+const reliefBox = coin => { const r = SHAPES[coin.id] ? SHAPES[coin.id].ar : 1; return new THREE.Vector2(Math.min(1, r), Math.min(1, 1 / r)); };
 const reliefOf = (coin, side) => (reliefTex.get(coin.id) || [])[side === 'obv' ? 0 : 1] || null;
 const fullCache = {};
 function dispose(o) { o.traverse(m => { if (m.geometry) m.geometry.dispose(); if (m.material) [].concat(m.material).forEach(mt => { ['map', 'bumpMap', 'roughnessMap', 'clearcoatMap'].forEach(k => { if (mt[k]) mt[k].dispose(); }); mt.map = null; mt.dispose(); }); }); }
@@ -2441,6 +2457,7 @@ function buildShaped(coin, sh) {
   const K = Math.min(W, H) / 2, mat = side => faceMat(coin, side, Math.max(W, H) / 2);
   const pts = (c, s) => oval ? Array.from({ length: 256 }, (_, k) => [Math.cos(k * Math.PI / 128) * W / 2, Math.sin(k * Math.PI / 128) * H / 2]) : Array.from({ length: c.length / 2 }, (_, k) => [(c[2*k] - .5) * W, (.5 - c[2*k+1]) * H]);
   let gf = rimShaped(pts(sh.b), K, W, H, sf.holes), gb = gf && rimShaped(pts(sh.f), K, W, H, sb.holes); const rim = !!(gf && gb); if (!rim) { gf = faceGeo(sf); gb = faceGeo(sb); }
+  if (reliefOf(coin, 'obv')) gf = refine(gf, Math.max(W, H) / 48); if (reliefOf(coin, 'rev')) gb = refine(gb, Math.max(W, H) / 48);
   const f = new THREE.Mesh(gf, mat('obv')); f.position.z = T / 2 + 0.001;
   const b = new THREE.Mesh(gb, mat('rev')); b.rotation.y = Math.PI; b.position.z = -T / 2 - 0.001;
   const TW = rim ? T - .048 * K : T;
