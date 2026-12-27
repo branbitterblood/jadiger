@@ -26,6 +26,14 @@ def dep(im):   # среднее по цвету, серому и зеркалу 
 NOF=set('30b 58b 53b 131b 7b 9b 256b 277b 269b 199b 2a 43a 106a 107a 109a 108a 111a 33a 146a 123a 137a 173a 32a 74a 292a 282a 240a 221a 218a 249a 293a 549a 569a 507a 563a 303b 405b 423b 423a 354a 303a 278a 217a 224b 224a'.split())   # здесь лицо того же тона, что фон: фон не выделяем
 PRINT=set('278b 287a 302b 319b 325b 329b 337b 248b 31b 257b'.split())   # картина напечатана на ровной поверхности: рельефа почти нет
 NOF|=PRINT
+NOF|=set('10021a 10015b 10016b 10014b 10074a 10075a 10076a 10079a 10080a 10081a 10082a 10083a 10051b 10096a 10094a 10095a 10007b 10008b'.split())
+FO={}   # тот же рисунок, но снимок хуже: границы фона берём с хорошего снимка, совмещая картинки
+for q,l in {'10082b':'10079b 10080b 10083b 10078b','10086b':'10085b 10087b','10091b':'10093b','10054b':'10055b 10057b 10061b 10063b 10067b 10070b 10059b 10065b 10071b 10073b'}.items():
+    for k in l.split(): FO[k]=q
+def warpF(i,s,im):
+    src=FO[f'{i}{s}'];j,z=int(src[:-1]),src[-1];o=ld(j,z)[0];e=lambda m:(lambda g:G(np.hypot(cv2.Sobel(g,5,1,0),cv2.Sobel(g,5,0,1)),3))(G(cv2.cvtColor(m,6).astype(np.float32)/255,1.5));A,B=e(im),e(o);A/=A.std();B/=B.std()
+    M=np.eye(2,3,dtype=np.float32);c,M=cv2.findTransformECC(A,B,M,cv2.MOTION_AFFINE,(3,200,1e-6),(RR0<.93).astype(np.uint8),5);print(i,s,'<-',src,'совпадение',round(c,3),np.round(M,3).tolist(),flush=True)
+    F=build(j,z)[1].astype(np.float32);return cv2.warpAffine(F,M,(512,512),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP)>.5
 def build(i,s,dbg=False):
     im,al=ld(i,s);RR=ring(i,al);mk=(al>128)&(RR<.985);inn=RR<.93;L=cv2.cvtColor(im,6).astype(np.float32)/255
     lab=cv2.cvtColor(im.astype(np.float32)/255,cv2.COLOR_BGR2LAB);ch=G(np.hypot(lab[...,1],lab[...,2]),1.2)
@@ -61,6 +69,7 @@ def build(i,s,dbg=False):
     dk=(G(L,1)<.15)&inn
     if f'{i}{s}' not in NOF and dk.sum()>.13*inn.sum():   # чёрное зеркало пруфа — это всегда фон
         q=ni.binary_opening(dk,iterations=1);l3,_=ni.label(q);F=q&(np.bincount(l3.ravel())[l3]>30);pl=0;v0=.03;lv=[v0]
+    if f'{i}{s}' in FO: F=warpF(i,s,im)&inn;lv=[float(np.median(L[F]))]
     # ---- крупная форма: сжимаем перепады глубины, как в чеканке ----
     gx=np.diff(D,axis=1,append=D[:,-1:]);gy=np.diff(D,axis=0,append=D[-1:]);g=np.hypot(gx,gy)+1e-9
     a=.012;k=np.minimum(1,(a/g)**.72)                      # крутые обрывы сплющиваются, плавные формы остаются
