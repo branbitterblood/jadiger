@@ -116,3 +116,39 @@ ${hasPhoto ? `<img src="https://img.jadiger.com/og/${id}.jpg" alt="${esc(title)}
   html = html.replace('<body>', '<body>\n' + seo);
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' } });
 }
+
+// Страница страны: /pl, /en/pl, /kk/pl — та же SPA с фильтром по стране, свой заголовок и описание
+const CGEN = {
+  kz: ['Казахстана', 'Kazakhstan', 'Қазақстанның'], uz: ['Узбекистана', 'Uzbekistan', 'Өзбекстанның'], kg: ['Кыргызстана', 'Kyrgyzstan', 'Қырғызстанның'],
+  tj: ['Таджикистана', 'Tajikistan', 'Тәжікстанның'], tm: ['Туркменистана', 'Turkmenistan', 'Түрікменстанның'], mn: ['Монголии', 'Mongolia', 'Моңғолияның'],
+  su: ['СССР', 'the USSR', 'КСРО'], ru: ['России', 'Russia', 'Ресейдің'], by: ['Беларуси', 'Belarus', 'Беларусьтің'],
+  am: ['Армении', 'Armenia', 'Арменияның'], az: ['Азербайджана', 'Azerbaijan', 'Әзірбайжанның'], ua: ['Украины', 'Ukraine', 'Украинаның'],
+  jp: ['Японии', 'Japan', 'Жапонияның'], ph: ['Филиппин', 'the Philippines', 'Филиппиннің'], ge: ['Грузии', 'Georgia', 'Грузияның'],
+  eu: ['еврозоны', 'the Euro area (€2)', 'Еуроаймақтың'], pl: ['Польши', 'Poland', 'Польшаның'], tr: ['Приднестровья', 'Transnistria', 'Приднестровьенің'],
+  cz: ['Чехии', 'the Czech Republic', 'Чехияның'], sk: ['Словакии', 'Slovakia', 'Словакияның'], ee: ['Эстонии', 'Estonia', 'Эстонияның'],
+  lv: ['Латвии', 'Latvia', 'Латвияның'], hu: ['Венгрии', 'Hungary', 'Венгрияның'], lt: ['Литвы', 'Lithuania', 'Литваның'],
+};
+export const isCC = cc => Object.hasOwn(CGEN, cc);
+export async function countryPage(ctx, cc, lang = 'ru') {
+  const { request, env } = ctx, [ru, en, kk] = CGEN[cc];
+  const url = `${SITE}${PFX[lang] || ''}/${cc}`;
+  const head = lang === 'en' ? `Collector Coins of ${en} in 3D` : lang === 'kk' ? `${kk} коллекциялық монеталары 3D форматта` : `Коллекционные монеты ${ru} в 3D`;
+  const desc = head + (lang === 'en' ? ': obverse and reverse, specifications, mintages, issue dates and a personal collection tracker on Jadiger.'
+    : lang === 'kk' ? ': аверсі мен реверсі, сипаттамалары, таралымы, шығарылған күні және Jadiger-дегі жеке коллекция есебі.'
+    : ': аверс и реверс, характеристики, тиражи, даты выпуска и личный учёт коллекции на Jadiger.');
+  const res = await env.ASSETS.fetch(new URL('/', request.url));
+  const html = stripHomeOg(setLang(await res.text(), lang)).replace(/<link rel="alternate" hreflang="[^>]*>\n?/g, '')
+    .replace(/<meta name="description"[^>]*>\n?/, '').replace(/<title>[^<]*<\/title>/, `<title>${esc(head)} · Jadiger</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${url}">
+${altLinks('/' + cc)}
+<meta property="og:type" content="website">
+<meta property="og:url" content="${url}">
+<meta property="og:title" content="${esc(head)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:image" content="${homeImg(lang)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">`);
+  return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+}

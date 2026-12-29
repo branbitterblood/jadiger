@@ -1,17 +1,22 @@
 // Казахская версия: /kk, /kk/<cc>/<slug>, /kk/u/<handle> — та же SPA, язык определяется по адресу
-import { coinPage, altLinks, setLang, stripHomeOg, homeImg } from '../_lib/coinpage.js';
+import { coinPage, countryPage, isCC, altLinks, setLang, stripHomeOg, homeImg } from '../_lib/coinpage.js';
 import { userPage } from '../_lib/userpage.js';
 
 const SITE = 'https://jadiger.com';
 export async function onRequestGet(ctx) {
   const parts = [].concat(ctx.params.path || []).filter(Boolean);
-  if (parts.length === 2 && /^(kz|uz|kg|tj|tm|mn|su|ru|by|am|az|ua|jp|ph|ge|eu|pl|tr|cz|sk|ee|lv|lt|hu)$/.test(parts[0])) return coinPage(ctx, parts[0], 'kk', parts[1]);
+  if (parts.length === 1 && isCC(parts[0])) return countryPage(ctx, parts[0], 'kk');
+  if (parts.length === 2 && isCC(parts[0])) return coinPage(ctx, parts[0], 'kk', parts[1]);
   if (parts.length === 2 && parts[0] === 'u') return userPage(ctx, 'kk', parts[1]);
   if (parts.length && !(parts.length === 1 && parts[0] === 'index.html')) {
     // статические файлы (pack, og, auto…) — с корня сайта
     const u = new URL(ctx.request.url); u.pathname = '/' + parts.join('/');
     const r = await ctx.env.ASSETS.fetch(u);
-    if (r.ok) return r;
+    if (r.ok) {
+      if (!/text\/html/.test(r.headers.get('content-type') || '')) return r;
+      // на незнакомый адрес Pages отдаёт русскую главную — её не показываем, ниже отдадим главную на нужном языке
+      const body = await r.text(); if (!body.includes('id="brandLink"')) return new Response(body, r);
+    }
   }
   const res = await ctx.env.ASSETS.fetch(new URL('/', ctx.request.url));
   let html = stripHomeOg(setLang(await res.text(), 'kk'));
