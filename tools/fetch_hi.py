@@ -1,5 +1,5 @@
-"""Разовая задача: крупные исходники фото с Wikimedia Commons для текстур 1024 px.
-Читает tools/hi/commons_titles.json (имена файлов), кладёт hi_src/<хэш>.webp (до 1200 px) и hi_src/index.json.
+"""Разовая задача: крупные исходники фото с Wikimedia Commons и с сайта Минфина Японии для текстур 1024 px.
+Читает tools/hi/commons_titles.json (имена файлов) и tools/hi/urls.json (адреса на www.mof.go.jp), кладёт hi_src/<хэш>.webp (до 1200 px) и hi_src/index.json.
 Запросы идут по одному, с паузой; при 429/503 — ждём столько, сколько просит сервер."""
 import hashlib, io, json, os, sys, time
 import requests
@@ -41,5 +41,15 @@ for i in range(0, min(MAXN, len(titles)), 20):
         except Exception as e: bad.append(t); print('  !', t[:60], type(e).__name__, str(e)[:80], flush=True)
         time.sleep(1.0)
     print(min(i + 20, len(titles)), '/', len(titles), 'ok', len(index), 'bad', len(bad), flush=True)
+urls = [u for u in json.load(open('tools/hi/urls.json')) if u.startswith('https://www.mof.go.jp/')] if os.path.exists('tools/hi/urls.json') else []
+for n, u in enumerate(urls[:MAXN] if os.environ.get('HI_MAX') not in (None, '', '0') else urls):
+    try:
+        im = Image.open(io.BytesIO(get(u).content)); im.load(); w, h = im.size
+        im = im.convert('RGBA' if im.mode in ('RGBA', 'LA', 'P') else 'RGB')
+        if max(im.size) > 1200: im.thumbnail((1200, 1200), Image.LANCZOS)
+        name = hashlib.sha1(u.encode()).hexdigest()[:12] + '.webp'; im.save('hi_src/' + name, 'WEBP', quality=92, method=4); index[u] = [name, w, h]
+    except Exception as e: bad.append(u); print('  !', u[-60:], type(e).__name__, str(e)[:80], flush=True)
+    time.sleep(1.0)
+    if n % 20 == 19: print('mof', n + 1, '/', len(urls), 'ok', len(index), 'bad', len(bad), flush=True)
 json.dump({'files': index, 'bad': bad}, open('hi_src/index.json', 'w'), ensure_ascii=False)
 print('done', len(index), 'bad', len(bad))
