@@ -1705,6 +1705,12 @@ let view = [], curSection = '', curCountry = '';
 const pathCC = (p = location.pathname) => { const m = /^(?:\/(?:en|kk))?\/([a-z]{2})\/?$/.exec(p); return m && COUNTRIES[m[1]] ? m[1] : ''; };
 const BASE_TITLE = LANG === 'en' ? 'Jadiger — Commemorative Coins of the World in 3D' : LANG === 'kk' ? 'Jadiger — әлемнің естелік монеталары 3D форматта' : 'Jadiger — памятные монеты мира в 3D';
 const baseTitle = p => pathCC(p) ? $('cTitle').textContent + (LANG === 'en' ? ' in 3D' : LANG === 'kk' ? ' 3D форматта' : ' в 3D') + ' · Jadiger' : BASE_TITLE;
+// адрес каталога всегда соответствует выбранной стране: «/» — все страны, «/pl» — Польша
+const catPath = () => PREFIX + '/' + curCountry, onCat = () => !!pathCC() || /^(?:\/(?:en|kk))?\/?$/.test(location.pathname);
+function setCountry(cc) {
+  curCountry = cc; try { localStorage.setItem('jadiger-country', cc); } catch (err) {}
+  renderCseg(); renderSeg(); renderCatalog(); renderStrip();
+}
 const inCountry = c => !curCountry || c.country === curCountry;
 function renderSeg() {
   const cnt = s => COINS.filter(c => inCountry(c) && (!s || c.section === s)).length;
@@ -1727,11 +1733,15 @@ function fillShops(el, list) {
   el.replaceChildren(...list.map(x => { const a = document.createElement('a'); a.href = x.shop[0]; a.target = '_blank'; a.rel = 'noopener'; a.textContent = list.length > 1 ? x.flag + ' ' + x.shop[1] : x.shop[1]; return a; }));
 }
 fillShops($('wShops'), Object.values(COUNTRIES));
-$('cseg').addEventListener('change', e => { if (e.target.id !== 'csel') return; curCountry = e.target.value; try { localStorage.setItem('jadiger-country', curCountry); } catch (err) {} renderCseg(); renderSeg(); renderCatalog(); renderStrip();
-  if (pathCC()) { history.replaceState(history.state, '', PREFIX + '/' + curCountry + location.hash); document.title = baseTitle(); } });
+$('cseg').addEventListener('change', e => { if (e.target.id !== 'csel') return; setCountry(e.target.value);
+  if (onCat() && pathCC() !== curCountry) history.pushState(null, '', catPath() + location.hash); document.title = baseTitle(); });
+window.addEventListener('popstate', () => { if (onCat() && pathCC() !== curCountry) { setCountry(pathCC()); document.title = baseTitle(); } });
+// логотип ведёт на главную со всеми странами
+$('brandLink').addEventListener('click', () => { try { localStorage.setItem('jadiger-country', ''); } catch (err) {} });
 try { const sv = localStorage.getItem('jadiger-country'); if (sv === '' || COUNTRIES[sv]) curCountry = sv; } catch (err) {}
 if (pathCC()) curCountry = pathCC();
 renderCseg(); renderSeg();
+if (onCat() && pathCC() !== curCountry) { history.replaceState(null, '', catPath() + location.search + location.hash); document.title = baseTitle(); }
 function renderCatalog() {
   const q = $('q').value.trim().toLowerCase(), own = $('fOwn').value, sort = $('fSort').value;
   view = COINS.filter(c => inCountry(c) && (!curSection || c.section === curSection) && (!q || c.title.toLowerCase().includes(q) || c.series.toLowerCase().includes(q)) &&
@@ -1972,7 +1982,7 @@ function renderCab() {
 }
 function route() {
   const h = location.hash, cab = !!CAB[h];
-  if (PUB.handle && pubMatch() && (cab || h === '#catalog')) { history.replaceState(null, '', PREFIX + '/' + h); PUB.handle = null; }
+  if (PUB.handle && pubMatch() && (cab || h === '#catalog')) { history.replaceState(null, '', catPath() + h); PUB.handle = null; }
   const pub = !!PUB.handle && !!pubMatch();
   $('vPub').hidden = !pub;
   if (pub) { $('vCatalog').hidden = $('vMy').hidden = true; $('tCat').classList.remove('on'); $('tMy').classList.remove('on'); return; }
@@ -2672,7 +2682,7 @@ function syncUrl(id) {
   const p = coinPath(id) + location.hash;
   if (location.pathname === coinPath(id)) return;
   if (PATH2ID[location.pathname] == null) history.pushState({ coin: id, pushed: true, base: location.pathname }, '', p);
-  else { const st = history.state || {}; history.replaceState({ coin: id, pushed: !!st.pushed, base: st.base || PREFIX + '/' }, '', p); }
+  else { const st = history.state || {}; history.replaceState({ coin: id, pushed: !!st.pushed, base: st.base || catPath() }, '', p); }
 }
 window.addEventListener('popstate', () => {
   const id = PATH2ID[location.pathname];
@@ -2721,7 +2731,7 @@ function closeModal(fromHistory) {
   if (!modal.classList.contains('open') && current == null) return;
   modal.classList.remove('open'); document.body.style.overflow = ''; running = false; listenTilt(false); current = null;
   if (fromHistory === true || PATH2ID[location.pathname] == null) { document.title = baseTitle(); return; }
-  const st = history.state || {}, base = st.base || PREFIX + '/';
+  const st = history.state || {}, base = st.base || catPath();
   document.title = baseTitle(base);
   if (st.pushed) history.back(); else history.replaceState(null, '', base + location.hash);
 }
@@ -2957,7 +2967,7 @@ $('idRes').addEventListener('click', e => {
 /* прямой заход на страницу монеты */
 { const id0 = PATH2ID[location.pathname];
   if (id0 != null) window.openCoin(id0, true);
-  else if (!pathCC() && !/^(\/(en|kk))?\/?$/.test(location.pathname) && !/^(?:\/(?:en|kk))?\/u\/[A-Za-z0-9_-]+\/?$/.test(location.pathname)) history.replaceState(null, '', PREFIX + '/' + location.hash); }
+  else if (!pathCC() && !/^(\/(en|kk))?\/?$/.test(location.pathname) && !/^(?:\/(?:en|kk))?\/u\/[A-Za-z0-9_-]+\/?$/.test(location.pathname)) { history.replaceState(null, '', catPath() + location.hash); document.title = baseTitle(); } }
 </script>
 <button class="toTop" id="toTop" type="button" title="Наверх" aria-label="Наверх">↑</button>
 <script>
