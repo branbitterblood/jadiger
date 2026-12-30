@@ -3,7 +3,7 @@
 Запросы идут по одному, с паузой; при 429/503 — ждём столько, сколько просит сервер."""
 import hashlib, io, json, os, sys, time
 import requests
-from PIL import Image
+from PIL import Image, ImageCms
 API = 'https://commons.wikimedia.org/w/api.php'
 S = requests.Session(); S.headers['User-Agent'] = 'JadigerCatalogBot/1.0 (https://jadiger.com; coin catalog; one-off hi-res fetch)'
 titles = json.load(open('tools/hi/commons_titles.json')); os.makedirs('hi_src', exist_ok=True)
@@ -45,6 +45,10 @@ urls = [u for u in json.load(open('tools/hi/urls.json')) if u.startswith('https:
 for n, u in enumerate(urls[:MAXN] if os.environ.get('HI_MAX') not in (None, '', '0') else urls):
     try:
         im = Image.open(io.BytesIO(get(u).content)); im.load(); w, h = im.size
+        icc = im.info.get('icc_profile'); print(u.split('/')[-1], im.mode, w, h, 'профиль', len(icc or b''), flush=True)
+        if im.mode == 'CMYK':   # печатный профиль: цвета переводятся по нему, а не напрямую
+            open('hi_src/' + hashlib.sha1(u.encode()).hexdigest()[:12] + '.icc', 'wb').write(icc or b'')
+            if icc: im = ImageCms.profileToProfile(im, ImageCms.ImageCmsProfile(io.BytesIO(icc)), ImageCms.createProfile('sRGB'), renderingIntent=1, outputMode='RGB', flags=0x2000)
         im = im.convert('RGBA' if im.mode in ('RGBA', 'LA', 'P') else 'RGB')
         if max(im.size) > 1200: im.thumbnail((1200, 1200), Image.LANCZOS)
         name = hashlib.sha1(u.encode()).hexdigest()[:12] + '.webp'; im.save('hi_src/' + name, 'WEBP', quality=92, method=4); index[u] = [name, w, h]
