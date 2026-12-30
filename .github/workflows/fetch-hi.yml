@@ -1,31 +1,27 @@
-# Ручной разовый запуск: крупные исходники фото с Wikimedia Commons и с сайта Минфина Японии → ветка hi-src (в main ничего не попадает).
-name: Крупные исходники фото (Commons)
+# Ручной разовый запуск: официальные снимки новых монет с сайтов центробанков → ветка bank-src (в main ничего не попадает).
+name: Снимки новых монет с сайтов центробанков
 on:
   workflow_dispatch:
-    inputs:
-      max: { description: 'сколько файлов взять (0 — все)', default: '0' }
 permissions:
   contents: write
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install requests pillow
-      - env:
-          HI_MAX: ${{ inputs.max }}
-        run: python tools/fetch_hi.py
+      - run: python tools/fetch_banks.py
       - run: |
           git config user.name "jadiger-bot"
           git config user.email "jadiger-bot@users.noreply.github.com"
-          mv hi_src /tmp/hi_src
-          git checkout --orphan hi-src
+          mv bank_src /tmp/bank_src
+          git checkout --orphan bank-src
           git rm -rf --cached . > /dev/null
           git clean -fdx > /dev/null
-          mv /tmp/hi_src hi_src
-          git add hi_src
-          git commit -q -m "Крупные исходники фото с Wikimedia Commons и сайта Минфина Японии (временная ветка)"
-          git push -f origin hi-src
+          mv /tmp/bank_src bank_src
+          git add bank_src
+          git commit -q -m "Снимки новых монет с сайтов центробанков (временная ветка)"
+          git push -f origin bank-src
