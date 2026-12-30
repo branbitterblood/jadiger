@@ -8,7 +8,7 @@ import requests
 UA = 'JadigerCatalogBot/1.0 (https://jadiger.com; coin catalog; one-off fetch)'
 S = requests.Session(); S.headers['User-Agent'] = UA
 OK = {'bnm.md', 'www.bnm.md'}
-step = os.environ.get('STEP', 'pages'); T0 = time.time(); bad = {}; index = {}
+step = os.environ.get('STEP', 'pages'); T0 = time.time(); no = 0; bad = {}; index = {}
 os.makedirs('md_src/html', exist_ok=True); os.makedirs('md_src/img', exist_ok=True)
 rp = RobotFileParser(); r = S.get('https://www.bnm.md/robots.txt', timeout=(10, 30)); rp.parse(r.text.splitlines() if r.status_code == 200 else [])
 open('md_src/robots.txt', 'w').write(f'{r.status_code}\n{r.text}')
@@ -20,7 +20,10 @@ def get(u):
     if not rp.can_fetch(UA, u): raise RuntimeError('robots.txt не разрешает')
     r = S.get(u, timeout=(10, 40))
     time.sleep(pause)
-    if r.status_code in (401, 403, 429): print('отказ', r.status_code, u, flush=True); finish(); sys.exit(0)
+    global no
+    if r.status_code == 403: no += 1; print('  403', u, flush=True)   # отдельный закрытый файл пропускаем, два отказа подряд — останавливаемся
+    if r.status_code in (401, 429) or no >= 2: print('отказ', r.status_code, u, flush=True); finish(); sys.exit(0)
+    if r.status_code == 200: no = 0
     if r.status_code != 200: raise RuntimeError(f'HTTP {r.status_code}')
     if urlsplit(r.url).hostname not in OK: raise RuntimeError('переадресация на чужой сайт')
     return r
