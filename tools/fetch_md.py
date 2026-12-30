@@ -48,12 +48,13 @@ if step == 'pages':
     for u in links[:330]: page(u)
 else:
     from PIL import Image
+    pause = max(pause, 1.3)
     for u in json.load(open('tools/hi/md_images.json')):
         try:
             r = get(quote(u, safe=":/%?=&()',+@!~*;")); k = hashlib.sha1(u.encode()).hexdigest()[:12]
             im = Image.open(io.BytesIO(r.content)); im.load(); w, h = im.size; m = im.mode
             im = im.convert('RGBA' if m in ('RGBA', 'LA', 'P', 'PA') else 'RGB')
             if max(im.size) > 1600: im.thumbnail((1600, 1600), Image.LANCZOS)
-            im.save(f'md_src/img/{k}.webp', 'WEBP', quality=93, method=4); index[u] = [k, w, h, m]
+            im.save(f'md_src/img/{k}.webp', 'WEBP', quality=90, method=4); index[u] = [k, w, h, m]
         except Exception as e: bad[u] = f'{type(e).__name__} {str(e)[:90]}'; print('  !', u, bad[u], flush=True)
 finish()
