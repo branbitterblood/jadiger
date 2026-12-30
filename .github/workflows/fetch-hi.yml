@@ -2,6 +2,8 @@
 name: Снимки новых монет с сайтов центробанков
 on:
   workflow_dispatch:
+    inputs:
+      what: { description: 'banks, md-pages или md-images', default: 'banks' }
 permissions:
   contents: write
 jobs:
@@ -13,15 +15,21 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install requests pillow
-      - run: python tools/fetch_banks.py
+      - run: |
+          case "$WHAT" in
+            md-pages)  STEP=pages  python tools/fetch_md.py; echo "D=md_src" >> $GITHUB_ENV; echo "B=md-pages" >> $GITHUB_ENV;;
+            md-images) STEP=images python tools/fetch_md.py; echo "D=md_src" >> $GITHUB_ENV; echo "B=md-images" >> $GITHUB_ENV;;
+            *) python tools/fetch_banks.py; echo "D=bank_src" >> $GITHUB_ENV; echo "B=bank-src" >> $GITHUB_ENV;;
+          esac
+        env: { WHAT: '${{ inputs.what }}' }
       - run: |
           git config user.name "jadiger-bot"
           git config user.email "jadiger-bot@users.noreply.github.com"
-          mv bank_src /tmp/bank_src
-          git checkout --orphan bank-src
+          mv "$D" "/tmp/$D"
+          git checkout --orphan "$B"
           git rm -rf --cached . > /dev/null
           git clean -fdx > /dev/null
-          mv /tmp/bank_src bank_src
-          git add bank_src
-          git commit -q -m "Снимки новых монет с сайтов центробанков (временная ветка)"
-          git push -f origin bank-src
+          mv "/tmp/$D" "$D"
+          git add "$D"
+          git commit -q -m "Временная ветка: $B"
+          git push -f origin "$B"
