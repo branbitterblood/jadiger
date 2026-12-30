@@ -3,7 +3,7 @@ name: Снимки новых монет с сайтов центробанко�
 on:
   workflow_dispatch:
     inputs:
-      what: { description: 'banks, md-pages или md-images', default: 'banks' }
+      what: { description: 'banks, md-pages, md-images, ro-pages или ro-images', default: 'banks' }
 permissions:
   contents: write
 jobs:
@@ -19,6 +19,8 @@ jobs:
           case "$WHAT" in
             md-pages)  STEP=pages  python tools/fetch_md.py; echo "D=md_src" >> $GITHUB_ENV; echo "B=md-pages" >> $GITHUB_ENV;;
             md-images) STEP=images python tools/fetch_md.py; echo "D=md_src" >> $GITHUB_ENV; echo "B=md-images" >> $GITHUB_ENV;;
+            ro-pages)  STEP=pages  python tools/fetch_ro.py; echo "D=ro_src" >> $GITHUB_ENV; echo "B=ro-pages" >> $GITHUB_ENV;;
+            ro-images) STEP=images python tools/fetch_ro.py; echo "D=ro_src" >> $GITHUB_ENV; echo "B=ro-images" >> $GITHUB_ENV;;
             *) python tools/fetch_banks.py; echo "D=bank_src" >> $GITHUB_ENV; echo "B=bank-src" >> $GITHUB_ENV;;
           esac
         env: { WHAT: '${{ inputs.what }}' }
