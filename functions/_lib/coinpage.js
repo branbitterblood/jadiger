@@ -27,6 +27,7 @@ const CTRY = {
   lv: ['Латвия', 'Банк Латвии', 'евро', '€'],
   lt: ['Литва', 'Банк Литвы', 'евро', '€'],
   hu: ['Венгрия', 'Национальный банк Венгрии', 'форинтов', 'Ft'],
+  md: ['Молдова', 'Национальный банк Молдовы', 'леев', 'леев'],
 };
 const fmtN = n => String(Math.round(+n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
 // новые выпуски, добавленные автоматически: public/auto/coins.js (см. tools/update.py)
@@ -126,7 +127,7 @@ const CGEN = {
   jp: ['Японии', 'Japan', 'Жапонияның'], ph: ['Филиппин', 'the Philippines', 'Филиппиннің'], ge: ['Грузии', 'Georgia', 'Грузияның'],
   eu: ['еврозоны', 'the Euro area (€2)', 'Еуроаймақтың'], pl: ['Польши', 'Poland', 'Польшаның'], tr: ['Приднестровья', 'Transnistria', 'Приднестровьенің'],
   cz: ['Чехии', 'the Czech Republic', 'Чехияның'], sk: ['Словакии', 'Slovakia', 'Словакияның'], ee: ['Эстонии', 'Estonia', 'Эстонияның'],
-  lv: ['Латвии', 'Latvia', 'Латвияның'], hu: ['Венгрии', 'Hungary', 'Венгрияның'], lt: ['Литвы', 'Lithuania', 'Литваның'],
+  lv: ['Латвии', 'Latvia', 'Латвияның'], hu: ['Венгрии', 'Hungary', 'Венгрияның'], lt: ['Литвы', 'Lithuania', 'Литваның'], md: ['Молдовы', 'Moldova', 'Молдованың'],
 };
 export const isCC = cc => Object.hasOwn(CGEN, cc);
 export async function countryPage(ctx, cc, lang = 'ru') {
