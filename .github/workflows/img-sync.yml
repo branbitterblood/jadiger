@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
+      - name: Сообщаем сайту о коммите
+        run: curl -sS -X POST -m 60 "https://jadiger.com/api/img/pin?r=1&sha=$GITHUB_SHA" || true
       - uses: actions/checkout@v4
       - run: pip install requests
       - name: Ждём публикации сайта
