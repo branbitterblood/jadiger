@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 import requests
 from PIL import Image, ImageCms
 HOSTS = {'bank.gov.ua', 'www.nbrb.by', 'www.erdenesiinsan.mn', 'www.ecb.europa.eu', 'www.cbr.ru', 'nationalbank.kz', 'moneymuseum.nbg.gov.ge', 'uploads.cbar.az', 'www.cbpmr.net',
-         'cdn.emonetas.lv', 'mint.bankofgreece.gr', 'nbp.pl', 'www.collectorcoins.ie', 'www.mnb.hu', 'nbt.tj', 'www.cba.am', 'www.hnb.hr', 'www.centralbank.ie'}
+         'cdn.emonetas.lv', 'mint.bankofgreece.gr', 'nbp.pl', 'www.collectorcoins.ie', 'www.mnb.hu', 'nbt.tj', 'www.cba.am', 'www.hnb.hr', 'www.centralbank.ie', 'cbu.uz'}
 S = requests.Session(); S.headers['User-Agent'] = 'JadigerCatalogBot/1.0 (https://jadiger.com; coin catalog; one-off fetch)'
 urls = [u for u in json.load(open('tools/hi/banks.json')) if u.startswith('https://') and urlsplit(u).hostname in HOSTS]
 os.makedirs('bank_src', exist_ok=True); index, bad = {}, {}
