@@ -29,6 +29,7 @@ const CTRY = {
   hu: ['Венгрия', 'Национальный банк Венгрии', 'форинтов', 'Ft'],
   md: ['Молдова', 'Национальный банк Молдовы', 'леев', 'леев'],
   ro: ['Румыния', 'Национальный банк Румынии', 'леев', 'леев'],
+  us: ['США', 'Монетный двор США', 'долларов', '$'],
 };
 const fmtN = n => String(Math.round(+n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
 // новые выпуски, добавленные автоматически: public/auto/coins.js (см. tools/update.py)
@@ -129,6 +130,7 @@ const CGEN = {
   eu: ['еврозоны', 'the Euro area (€2)', 'Еуроаймақтың'], pl: ['Польши', 'Poland', 'Польшаның'], tr: ['Приднестровья', 'Transnistria', 'Приднестровьенің'],
   cz: ['Чехии', 'the Czech Republic', 'Чехияның'], sk: ['Словакии', 'Slovakia', 'Словакияның'], ee: ['Эстонии', 'Estonia', 'Эстонияның'],
   lv: ['Латвии', 'Latvia', 'Латвияның'], hu: ['Венгрии', 'Hungary', 'Венгрияның'], lt: ['Литвы', 'Lithuania', 'Литваның'], md: ['Молдовы', 'Moldova', 'Молдованың'], ro: ['Румынии', 'Romania', 'Румынияның'],
+  us: ['США', 'the United States', 'АҚШ-тың'],
 };
 export const isCC = cc => Object.hasOwn(CGEN, cc);
 export async function countryPage(ctx, cc, lang = 'ru') {
