@@ -22,10 +22,13 @@ def req(u, **p):
     if r.status_code != 200: raise RuntimeError(f'HTTP {r.status_code}')
     return r
 def api(**p):
-    out = []; c = {}
+    out = []; c = {}; k = 0
     while True:
         j = req(API, action='query', format='json', formatversion=2, maxlag=5, **p, **c).json()
-        if 'error' in j: print('  api', j['error'].get('code'), flush=True); time.sleep(6); continue
+        if 'error' in j:
+            k += 1; print('  api', j['error'].get('code'), flush=True)
+            if k > 2: raise RuntimeError('api ' + str(j['error'].get('code')))
+            time.sleep(20); continue
         out.append(j.get('query', {})); c = j.get('continue')
         if not c: return out
 II = dict(prop='imageinfo', iiprop='url|size|mime|extmetadata', iiextmetadatafilter='LicenseShortName|Artist|Credit|ImageDescription|UsageTerms|Permission')
@@ -37,13 +40,14 @@ def keep(qs, tag):
             F.setdefault(p['title'], {'url': i['url'], 'w': i['width'], 'h': i['height'], 'mime': i['mime'], 'cat': [],
                 'm': {k: re.sub(r'<[^>]+>', ' ', str(v.get('value', '')))[:300] for k, v in i.get('extmetadata', {}).items()}})['cat'].append(tag)
 if step == 'pages':
-    todo = []
-    for s in ['50 State Quarters', 'State quarters', 'United States commemorative quarters', 'District of Columbia and United States Territories quarters', 'Presidential dollar coins']:
-        for q in api(list='search', srsearch=s, srnamespace=14, srlimit=20): todo += [x['title'] for x in q.get('search', [])]
-        time.sleep(.5)
-    todo = [t for t in dict.fromkeys(todo) if re.search(r'quarter|president.*(dollar|\$1|coin)|dollar.*president', t, re.I)][:40]
+    todo = ['Category:50 State Quarters', 'Category:2009 United States quarters']
+    for pre in ['Presidential dollar', 'Presidential $1', 'Presidential Dollar', 'Presidential coins', 'District of Columbia and U', 'D.C. and U.S. Terr', '50 State quarter', '2009 United States']:
+        for q in api(list='allcategories', acprefix=pre, aclimit=100): todo += ['Category:' + x['category'] for x in q.get('allcategories', [])]
+    for q in api(titles='File:Andrew Jackson Presidential $1 Coin obverse.jpg|File:Presidential dollar coin reverse.png|File:Bush unc.jpg|File:Ronald Reagan Presidential $1 Coin.jpg|File:Nevada quarter, reverse side, 2006.jpg', prop='categories', cllimit=100):
+        for x in q.get('pages', []): todo += [c['title'] for c in x.get('categories', []) if re.search(r'quarter|presidential|dollar coin', c['title'], re.I)]
+    todo = list(dict.fromkeys(todo))[:120]
     print('категории', todo, flush=True); seen = set()
-    while todo and len(seen) < 90:
+    while todo and len(seen) < 130:
         c = todo.pop(0)
         if c in seen: continue
         seen.add(c); n = len(F)
@@ -51,10 +55,9 @@ if step == 'pages':
         sub = [x['title'] for q in api(list='categorymembers', cmtitle=c, cmtype='subcat', cmlimit=100) for x in q.get('categorymembers', [])]
         cats[c] = sub; print(f'  {len(F) - n:4d} {c} → {len(sub)}', flush=True)
         todo += [x for x in sub if re.search(r'quarter|presidential', x, re.I)]
-    for w in ['50 State Quarters', 'District of Columbia and United States Territories quarters', 'Presidential dollar coins']:
-        keep(api(titles=w, generator='images', gimlimit=100, **II), 'статья ' + w)
-    for s in ['state quarter proof United States Mint', 'quarter reverse side 2009 territories', 'Presidential $1 Coin obverse', 'proof.png quarter 2009']:
-        keep(api(generator='search', gsrsearch=s, gsrnamespace=6, gsrlimit=50, **II)[:4], 'поиск ' + s)
+    for w in ['50 State Quarters', 'Presidential dollar coins']:
+        try: keep(api(titles=w, generator='images', gimlimit=100, **II), 'статья ' + w)
+        except RuntimeError as e: print('  !', w, e, flush=True)
 else:
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = 400_000_000
