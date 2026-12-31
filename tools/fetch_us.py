@@ -62,17 +62,6 @@ else:
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = 400_000_000
     U = json.load(open('tools/hi/us_images.json')); print('снимков', len(U), flush=True)
-    # чего не хватает: есть ли такие файлы на Commons, а если удалены — с какой причиной
-    M = ['2006 CO Proof', '2006 SD Proof', '2006 NE Proof', '2007 ID Proof', '2007 MT Proof Rev', 'Andrew Jackson Presidential $1 Coin obverse', 'Franklin Pierce $1 Presidential Coin obverse sketch', 'James K. Polk Presidential $1 Coin obverse', 'James Madison Presidential $1 Coin obverse', 'John Adams Presidential $1 Coin obverse', 'Martin Van Buren Presidential $1 Coin obverse', 'Ronald Reagan Presidential $1 Coin', 'Bush unc', '27 William Howard Taft 2000', 'Colorado quarter, reverse side, 2006', 'South Dakota quarter, reverse side, 2006', 'Idaho quarter, reverse side, 2007', 'Montana quarter, reverse side, 2007']
-    T = ['File:' + m + e for m in M for e in ('.png', '.jpg')]; logs = {}
-    try: keep(api(titles='|'.join(T), **II), 'недостающие')
-    except RuntimeError as e: print('  !', e, flush=True)
-    for t in T:
-        if t in F: continue
-        try: logs[t] = [[x.get('timestamp'), x.get('action'), x.get('comment')] for q in api(list='logevents', letype='delete', letitle=t, lelimit=3) for x in q.get('logevents', [])]
-        except RuntimeError as e: logs[t] = str(e)
-    json.dump(logs, open('us_src/logs.json', 'w'), ensure_ascii=False, indent=0)
-    U += [f['url'] for f in F.values() if f['mime'].startswith('image/')]
     for u in U:
         if not u.startswith('https://upload.wikimedia.org/'): bad[u] = 'чужой сайт'; continue
         if time.time() - T0 > 4000: bad['время'] = 'остановка'; break
