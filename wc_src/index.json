@@ -1,0 +1,1007 @@
+{
+"files": {
+"https://upload.wikimedia.org/wikipedia/commons/7/75/1893_Columbian_Half_NGC_MS62_Obverse.png": [
+"d62ea65ed1a9",
+1000,
+1000,
+"RGBA"
+],
+"https://upload.wikimedia.org/wikipedia/commons/f/fa/1893_Columbian_Half_NGC_MS62_Reverse.png": [
+"7c52bb229713",
+1000,
+1000,
+"RGBA"
+],
+"https://upload.wikimedia.org/wikipedia/commons/8/84/Columbian_exposition_quarter_dollar_commemorative_obverse.jpg": [
+"3af7fd3a56c3",
+259,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/f/fa/Columbian_exposition_quarter_dollar_commemorative_reverse.jpg": [
+"279ab9bed827",
+259,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/e/ed/Lafayette_dollar_obverse.jpg": [
+"16f9bd7cae48",
+1509,
+1512,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/5/51/Lafayette_dollar_reverse.jpg": [
+"93c73eb453e5",
+1515,
+1524,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/7/7d/Louisiana_Purchase_Jefferson_dollar_obverse.jpg": [
+"a783ee2c415b",
+932,
+932,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/f/f7/Louisiana_Purchase_Jefferson_dollar_reverse.jpg": [
+"09db453389dc",
+966,
+960,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/3b/Louisiana_Purchase_McKinley_dollar_obverse.jpg": [
+"fcbf66ece35b",
+952,
+952,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/2/2e/Louisiana_Purchase_McKinley_dollar_reverse.jpg": [
+"9342b67275cf",
+988,
+990,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/e/eb/1904_Lewis_and_Clark_dollar_obverse.jpg": [
+"6109d3c25be3",
+1049,
+1047,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/4a/1904_Lewis_and_Clark_dollar_reverse.jpg": [
+"6411f6f225cb",
+1046,
+1029,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/c/c1/1915-S_50C_Panama-Pacific_%28obverse%29.jpg": [
+"51f4665dda44",
+2223,
+2223,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/da/1915-S_50C_Panama-Pacific_%28reverse%29.jpg": [
+"da1ea396c466",
+2223,
+2223,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/f/f0/Panama-Pacific_dollar_obverse.jpg": [
+"8fc43bc57f3f",
+905,
+892,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/45/Panama-Pacific_dollar_reverse.jpg": [
+"c01baf0b36ee",
+941,
+930,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/36/1915-S_%242_1-2_Panama-Pacific_Quarter_Eagle_%28obverse%29.jpg": [
+"0ad18c7b1b87",
+1507,
+1507,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/0e/1915-S_%242_1-2_Panama-Pacific_Quarter_Eagle_%28reverse%29.jpg": [
+"5ce49e14495b",
+1505,
+1495,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/7/79/1915-S_%2450_Panama-Pacific_50_Dollar_Round_%28obv%29.jpg": [
+"a7c559182688",
+2893,
+2893,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/5/5e/1915-S_%2450_Panama-Pacific_50_Dollar_Round_%28rev%29.jpg": [
+"5df31a96af15",
+2893,
+2893,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d6/1915-S_%2450_Panama-Pacific_50_Dollar_Octagonal_%28obv%29.jpg": [
+"7312f6a98c48",
+3030,
+2982,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/c/c0/1915-S_%2450_Panama-Pacific_50_Dollar_Octagonal_%28rev%29.jpg": [
+"b4362625b84f",
+3030,
+2982,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/2/25/1917_McKinley_dollar_obverse.jpg": [
+"2814394ed428",
+807,
+822,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/7/71/1917_McKinley_dollar_reverse.jpg": [
+"fb5254bc4b71",
+870,
+882,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/9/95/Illinois_centennial_half_dollar_commemorative_obverse.jpg": [
+"26dd659076b2",
+261,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/b/b3/Illinois_centennial_half_dollar_commemorative_reverse.jpg": [
+"982d7464c921",
+260,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/8/82/Maine_centennial_half_dollar_commemorative_obverse.jpg": [
+"00ccdf658752",
+261,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/b/b2/Maine_centennial_half_dollar_commemorative_reverse.jpg": [
+"0a9ab3a39d00",
+262,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/da/Monnaie_-_Etats-Unis%2C_1-2_dollar%2C_1920_-_btv1b11336935m_%281_of_2%29.jpg": [
+"5c952bc109d5",
+3393,
+3393,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/a8/Monnaie_-_Etats-Unis%2C_1-2_dollar%2C_1920_-_btv1b11336935m_%282_of_2%29.jpg": [
+"1965683ffa1f",
+3393,
+3393,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/a3/Missouri_Centennial_half_dollar_obverse.jpg": [
+"f32b1c261db9",
+2945,
+2945,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/e/ec/Missouri_Centennial_half_dollar_reverse.jpg": [
+"0827b62cd1e3",
+2947,
+2947,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/01/Alabama_centennial_half_dollar_commemorative_obverse.jpg": [
+"51ada7f7dd4d",
+267,
+264,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/6/6a/Alabama_centennial_half_dollar_commemorative_reverse.jpg": [
+"0622ff7ef805",
+266,
+264,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/38/Grant_Centennial_half_dollar_obverse.jpg": [
+"b50570c527be",
+2945,
+2945,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/7/76/Grant_Centennial_half_dollar_reverse.jpg": [
+"3be0dfc51654",
+2943,
+2943,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/2/25/Grant_Centennial_dollar_obverse.jpg": [
+"7d1dd605810c",
+1350,
+1350,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/3a/Grant_Centennial_dollar_reverse.jpg": [
+"d097b9f868e4",
+1350,
+1350,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/06/Monroe_Doctrine_Centennial_half_dollar_obverse.jpg": [
+"a98afb2f1589",
+905,
+923,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/b/b7/Monroe_Doctrine_Centennial_half_dollar_reverse.jpg": [
+"5415cc8ce758",
+905,
+923,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/1/1d/1924_50C_Huguenot-Walloon_New_Netherland_%28obverse%29.jpg": [
+"8e461f7d2a55",
+868,
+868,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/9/95/1924_50C_Huguenot-Walloon_New_Netherland_%28reverse%29.jpg": [
+"48c2269f32e7",
+872,
+872,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/8/8c/1925_50C_Lexington.jpg": [
+"9ff2ef34d02b",
+2695,
+1355,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/3f/Stone_Mountain_Half_Dollar_obverse.jpg": [
+"8e8eea81ed16",
+4086,
+3665,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/5/51/Stone_Mountain_half_dollar_reverse.jpg": [
+"cd7de4574740",
+3763,
+3603,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/a6/California_half_dollar_obverse.jpg": [
+"69d5f3428ac9",
+999,
+998,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/7/7b/California_half_dollar_reverse.jpg": [
+"bf6fb7bdd057",
+986,
+987,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/c/c4/Fort_vancouver_half_dollar_commemorative_obverse.jpg": [
+"2c9f38721860",
+261,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/45/Fort_vancouver_half_dollar_commemorative_reverse.jpg": [
+"153df3cb328d",
+260,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/0e/1926_50C_Sesquicentennial_%28obv%29.jpg": [
+"6449eebd6915",
+1103,
+1103,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/e/ea/1926_50C_Sesquicentennial_%28rev%29.jpg": [
+"42ef69983186",
+1103,
+1103,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/6/66/1926_%242_1-2_Sesquicentennial_%28obv%29.jpg": [
+"1f82dec0debd",
+1389,
+1386,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/1/1e/1926_%242_1-2_Sesquicentennial_%28rev%29.jpg": [
+"e806691e9503",
+1389,
+1386,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/2/29/1938D_Oregon_obverse.jpg": [
+"bae6cd989543",
+1226,
+1224,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/0a/1938D_Oregon_reverse.jpg": [
+"23f102a249b3",
+1218,
+1245,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/33/Vermont_battle_bennington_sesquicentennial_half_dollar_commemorative_obverse.jpg": [
+"24641dd97f35",
+264,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/6/60/Vermont_battle_bennington_sesquicentennial_half_dollar_commemorative_reverse.jpg": [
+"897e220736d5",
+264,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/34/1928_50C_Hawaiian.jpg": [
+"b765347b680c",
+4678,
+2366,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/3d/Maryland_tercentenary_half_dollar_commemorative_obverse.jpg": [
+"f47b0b8e0084",
+264,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/5/5e/Maryland_tercentenary_half_dollar_commemorative_reverse.jpg": [
+"3f76e723c2e1",
+264,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/dd/1935_Texas_Centennial_Half_Dollar_Obverse.jpg": [
+"cde365b641f5",
+2796,
+2809,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/6/62/1935_Texas_Centennial_Half_Dollar_Reverse.jpg": [
+"409d0c74f2eb",
+2799,
+2806,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/c/cd/1937_Boone_obverse.jpg": [
+"bd561ea7f09a",
+1228,
+1201,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/af/1937_Boone_reverse.jpg": [
+"ba306ad7c01e",
+1239,
+1218,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/2/24/Connecticut_tercentenary_half_dollar_commemorative_obverse.jpg": [
+"cc7f14a00f1d",
+258,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d0/Connecticut_tercentenary_half_dollar_commemorative_reverse.jpg": [
+"ee5a11a18c9c",
+257,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/08/Arkansas_Centennial_half_dollar_obverse.jpg": [
+"38d41f119497",
+599,
+605,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/a2/Arkansas_Centennial_half_dollar_reverse.jpg": [
+"a168d6e1f41f",
+624,
+605,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/9/94/1936_Robinson_obverse.jpg": [
+"88b3d05f7965",
+1218,
+1250,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/39/1936_Robinson_reverse.jpg": [
+"3a6bae1fd0c2",
+1215,
+1236,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d0/Hudson_Sesquicentennial_obverse.jpg": [
+"e427a75faec6",
+260,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/8/80/Hudson_Sesquicentennial_reverse.jpg": [
+"bbaf4513d885",
+260,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/6/6a/San_diego-california_pacific_exposition_half_dollar_commemorative_obverse.jpg": [
+"049285296d01",
+261,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/9/99/San_diego-california_pacific_exposition_half_dollar_commemorative_reverse.jpg": [
+"9ebec3ec6685",
+263,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/8/89/Old_Spanish_Trail_half_dollar_obverse.jpg": [
+"73be649d3aaf",
+829,
+829,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/de/Old_Spanish_Trail_half_dollar_reverse.jpg": [
+"05707f592ad3",
+834,
+831,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/8/83/Rhode_island_tercentenary_half_dollar_%28obverse%29.jpg": [
+"23668dc5c885",
+263,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/45/Rhode_island_tercentenary_half_dollar_%28reverse%29.jpg": [
+"1c0a2c3901ae",
+258,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/37/1936_50C_Cleveland.jpg": [
+"e28888808100",
+2958,
+1497,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/6/6b/Wisconsin_centennial_half_dollar_commemorative_obverse.jpg": [
+"1893c6a2a8d0",
+264,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/aa/Wisconsin_centennial_half_dollar_commemorative_reverse.jpg": [
+"9cb1ae352c23",
+262,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/b/bb/1936_50C_Cincinnati_%28obv%29.jpg": [
+"9c7abc2a03e7",
+1384,
+1364,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/7/73/1936_50C_Cincinnati_%28rev%29.jpg": [
+"37f7bcaf90db",
+1326,
+1308,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/dc/Long_Island_Tercentenary_half_dollar_obverse.jpg": [
+"72650f9bad6a",
+907,
+894,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d7/Long_Island_Tercentenary_half_dollar_reverse.jpg": [
+"702eab771b65",
+939,
+894,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/8/85/York_County_obverse.jpeg": [
+"c3661f82b369",
+482,
+465,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/1/13/York_County_reverse.jpeg": [
+"bf591067e664",
+1453,
+1421,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/7/7a/Bridgeport_centennial_half_dollar_commemorative_obverse.jpg": [
+"93e32633ffe3",
+2000,
+2000,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/9/9b/Bridgeport_centennial_half_dollar_commemorative_reverse.jpg": [
+"b8d44dd38618",
+2000,
+2000,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/0b/Lynchburg_sesquicentennial_half_dollar_commemorative_obverse.jpg": [
+"c1b893bbff13",
+270,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/4a/Lynchburg_sesquicentennial_half_dollar_commemorative_reverse.jpg": [
+"af97192bca25",
+264,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/af/Elgin_%28Illinois%29_Centennial_half_dollar_obverse.jpg": [
+"810632444293",
+880,
+887,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/6/65/Elgin_%28Illinois%29_Centennial_half_dollar_reverse.jpg": [
+"03700286af2d",
+863,
+873,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/b/bb/Albany_charter_half_dollar_commemorative_obverse.jpg": [
+"774ce29d23e2",
+257,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/f/fc/Albany_charter_half_dollar_commemorative_reverse.jpg": [
+"1bfb44109f28",
+258,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/2/21/Bay_Bridge_half_dollar_obverse.jpg": [
+"8c9fd4d0632b",
+885,
+845,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/09/Bay_Bridge_half_dollar_reverse.jpg": [
+"578a96ae3bc6",
+862,
+845,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d6/Columbia_half_dollar_obverse_1936.jpg": [
+"8cf635f79cf6",
+1205,
+1175,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/47/Columbia_half_dollar_reverse_1936.jpeg": [
+"5ad03a70385c",
+1206,
+1173,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/e/ea/Battle_of_gettysburg_half_dollar_commemorative_obverse.jpg": [
+"7799ad2014f4",
+259,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/2/2c/Battle_of_gettysburg_half_dollar_commemorative_reverse.jpg": [
+"c9a0f97cc039",
+259,
+259,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/33/Delaware_1936_half_obverse.jpeg": [
+"c9c0de0cf9fb",
+2570,
+2537,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/46/Delaware_1936_half_reverse.jpeg": [
+"b6d8629003a4",
+2581,
+2500,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d8/Norfolk_half_dollar_obverse.jpg": [
+"996bde77a904",
+1022,
+1018,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/e/ee/Norfolk_half_dollar_reverse.jpg": [
+"819dbd2c40b9",
+999,
+1001,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/f/f8/Roanoke_half_dollar_obverse.jpeg": [
+"5f4a8cec3587",
+2992,
+2944,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/8/85/Roanoke_half_dollar_reverse.jpeg": [
+"c1e3990505ea",
+3000,
+2930,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/2/2d/Antietam_obverse.jpg": [
+"b1065de76740",
+1360,
+1360,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/9/9a/Antietam_reverse.jpg": [
+"568675f6d9a2",
+1385,
+1372,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/5/5c/New_Rochelle_half_dollar_obverse.jpg": [
+"0af4fcab11a6",
+1119,
+1001,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/5/53/New_Rochelle_half_dollar_reverse.jpg": [
+"a64e2106ba66",
+928,
+930,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/1/10/Booker_t_washington_half_dollar_1946_obverse.jpg": [
+"100da3c21fa5",
+2874,
+2873,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/de/Booker_t_washington_half_dollar_reverse.jpg": [
+"cb836ce8c474",
+2874,
+2873,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/a6/Washington-carver_half_dollar_1952.jpg": [
+"5511576f9df2",
+5242,
+2613,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/5/5f/1935_Connecticut.jpg": [
+"26a334079d08",
+600,
+589,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/c/c6/10_Kcs_Ag_1954_10_let_od_SNP_A.jpg": [
+"dc7fa3285048",
+1424,
+1492,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/0f/10_Kcs_Ag_1954_10_let_od_SNP_B.jpg": [
+"cd797453506a",
+1436,
+1284,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/5/50/10_Kcs_Ag_1955_10_vyroci_Osvob_A.jpg": [
+"0e764f0bfda0",
+1252,
+1288,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/f/f6/10_Kcs_Ag_1955_10_vyroci_Osvob_B.jpg": [
+"be5f64c5b58e",
+1292,
+1308,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/e/e4/10_Kcs_Ag_1957_300_vyroci_JAK_A.jpg": [
+"4cfec1433c9c",
+1328,
+1328,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/7/71/10_Kcs_Ag_1957_300_vyroci_JAK_B.jpg": [
+"10f260c549e5",
+1380,
+1316,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/ab/10_Kcs_Ag_1964_20_vyroci_SNP_A.jpg": [
+"1367920a01c3",
+1388,
+1484,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/b/bb/10_Kcs_Ag_1964_20_vyroci_SNP_B.jpg": [
+"3dfa3d782888",
+1228,
+1312,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/7/71/10_Kcs_Ag_1966_1100_vyroci_Velke_Moravy_A.jpg": [
+"3af3ce3bbb2a",
+1244,
+1224,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/43/10_Kcs_Ag_1966_1100_vyroci_Velke_Moravy_B.jpg": [
+"a52625d0bb4c",
+1440,
+1432,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d8/100_Kcs_Ag_1955_10_vyroci_osvob_SA_A.jpg": [
+"aed461012bb8",
+1652,
+1760,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/9/96/100_Kcs_Ag_1955_10_vyroci_osvob_SA_B.jpg": [
+"ab4fc6d624aa",
+1752,
+1652,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/af/100_Kcs_Ag_1985_10_vyroci_Helsinek_A.jpg": [
+"13c1b89dcffd",
+1332,
+1424,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/01/100_Kcs_Ag_1985_10_vyroci_Helsinek_B.jpg": [
+"2c8c8e9c0ffe",
+1112,
+1248,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d8/20_Kcs_Ag_1972_Andrej_Sladkovic_A.jpg": [
+"73401a9a69ee",
+1436,
+1380,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/a0/20_Kcs_Ag_1972_Andrej_Sladkovic_B.jpg": [
+"4486a639f839",
+1304,
+1312,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/2/25/25_Kcs_Ag_1954_10_vyroci_SNP_A.jpg": [
+"3e0a9e099e62",
+1616,
+1532,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/8/8a/25_Kcs_Ag_1954_10_vyroci_SNP_B.jpg": [
+"82f20dd6a4af",
+1468,
+1520,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/09/25_Kcs_Ag_1955_10_vyroci_osvobozeni_CSSR_SA_A.jpg": [
+"ce427cb8759c",
+1452,
+1388,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d6/25_Kcs_Ag_1955_10_vyroci_osvobozeni_CSSR_SA_B.jpg": [
+"0531d2076bc1",
+1236,
+1252,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/40/25_Kcs_Ag_1965_20_vyroci_Osvob_A.jpg": [
+"063d1c6a07d3",
+1596,
+1652,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/e/e6/25_Kcs_Ag_1965_20_vyroci_Osvob_B.jpg": [
+"42562bc66428",
+1468,
+1544,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/7/73/25_Kcs_Ag_1970_25_vyroci_osvob_A.jpg": [
+"fa7f2cd6e2de",
+1568,
+1580,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d6/25_Kcs_Ag_1970_25_vyroci_osvob_B.jpg": [
+"1c0fa6062b80",
+1348,
+1372,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/8/87/50_Kcs_Ag_1947_3_vyroci_SNP_A.jpg": [
+"0d1594541222",
+1096,
+1112,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/0e/50_Kcs_Ag_1947_3_vyroci_SNP_B.jpg": [
+"d02af7c50e0c",
+1312,
+1344,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/46/50_Kcs_Ag_1955_10_vyroci_osvob_CSSR_SA_A.jpg": [
+"cd4faad76299",
+1584,
+1616,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/48/50_Kcs_Ag_1955_10_vyroci_osvob_CSSR_SA_B.jpg": [
+"74ab683dd056",
+1716,
+1792,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/f/f8/50_Kcs_Ag_1968_50_vyroci_vzniku_CSSR_A.jpg": [
+"0aef110f4344",
+1284,
+1340,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/34/50_Kcs_Ag_1968_50_vyroci_vzniku_CSSR_B.jpg": [
+"db8772eed933",
+1344,
+1400,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/3c/50_Kcs_Ag_1971_50_vyroci_Hviezdoslava_A.jpg": [
+"848ed81f90bd",
+1188,
+1296,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/0/0f/50_Kcs_Ag_1971_50_vyroci_Hviezdoslava_B.jpg": [
+"584f0b4ae686",
+1380,
+1352,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/3c/50_Kcs_Ag_1972_50_vyroci_umrti_Myslbeka_A.jpg": [
+"b1774643a248",
+1528,
+1508,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d0/50_Kcs_Ag_1972_50_vyroci_umrti_Myslbeka_B.jpg": [
+"e14c5f73e901",
+1388,
+1372,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/a5/50_Kcs_Ag_1974_Jan_Jesensky_A.jpg": [
+"665b51f5a486",
+1456,
+1516,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/4e/50_Kcs_Ag_1974_Jan_Jesensky_B.jpg": [
+"c82ee45f7dfb",
+1320,
+1360,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/3/34/50_Kcs_Ag_1975_100_let_SK_Neuman_A.jpg": [
+"4587c921ad2a",
+1336,
+1292,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/f/fe/50_Kcs_Ag_1975_100_let_SK_Neuman_B.jpg": [
+"696b85d2d93c",
+1264,
+1136,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/7/75/50_Kcs_Ag_1977_125_vyroci_Jana_Kollara_A.jpg": [
+"4155a12e4c16",
+1464,
+1448,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/9/91/50_Kcs_Ag_1977_125_vyroci_Jana_Kollara_B.jpg": [
+"4dddc2764186",
+1448,
+1420,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/6/67/50_Kcs_Ag_1978_650_vyroci_Mincovny_A.jpg": [
+"cbf5fb8cc0e5",
+1152,
+1216,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/a/af/50_Kcs_Ag_1978_650_vyroci_Mincovny_B.jpg": [
+"bd246dd43884",
+1312,
+1388,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/40/50_Kcs_Ag_1979_30_vyroci_IX_sjezdu_KSC_A.jpg": [
+"125c877b7397",
+1328,
+1104,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/4/49/50_Kcs_Ag_1979_30_vyroci_IX_sjezdu_KSC_B.jpg": [
+"24f9500a369d",
+1208,
+1216,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/c/cf/50_Kcs_Ag_1986_Praha_A.jpg": [
+"0f98bfba4f15",
+1172,
+1252,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/df/50_Kcs_Ag_1986_Praha_B.jpg": [
+"194b3eeb399e",
+1196,
+1192,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/5/5c/50_Kcs_Ag_1986_Rezervace_Bratislava_A.jpg": [
+"d683693b108c",
+1144,
+1112,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/db/50_Kcs_Ag_1986_Rezervace_Bratislava_B.jpg": [
+"83f00183748b",
+1132,
+1080,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/d/d4/50_Kcs_Ag_1986_Telc_A.jpg": [
+"af781c3545f3",
+1228,
+1332,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/8/8c/50_Kcs_Ag_1986_Telc_B.jpg": [
+"e347553555ee",
+1232,
+1240,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/6/6c/500_Kcs_Ag_1983_100_let_od_otev_ND_A.jpg": [
+"088b117ec0ef",
+1568,
+1532,
+"RGB"
+],
+"https://upload.wikimedia.org/wikipedia/commons/e/ed/500_Kcs_Ag_1983_100_let_od_otev_ND_B.jpg": [
+"a507dcc634b8",
+1412,
+1456,
+"RGB"
+]
+},
+"bad": {}
+}
