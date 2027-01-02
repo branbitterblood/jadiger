@@ -53,14 +53,20 @@ if step == 'pages':
 else:
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = 400_000_000
-    U = json.load(open('tools/hi/us_images.json')); print('снимков', len(U), flush=True)
+    N = json.load(open('tools/hi/wc_images.json')); U = list(N.values()); print('снимков', len(U), flush=True); W = {}
+    for i in range(0, len(N), 25):   # описания и лицензии выбранных файлов
+        for q in api(titles='|'.join('File:' + t for t in list(N)[i:i + 25]), prop='revisions', rvprop='content', rvslots='main'):
+            for p in q.get('pages', []):
+                if p.get('revisions'): W[p['title'][5:]] = p['revisions'][0]['slots']['main']['content']
+    json.dump(W, open('wc_src/text.json', 'w'), ensure_ascii=False, indent=0); print('описаний', len(W), flush=True)
     for u in U:
         if not u.startswith('https://upload.wikimedia.org/'): bad[u] = 'чужой сайт'; continue
         if time.time() - T0 > 4000: bad['время'] = 'остановка'; break
         try:
             im = Image.open(io.BytesIO(req(u).content)); im.load(); w, h = im.size; m = im.mode; k = hashlib.sha1(u.encode()).hexdigest()[:12]
             im = im.convert('RGBA' if m in ('RGBA', 'LA', 'P', 'PA') else 'RGB')
-            if max(im.size) > 1600: im.thumbnail((1600, 1600), Image.LANCZOS)
-            im.save(f'us_src/img/{k}.webp', 'WEBP', quality=92, method=4); index[u] = [k, w, h, m]
+            q = 3200 if w > 1.6 * h else 1600   # обе стороны на одном снимке
+            if max(im.size) > q: im.thumbnail((q, q), Image.LANCZOS)
+            im.save(f'wc_src/img/{k}.webp', 'WEBP', quality=92, method=4); index[u] = [k, w, h, m]
         except Exception as e: bad[u] = f'{type(e).__name__} {str(e)[:90]}'; print('  !', u, bad[u], flush=True)
 finish()
